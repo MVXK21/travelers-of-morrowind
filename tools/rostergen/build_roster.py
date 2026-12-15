@@ -34,8 +34,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROADGEN = HERE.parent / "roadgen"
 
-# Content files whose regions count as Morrowind.
-MORROWIND_FILES = {"morrowind.esm", "tribunal.esm", "bloodmoon.esm", "tamriel_data.esm", "tr_mainland.esm"}
+# Morrowind's regions are those its exterior cells use in these files (Tamriel_Data defines
+# Cyrodiil and Skyrim regions too, so defining a region doesn't make it Morrowind's).
+MORROWIND_CELL_FILES = {"morrowind.esm", "bloodmoon.esm", "tr_mainland.esm"}
 # The content the released data is built from (each part optional in the player's game).
 RELEASE_CONTENT = ["Morrowind.esm", "Tribunal.esm", "Bloodmoon.esm", "Tamriel_Data.esm", "TR_Mainland.esm"]
 VANILLA = {"morrowind.esm", "tribunal.esm", "bloodmoon.esm"}
@@ -117,7 +118,13 @@ def load(cfg: Path, ngla: Path, content: str | None = None):
     print(f"content files: {len(paths)} found, {len(missing)} not found")
 
     npcs, bodies, regions, region_origin = {}, {}, {}, {}
+    mw_regions: set = set()
     for p in paths:
+        if p.name.lower() in MORROWIND_CELL_FILES:
+            for rec in esm.iter_records(p, {"CELL"}):
+                cell = esm.parse_cell(rec)
+                if not cell.interior and cell.region:
+                    mw_regions.add(cell.region)
         for rec in esm.iter_records(p, {"NPC_", "BODY", "REGN"}):
             sub = dict()
             items = 0
@@ -159,7 +166,7 @@ def load(cfg: Path, ngla: Path, content: str | None = None):
             elif rec.type == "REGN":
                 regions[rid] = esm.cstr(sub.get("FNAM", b"")) or rid
                 region_origin.setdefault(rid, p.name.lower())
-    return npcs, bodies, regions, region_origin
+    return npcs, bodies, regions, mw_regions
 
 
 def pick_templates(arch, npcs, rng):
@@ -315,7 +322,7 @@ def main() -> int:
     ap.add_argument("--content", help='"release" or a comma-separated list of content files')
     args = ap.parse_args()
 
-    npcs, bodies, regions, origin = load(Path(args.cfg), Path(args.ngla), args.content)
+    npcs, bodies, regions, mw_region_set = load(Path(args.cfg), Path(args.ngla), args.content)
     print(f"NPC records: {len(npcs)}, body parts: {len(bodies)}, regions: {len(regions)}")
     rng = random.Random(7)
 
@@ -337,7 +344,7 @@ def main() -> int:
         n_heads = sum(len(s["heads"]) for r in face[file].values() for s in r.values())
         n_hairs = sum(len(s["hairs"]) for r in face[file].values() for s in r.values())
         print(f"  faces from {file}: {n_heads} heads, {n_hairs} hairs")
-    mw_regions = sorted(r for r, o in origin.items() if o in MORROWIND_FILES)
+    mw_regions = sorted(mw_region_set)
     print(f"Morrowind regions: {len(mw_regions)}")
 
     from collections import Counter

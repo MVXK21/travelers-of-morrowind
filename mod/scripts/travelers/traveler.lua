@@ -109,9 +109,13 @@ end
 local function followerTick(pkg)
     local l = S.leader
     if not l or not l:isValid() or l.count == 0 or types.Actor.isDead(l) then
-        log.debug(self.object.recordId, 'leader gone, taking over')
-        S.role, S.leader, S.route = 'leader', nil, {}
-        askRoute()
+        -- the global script picks one new leader for the whole group (Travelers_Init)
+        local now = core.getRealTime()
+        if not S.lostAsked or now - S.lostAsked > 4 then
+            S.lostAsked = now
+            log.debug(self.object.recordId, 'leader gone')
+            core.sendGlobalEvent('Travelers_LeaderLost', { actor = self.object })
+        end
         return
     end
     if not pkg or pkg.type ~= 'Follow' then

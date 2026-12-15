@@ -760,6 +760,34 @@ return {
   },
   names = {
     ["Bloodmoon.esm"] = {
+      ["wood elf"] = {
+        m = {
+          first = {},
+          last = {},
+          single = {"Cingor", "Elberoth"}
+        }
+      },
+      orc = {
+        m = {
+          first = {"Mazorn", "Mol"},
+          last = {"gro-Gar", "gro-Shat"},
+          single = {}
+        }
+      },
+      ["high elf"] = {
+        m = {
+          first = {},
+          last = {},
+          single = {"Athellor"}
+        }
+      },
+      khajiit = {
+        m = {
+          first = {},
+          last = {},
+          single = {"M'nashi", "S'virr"}
+        }
+      },
       nord = {
         m = {
           first = {"Alvring", "Bathmar", "Confused", "Engar", "Korst", "Reinhardt", "Rigmor", "Rolf", "Skaal", "Skjoldr", "Tharsten"},
@@ -770,13 +798,6 @@ return {
           first = {"Berserker", "Grerid", "Horski", "Ice", "Insane", "Risi", "Svenja", "Wind"},
           last = {"Axe-Wife", "Bold-Lute", "Denmother", "Halfhand", "Heart-Fang", "Hunter", "Ice-Mane", "Long-Tooth", "Lunatic", "Red-Spear", "Snow-Song", "Tallowhand", "Wanderer", "Whitebeard", "Wind-Eye", "Witch", "Wolf-Runner"},
           single = {"Bergljot", "Fryssa", "Hidar", "Kjolver", "Kolfinna", "Ulfrun"}
-        }
-      },
-      breton = {
-        m = {
-          first = {"Bereditte", "Francois", "Gibbering", "Grandfather", "Louis"},
-          last = {"Beauchamp", "Frost", "Jastal", "Lunatic", "Marquardt"},
-          single = {}
         }
       },
       redguard = {
@@ -815,11 +836,11 @@ return {
           single = {}
         }
       },
-      ["high elf"] = {
+      breton = {
         m = {
-          first = {},
-          last = {},
-          single = {"Athellor"}
+          first = {"Bereditte", "Francois", "Gibbering", "Grandfather", "Louis"},
+          last = {"Beauchamp", "Frost", "Jastal", "Lunatic", "Marquardt"},
+          single = {}
         }
       },
       imperial = {
@@ -833,30 +854,57 @@ return {
           last = {"Alfena", "Amnis", "Artoria", "Atrius", "Caerellius", "Celata", "Egnatius", "Faustus", "Flaccus", "Galenus", "Gratius", "Herennia", "Lunatic", "Lusius", "Magius", "Nuncius", "Oranius", "Popillius", "Roscius", "Spurius", "Statlilius", "Valerius", "Vitellia"},
           single = {}
         }
+      }
+    },
+    ["Morrowind.esm"] = {
+      ["wood elf"] = {
+        m = {
+          first = {"New-Shoes", "Smokey"},
+          last = {"Bragor", "Dorn'ke", "Morth"},
+          single = {"Agarond", "Allimir", "Alveleg", "Amring", "Anglalos", "Anruin", "Arannir", "Arathor", "Baradras", "Berengeval", "Bolrin", "Brallion", "Brithroth", "Brolmir", "Celegorn", "Clendil", "Cun", "Dangor", "Dirding", "Dondir", "Elegal", "Eloroth", "Endring", "Engaer", "Eradan", "Erradan", "Erval", "Faldan", "Fargoth", "Faulgor", "Fillin", "Findulain", "Foronir", "Gaeldol", "Galmir", "Galthragoth", "Gazalem", "Gerrilgor", "Glaum", "Glonagoth", "Godros", "Gorchalas", "Hingor", "Meldor", "Menelras", "Minedhel", "Minglos", "Monthadan", "Nalion", "Nedhelas", "Nedhelorn", "Pegasai", "Peragon", "Rithrannir", "Tarhiel", "Thoromlallor", "Thoronor", "Tuundir", "Ulwaen"}
+        },
+        f = {
+          first = {"Hyna"},
+          last = {"Bragor", "Dorn'ke", "Morth"},
+          single = {"Aerin", "Aglaril", "Arangaer", "Aranwen", "Ardhil", "Aredhel", "Bauril", "Baurin", "Berwen", "Borwen", "Celegil", "Cirwedh", "Cuunel", "Distel", "Dondreth", "Dothiel", "Dothruviel", "Eindel", "Elegnan", "Elphiron", "Emelin", "Eraldil", "Estinan", "Falion", "Fara", "Filbeneth", "Galbedir", "Galdiir", "Gelduin", "Gildan", "Giningil", "Glathel", "Iingail", "Indrel", "Irwaen", "Kirsty", "Liette", "Lorchel", "Menelin", "Milbereth", "Nael", "Natesse", "Nathien", "Nilioniel", "Nona", "Penglithil", "Radras", "Samia", "Thaeril"}
+        }
       },
       orc = {
         m = {
-          first = {"Mazorn", "Mol"},
-          last = {"gro-Gar", "gro-Shat"},
-          single = {}
+          first = {"Atulg", "Azuk", "Bagamul", "Baronk", "Bashag", "Bazgulub", "Bogakh", "Borug", "Both", "Bugdul", "Bugharz", "Bugrash", "Bugrol", "Bumbub", "Burul", "Chaplain", "Dul", "Dular", "Duluk", "Duma", "Dumbuk", "Dumburz", "Dur", "Durbul", "Durgash", "Durz", "Durzol", "Durzub", "Durzum", "Fore", "Garothmuk", "Garzonk", "Gashna", "Ghamborz", "Ghamonk", "Ghoragdush", "Ghorlorz", "Glush", "Gnaw", "Grat", "Guarg", "Gurak", "Khadba", "Khagra", "Koffutto", "Largakh", "Lorbumol", "Lorzub", "Lugdum", "Lugrub", "Lurog", "Mash", "Matuk", "Mauhul", "Moghakh", "Morbash", "Mug", "Mugdul", "Muk", "Murag", "Murkub", "Murzol", "Muzgonk", "Nag", "Nar", "Nash", "Ogrumbu", "Olfin", "Olumba", "Optio", "Orakh", "Rogdul", "Shakh", "Shamar", "Shamob", "Shargam", "Sharkub", "Shat", "Shazgob", "Shulong", "Shura", "Shurkul", "Shuzug", "Snaglak", "Snakha", "Snat", "Ugdumph", "Ughash", "Ulam", "Umug", "Uram", "Urim", "Urul", "Urzog", "Ushamph", "Ushat", "Yadba", "Yak", "Yam", "Yambagorn", "Yambul", "Yargol", "Yashnarz", "Yatur"},
+          last = {"Bologra", "Gilgar", "Ogrul", "Paw", "Tooth", "gor-Burish", "gor-Shulor", "gra-Gulfim", "gra-Luzgan", "gro-Agadbu", "gro-Aglakh", "gro-Atumph", "gro-Azorku", "gro-Badbu", "gro-Bagdub", "gro-Bagrat", "gro-Bagul", "gro-Bar", "gro-Bashnag", "gro-Batul", "gro-Bogamakh", "gro-Bogla", "gro-Boglar", "gro-Bogrol", "gro-Bolak", "gro-Borbog", "gro-Bug", "gro-Bugarn", "gro-Bulag", "gro-Bularz", "gro-Bulfim", "gro-Bulfish", "gro-Burol", "gro-Buzga", "gro-Dul", "gro-Dula", "gro-Dulob", "gro-Dumul", "gro-Dumulg", "gro-Durga", "gro-Durug", "gro-Dush", "gro-Ghash", "gro-Gholfim", "gro-Ghorak", "gro-Glorzuf", "gro-Gorzog", "gro-Grambak", "gro-Kashug", "gro-Khagdum", "gro-Kharbush", "gro-Khash", "gro-Khashnar", "gro-Khazor", "gro-Lag", "gro-Lagdub", "gro-Largum", "gro-Lazgarn", "gro-Logrob", "gro-Lumbuk", "gro-Lurkul", "gro-Magrish", "gro-Mar", "gro-Marob", "gro-Mashnar", "gro-Mogduk", "gro-Moghakh", "gro-Mulakh", "gro-Murgol", "gro-Muzgub", "gro-Muzgur", "gro-Ogar", "gro-Ogdum", "gro-Olor", "gro-Orbuma", "gro-Rugob", "gro-Rush", "gro-Rushub", "gro-Shadbuk", "gro-Shagdub", "gro-Shagdulg", "gro-Shagrak", "gro-Shagramph", "gro-Shak", "gro-Shamub", "gro-Sharga", "gro-Shatub", "gro-Shazog", "gro-Shugham", "gro-Shumba", "gro-Skandar", "gro-Snagdu", "gro-Ufthamph", "gro-Ular", "gro-Ulfimph", "gro-Ulfish", "gro-Urgak", "gro-Ushug", "gro-Ushul", "gro-Uzgurn", "gro-Uzuk", "gro-Yagarz", "gro-Yak", "gro-Yarzol"},
+          single = {"Dreggs", "Gakkenfeld", "Ra'Gruzgob", "Umbra"}
+        },
+        f = {
+          first = {"Agrob", "Badbog", "Bashuk", "Bogdub", "Bugdurash", "Bula", "Bulak", "Bulfim", "Bum", "Burub", "Burzob", "Dura", "Durgat", "Durz", "Gashnakh", "Ghob", "Glasha", "Glob", "Gluronk", "Gonk", "Grat", "Grazob", "Gulfim", "Kharzug", "Lagakh", "Lambug", "Lazgar", "Mogak", "Morn", "Murob", "Murzush", "Nargol", "Orbul", "Ragash", "Rolfish", "Rulfim", "Shadbak", "Shagar", "Shagdub", "Sharn", "Sharog", "Shelur", "Uloth", "Ulumpha", "Urzoth", "Urzul", "Ushug", "Yazgash"},
+          last = {"gra-Agum", "gra-Bamog", "gra-Bargamph", "gra-Bat", "gra-Boga", "gra-Bogharz", "gra-Bol", "gra-Borbul", "gra-Bulfim", "gra-Burbug", "gra-Dugul", "gra-Durog", "gra-Gashel", "gra-Gat", "gra-Ghasharzol", "gra-Gholob", "gra-Glurkub", "gra-Gurakh", "gra-Gurub", "gra-Kharz", "gra-Khatub", "gra-Loghash", "gra-Logob", "gra-Lorga", "gra-Lumob", "gra-Lurn", "gra-Magar", "gra-Mughol", "gra-Muk", "gra-Murug", "gra-Murz", "gra-Muzgob", "gra-Ogdub", "gra-Olurba", "gra-Rimph", "gra-Sharbag", "gra-Sharob", "gra-Sharolg", "gra-Shug", "gra-Shugarz", "gra-Shula", "gra-Shuzgub", "gra-Snagarz", "gra-Uftharz", "gra-Ugruma", "gra-Ulfish", "gra-Ushar", "gra-Yargul"},
+          single = {"Sloomalah"}
+        }
+      },
+      ["high elf"] = {
+        m = {
+          first = {},
+          last = {"Aundae"},
+          single = {"Aldaril", "Anarenen", "Andil", "Angoril", "Arrille", "Carecalmo", "Caryarel", "Earmil", "Eraamion", "Erundil", "Fainertil", "Falanaamo", "Fanildil", "Fiiriel", "Gladroon", "Hecerinde", "Hyarnarenquar", "Ilmiril", "Inganar", "Iroroon", "Itermerel", "Kardryn", "Landorume", "Meanen", "Meryaran", "Moranarg", "Mororurg", "Mossanon", "Nande", "Nelacar", "Norionil", "Olquar", "Qorwynn", "Rimintil", "Rumare", "Sanyon", "Seanwen", "Sinyaramen", "Sorcalin", "Tauryon", "Telinturco", "Tragrim", "Tunengore", "Tusamircil", "Tyermaillin", "Umbacano", "Undil", "Uulernil", "Volanaro", "Yakov", "Yanniss"}
+        },
+        f = {
+          first = {"Dhaunayne"},
+          last = {"Aundae"},
+          single = {"Anirne", "Ardarume", "Calmaninde", "Camandil", "Celria", "Ciralinde", "Culumaire", "Cumanya", "Elante", "Eldafire", "Elenwen", "Erissare", "Erranil", "Estalenya", "Estirdalin", "Estoril", "Faire", "Fistelle", "Iirenoore", "Imare", "Iniel", "Irinwe", "Lorurmend", "Mirkrand", "Siltalaure", "Sirilonwe", "Taarie", "Tarerane", "Tenyeminwe", "Termanwe", "Viraninde"}
         }
       },
       khajiit = {
         m = {
           first = {},
-          last = {},
-          single = {"M'nashi", "S'virr"}
+          last = {"Habasi"},
+          single = {"Baadargo", "Dro'Barri", "Dro'Qanar", "Dro'Sakhar", "Dro'Shavir", "Dro'Tasarr", "Dro'Zah", "Dro'Zaymar", "Dro'Zhirr", "Dro'zharim", "J'Dato", "J'Dhannar", "J'Jarsha", "J'Jazha", "J'Kara", "J'Raksa", "J'Rasha", "J'Saddha", "J'Zamha", "J'Zhirr", "Jo'Ren-Dar", "Jo'Thri-Dar", "Jobasha", "Joshur", "M'Shan", "Ma'Dara", "Ma'Jidarr", "Ma'Khar", "Ma'Zahn", "Qa'Dar", "Ra'Karim", "Ra'Kothre", "Ra'Mhirr", "Ra'Sava", "Ra'Virr", "Ra'Zahr", "Ra'Zhid", "Ri'Darsha", "Ri'Dumiwa", "Ri'Shajirr", "Ri'Vassa", "Ri'Zaadha", "S'Bakha", "S'Radirr", "S'Rava", "S'Raverr", "S'Renji", "S'Vandra", "Sholani", "Thengil", "Urjorad", "Wadarkhu"}
+        },
+        f = {
+          first = {"Sugar-Lips"},
+          last = {"Habasi"},
+          single = {"Abanji", "Adanja", "Addhiranirr", "Adharanji", "Affri", "Ahdahni", "Ahdni", "Ahdri", "Ahjara", "Ahnarra", "Ahnassi", "Ahndahra", "Ahnisa", "Ahzini", "Aina", "Ajira", "Anjari", "Arabhi", "Aravi", "Ashidasha", "Bahdahna", "Bahdrashi", "Baissa", "Bhusari", "Chirranirr", "Dahleena", "Dahnara", "Ekapi", "Harassa", "Idhassi", "Inerri", "Inorra", "Kaasha", "Khamuzi", "Khazura", "Khinjarsi", "Kiseena", "Kishni", "Kisimba", "Kisisa", "Nisaba", "Rabinna", "Shaba", "Shivani", "Shotherra", "Tsabhi", "Tsajadhi", "Tsalani", "Tsani", "Tsiya", "Tsrazami", "Ubaasi", "Udarra", "Unjara", "Vanjirra", "Zahraji"}
         }
       },
-      ["wood elf"] = {
-        m = {
-          first = {},
-          last = {},
-          single = {"Cingor", "Elberoth"}
-        }
-      }
-    },
-    ["Morrowind.esm"] = {
       nord = {
         m = {
           first = {"Alfhedil", "Bato", "Crazy", "Cristus", "Daglin", "Dathman", "Fanar", "Godrod", "Hamlof", "Hisin", "Hlora", "Hlormar", "Horstar", "Hrisskar", "Hrondar", "Je", "Mendel", "Onmi", "Radd", "Roggvar", "Sjoring", "Sjorvar", "Sold", "Yngling"},
@@ -867,18 +915,6 @@ return {
           first = {"Aeta", "Anja", "Eiruki", "Eydis", "Greidil", "Haema", "Kar", "Miner"},
           last = {"Alber", "Batou", "Blue-Tooth", "Deep-Raed", "Elf-Hewer", "Eves", "Farseer", "Fine-Hair", "Fire-Eye", "Flat-Foot", "Fork-Beard", "Hairy-Breeks", "Half-Troll", "Hard-Heart", "Hard-Mouth", "Hearth-Healer", "Highlander", "Home-Wrecker", "Horse-Mouth", "Lisaa", "Long-Leg", "Lync", "Mochtuis", "Red-tooth", "Selarar", "Swift-Sailer", "Tee", "Veranius", "Wave-Breaker", "Wine-Sot"},
           single = {"Aldi", "Aumsi", "Barri", "Brasteir", "Eigma", "Ekkhi", "Fryfnhild", "Heddvild", "Helga", "Holmgeira", "Hroa", "Hrordis", "Hyring", "Igna", "Ilfhild", "Ingokning", "Jolding", "Merta", "Mette", "Ondi", "Rangela", "Ringvild", "Rostlogi", "Runa", "Siri", "Sottilde", "Thalestris", "Thunmund", "Ursine", "Val", "Vori", "Ygfa"}
-        }
-      },
-      breton = {
-        m = {
-          first = {"Admiral", "Alodie", "Andre", "Arnand", "Astien", "Barnand", "Birard", "Ciel", "Cirges", "Daric", "Debentien", "Ernand", "Ernard", "Faric", "Fenas", "Ferarilie", "Frizkav", "Frostien", "Geor", "Idhdean", "Irbran", "Jadier", "Jeanciele", "Jerian", "Jocien", "Joncis", "Lanie", "Listien", "Manis", "Marcel", "Mebestian", "Merard", "Merthierry", "Miner", "Noleon", "Ormax", "Orrent", "Paur", "Perien", "Phane", "Relien", "Ruran", "Simine", "Socucius", "Thetrard", "Varnis", "Verick", "Ylbert"},
-          last = {"Acques", "Adrard", "Adrognese", "Amedee", "Ancois", "Arthe", "Aurelie", "Aurilie", "Aurmine", "Beluelle", "Bielle", "Bienne", "Bierles", "Birian", "Bracques", "Broles", "Brutya", "Caristiana", "Charascel", "Charien", "Chriditte", "Cienne", "Dalomax", "Desele", "Dolbanitte", "Elbert", "Ence", "Endre", "Ephine", "Erelie", "Ergalla", "Fralinie", "Frenck", "Frernis", "Geles", "Gemain", "Genis", "Geontene", "Gernis", "Geves", "Gilelle", "Hastien", "Jeannie", "Jeline", "Jes", "Jolvanne", "Juillen", "Julalanie", "Kirbatha", "Laelippe", "Leoriane", "Liric", "Macile", "Madach", "Mannick", "Masolaude", "Masoriane", "Maston", "Matreinace", "Maul", "Maulinie", "Maurard", "Mene", "Merian", "Meric", "Milielle", "Moniel", "Mornardl", "Nestal", "Nin", "Oges", "Panoit", "Phiencel", "Philulanie", "Phirrienele", "Rielle", "Rirne", "Riscel", "Rolston", "Rostorard", "Sele", "Sette", "Sintieve", "Stieve", "Stoine", "Sylbenitte", "Tailas", "Thierry", "Vanne", "Vette", "Viralaine", "Virmaulese", "Ysciele", "Yvienne"},
-          single = {"Danders", "Gaban", "Inwold"}
-        },
-        f = {
-          first = {"Abelle", "Aditte", "Ales", "Ama", "Amarie", "Arbene", "Arielle", "Aurane", "Aurnie", "Belene", "Cienne", "Dabienne", "Darene", "Derelle", "Edwinna", "Emusette", "Fasele", "Fasile", "Frelene", "Gulitte", "Helviane", "Heniele", "Janand", "Jeberilie", "Leles", "Lielle", "Lirielle", "Mabrelle", "Malielle", "Maline", "Maranique", "Marielle", "Marthe", "Masalinie", "Maurrie", "Melie", "Milie", "Muriel", "Pierlette", "Piernette", "Relie", "Rianciene", "Ronerelie", "Sosia", "Surane", "Synette", "Vienne", "Virene"},
-          last = {"Acques", "Adrard", "Adrognese", "Amedee", "Ancois", "Arthe", "Aurelie", "Aurilie", "Aurmine", "Beluelle", "Bielle", "Bienne", "Bierles", "Birian", "Bracques", "Broles", "Brutya", "Caristiana", "Charascel", "Charien", "Chriditte", "Cienne", "Dalomax", "Desele", "Dolbanitte", "Elbert", "Ence", "Endre", "Ephine", "Erelie", "Ergalla", "Fralinie", "Frenck", "Frernis", "Geles", "Gemain", "Genis", "Geontene", "Gernis", "Geves", "Gilelle", "Hastien", "Jeannie", "Jeline", "Jes", "Jolvanne", "Juillen", "Julalanie", "Kirbatha", "Laelippe", "Leoriane", "Liric", "Macile", "Madach", "Mannick", "Masolaude", "Masoriane", "Maston", "Matreinace", "Maul", "Maulinie", "Maurard", "Mene", "Merian", "Meric", "Milielle", "Moniel", "Mornardl", "Nestal", "Nin", "Oges", "Panoit", "Phiencel", "Philulanie", "Phirrienele", "Rielle", "Rirne", "Riscel", "Rolston", "Rostorard", "Sele", "Sette", "Sintieve", "Stieve", "Stoine", "Sylbenitte", "Tailas", "Thierry", "Vanne", "Vette", "Viralaine", "Virmaulese", "Ysciele", "Yvienne"},
-          single = {"Bovkinna", "Joslin", "Marelle"}
         }
       },
       redguard = {
@@ -917,16 +953,16 @@ return {
           single = {"Addut-Lamanu", "Angahran", "Ashamanu", "Dratha", "Fieryra", "Hainab", "Kammu", "Kummu", "Kurapli", "Kushishi", "Lanabi", "Lauravenya", "Maeli", "Mamaea", "Manirai", "Manwe", "Nina", "Nummu", "Peakstar", "Sakiran", "Satyana", "Sen", "Senipu", "Shallath-Piremus", "Shara", "Therana", "Tussi", "Ulibabi", "Zaba", "Zanummu", "Zebba", "Zennammu", "Zula"}
         }
       },
-      ["high elf"] = {
+      breton = {
         m = {
-          first = {},
-          last = {"Aundae"},
-          single = {"Aldaril", "Anarenen", "Andil", "Angoril", "Arrille", "Carecalmo", "Caryarel", "Earmil", "Eraamion", "Erundil", "Fainertil", "Falanaamo", "Fanildil", "Fiiriel", "Gladroon", "Hecerinde", "Hyarnarenquar", "Ilmiril", "Inganar", "Iroroon", "Itermerel", "Kardryn", "Landorume", "Meanen", "Meryaran", "Moranarg", "Mororurg", "Mossanon", "Nande", "Nelacar", "Norionil", "Olquar", "Qorwynn", "Rimintil", "Rumare", "Sanyon", "Seanwen", "Sinyaramen", "Sorcalin", "Tauryon", "Telinturco", "Tragrim", "Tunengore", "Tusamircil", "Tyermaillin", "Umbacano", "Undil", "Uulernil", "Volanaro", "Yakov", "Yanniss"}
+          first = {"Admiral", "Alodie", "Andre", "Arnand", "Astien", "Barnand", "Birard", "Ciel", "Cirges", "Daric", "Debentien", "Ernand", "Ernard", "Faric", "Fenas", "Ferarilie", "Frizkav", "Frostien", "Geor", "Idhdean", "Irbran", "Jadier", "Jeanciele", "Jerian", "Jocien", "Joncis", "Lanie", "Listien", "Manis", "Marcel", "Mebestian", "Merard", "Merthierry", "Miner", "Noleon", "Ormax", "Orrent", "Paur", "Perien", "Phane", "Relien", "Ruran", "Simine", "Socucius", "Thetrard", "Varnis", "Verick", "Ylbert"},
+          last = {"Acques", "Adrard", "Adrognese", "Amedee", "Ancois", "Arthe", "Aurelie", "Aurilie", "Aurmine", "Beluelle", "Bielle", "Bienne", "Bierles", "Birian", "Bracques", "Broles", "Brutya", "Caristiana", "Charascel", "Charien", "Chriditte", "Cienne", "Dalomax", "Desele", "Dolbanitte", "Elbert", "Ence", "Endre", "Ephine", "Erelie", "Ergalla", "Fralinie", "Frenck", "Frernis", "Geles", "Gemain", "Genis", "Geontene", "Gernis", "Geves", "Gilelle", "Hastien", "Jeannie", "Jeline", "Jes", "Jolvanne", "Juillen", "Julalanie", "Kirbatha", "Laelippe", "Leoriane", "Liric", "Macile", "Madach", "Mannick", "Masolaude", "Masoriane", "Maston", "Matreinace", "Maul", "Maulinie", "Maurard", "Mene", "Merian", "Meric", "Milielle", "Moniel", "Mornardl", "Nestal", "Nin", "Oges", "Panoit", "Phiencel", "Philulanie", "Phirrienele", "Rielle", "Rirne", "Riscel", "Rolston", "Rostorard", "Sele", "Sette", "Sintieve", "Stieve", "Stoine", "Sylbenitte", "Tailas", "Thierry", "Vanne", "Vette", "Viralaine", "Virmaulese", "Ysciele", "Yvienne"},
+          single = {"Danders", "Gaban", "Inwold"}
         },
         f = {
-          first = {"Dhaunayne"},
-          last = {"Aundae"},
-          single = {"Anirne", "Ardarume", "Calmaninde", "Camandil", "Celria", "Ciralinde", "Culumaire", "Cumanya", "Elante", "Eldafire", "Elenwen", "Erissare", "Erranil", "Estalenya", "Estirdalin", "Estoril", "Faire", "Fistelle", "Iirenoore", "Imare", "Iniel", "Irinwe", "Lorurmend", "Mirkrand", "Siltalaure", "Sirilonwe", "Taarie", "Tarerane", "Tenyeminwe", "Termanwe", "Viraninde"}
+          first = {"Abelle", "Aditte", "Ales", "Ama", "Amarie", "Arbene", "Arielle", "Aurane", "Aurnie", "Belene", "Cienne", "Dabienne", "Darene", "Derelle", "Edwinna", "Emusette", "Fasele", "Fasile", "Frelene", "Gulitte", "Helviane", "Heniele", "Janand", "Jeberilie", "Leles", "Lielle", "Lirielle", "Mabrelle", "Malielle", "Maline", "Maranique", "Marielle", "Marthe", "Masalinie", "Maurrie", "Melie", "Milie", "Muriel", "Pierlette", "Piernette", "Relie", "Rianciene", "Ronerelie", "Sosia", "Surane", "Synette", "Vienne", "Virene"},
+          last = {"Acques", "Adrard", "Adrognese", "Amedee", "Ancois", "Arthe", "Aurelie", "Aurilie", "Aurmine", "Beluelle", "Bielle", "Bienne", "Bierles", "Birian", "Bracques", "Broles", "Brutya", "Caristiana", "Charascel", "Charien", "Chriditte", "Cienne", "Dalomax", "Desele", "Dolbanitte", "Elbert", "Ence", "Endre", "Ephine", "Erelie", "Ergalla", "Fralinie", "Frenck", "Frernis", "Geles", "Gemain", "Genis", "Geontene", "Gernis", "Geves", "Gilelle", "Hastien", "Jeannie", "Jeline", "Jes", "Jolvanne", "Juillen", "Julalanie", "Kirbatha", "Laelippe", "Leoriane", "Liric", "Macile", "Madach", "Mannick", "Masolaude", "Masoriane", "Maston", "Matreinace", "Maul", "Maulinie", "Maurard", "Mene", "Merian", "Meric", "Milielle", "Moniel", "Mornardl", "Nestal", "Nin", "Oges", "Panoit", "Phiencel", "Philulanie", "Phirrienele", "Rielle", "Rirne", "Riscel", "Rolston", "Rostorard", "Sele", "Sette", "Sintieve", "Stieve", "Stoine", "Sylbenitte", "Tailas", "Thierry", "Vanne", "Vette", "Viralaine", "Virmaulese", "Ysciele", "Yvienne"},
+          single = {"Bovkinna", "Joslin", "Marelle"}
         }
       },
       imperial = {
@@ -940,45 +976,57 @@ return {
           last = {"Abitius", "Acicius", "Acilius", "Aerius", "Afronia", "Agrudilius", "Albarnian", "Albuttian", "Alleius", "Amatius", "Amiulusus", "Amphia", "Angius", "Antabolis", "Apinia", "Artorius", "Aurrus", "Autrus", "Baenius", "Berne", "Blonia", "Boss", "Burtilius", "Cadiusus", "Callonus", "Carbo", "Caro", "Catanius", "Catius", "Catraso", "Cedus", "Ceno", "Cerunia", "Cines", "Claevius", "Clanler", "Closcius", "Cnisia", "Colollius", "Conciatius", "Conician", "Cosades", "Crito", "Crunus", "Cullian", "Curio", "Denian", "Dergius", "Douar", "Duronia", "Entius", "Esdrecus", "Essagan", "Facian", "Famalius", "Fauseius", "Felannus", "Flaeus", "Flarugrius", "Flavonius", "Fulbenus", "Fulcinius", "Furotis", "Gabenagus", "Gabinia", "Gloriosus", "Granius", "Gravius", "Guard", "Hanotepelus", "Harmevus", "Harsinia", "Hateria", "Herennia", "Herennius", "Hers", "Hertarian", "Jannus", "Jucanis", "Jullalian", "Laecinnius", "Laenius", "Lalelius", "Leontiulonus", "Liore", "Livia", "Macrina", "Macro", "Magia", "Mantedius", "Maraennius", "Marius", "Maro", "Maximus", "Menanius", "Mercius", "Mevureius", "Mico", "Mido", "Muco", "Munia", "Musilchiotus", "Muspidius", "Mussillius", "Nigilius", "Nuccius", "Nuccusius", "Olcinius", "Ostorius", "Otiustiris", "Palenix", "Pelelius", "Petilia", "Pevengius", "Plalocius", "Platorius", "Plebo", "Ponius", "Pontanian", "Posuceius", "Pullia", "Pundus", "Puruseius", "Quarra", "Quaspus", "Rato", "Rulician", "Saccus", "Scerius", "Scinia", "Secunia", "Sialius", "Sibassius", "Siruliulus", "Talanian", "Tiragrius", "Truptor", "Tullius", "Tunifus", "Urgelian", "Urgusiso", "Urtius", "Uulentanus", "Valius", "Valodius", "Vandacia", "Vant", "Vantinius", "Varian", "Varo", "Varro", "Velvus", "Viciulus", "Vinipter", "Vitellius", "Vunnis"},
           single = {"Arenara", "Cinda", "Eloe", "Fammana", "Germia", "Leone", "Marara"}
         }
+      }
+    },
+    ["TR_Mainland.esm"] = {
+      ["wood elf"] = {
+        m = {
+          first = {"Aesithal", "Edheldur", "Elberond's", "Orns", "Thromil"},
+          last = {"Aren", "Corpse", "Favani", "Man-Eater", "Rufus", "Telrehn", "Tyavylch"},
+          single = {"Aelgor", "Aengilain", "Agalorn", "Agarond", "Algeoth", "Amranor", "Anedhil", "Angryon", "Angunamo", "Angunas", "Arfil", "Argorth", "Arodreth", "Atlagoth", "Bangorn", "Bone-Eater", "Bothil", "Bragthor", "Broldor", "Brolron", "Buttons", "Caelvor", "Caeringil", "Celenas", "Celerin", "Cindugar", "Conjur", "Dacinial", "Daenrin", "Danring", "Dathidor", "Deboth", "Delegor", "Dengos", "Derawin", "Derlethir", "Dervegal", "Dondolin", "Duramor", "Elimiran", "Ellegrin", "Enaeroth", "Engor", "Eradrann", "Eraldil", "Eralgor", "Ergor", "Erimir", "Eurilon", "Faengorn", "Faidolon", "Falawing", "Faldil", "Faldorn", "Falengar", "Falgil", "Falibin", "Falkoth", "Falring", "Falvir", "Faulbros", "Feladir", "Fethrath", "Filiros", "Fillim", "Findubor", "Firgus", "Firsel", "Gaelrin", "Gaelwaen", "Gallor", "Galthin", "Gandris", "Garamond", "Gelegal", "Geleros", "Geradimir", "Gildan", "Gilimeg", "Gilver", "Girdal", "Glan", "Glaugorm", "Glyffed", "Gnomey", "Golnolog", "Gondoril", "Gorim", "Grimdil", "Grin", "Gwilos", "Gwiras", "Haladir", "Haladroth", "Hayhiel", "Helver", "Hindonir", "Iglian", "Ilbarden", "Irgnan", "Irvileg", "Irwen", "Kaligoth", "Korwaen", "Maelros", "Maeneroth", "Margoth", "Marroth", "Medheleg", "Melgor", "Menelin", "Merandil", "Merengor", "Merik", "Minkis", "Miranor", "Miremos", "Miroleth", "Mordenor", "Morofor", "Moroleg", "Mudlap", "Nalem", "Namreth", "Nedheleg", "Nergoth", "Nilgor", "Nimbelor", "Nirungaer", "Olroth", "Omarcil", "Onomodril", "Orblos", "Orchengar", "Parandil", "Pelaniel", "Pherengor", "Ramael", "Randion", "Rigluth", "Rinbor", "Risilath", "Rithran", "Robiel", "Saugoth", "Silmanor", "Soril", "Sylgaer", "Synlroth", "Tarimar", "Tharmadalion", "Thaudil", "Thorilor", "Thrangor", "Thranlin", "Thromondor", "Thuringon", "Tolgorm", "Tynachos", "Undgarin", "Ungaron", "Ungodon", "Uurathor", "Vagoth", "Valakin", "Verenduin", "Virildor", "Vironor", "Vohur"}
+        },
+        f = {
+          first = {"Balis", "Irniwen"},
+          last = {"Aren", "Corpse", "Favani", "Man-Eater", "Rufus", "Telrehn", "Tyavylch"},
+          single = {"Aglaen", "Aligae", "Allynwen", "Anmoleth", "Aranwen", "Ardala", "Arnathiel", "Arrell", "Avirnadel", "Barelen", "Bariel", "Baurel", "Belgil", "Belnien", "Beyawen", "Bolawen", "Boldarwen", "Caerinthel", "Calledil", "Cardelon", "Celeduin", "Celendi", "Cirifae", "Cirtiel", "Cuuwen", "Dafiel", "Disela", "Elbewen", "Elegel", "Elegil", "Elegras", "Elphiril", "Emireth", "Enissa", "Erechel", "Estina", "Faniriah", "Faralval", "Farangil", "Faurinval", "Faurwin", "Filden", "Filnarmil", "Filnewen", "Foralia", "Forochel", "Geldii", "Gildaraen", "Glenara", "Glorynwen", "Gorinia", "Gweiwen", "Ingel", "Iraen", "Irari", "Irwaen", "Jerwen", "Ladil", "Laera", "Lalandel", "Laralwen", "Lierdal", "Linriah", "Liriel", "Lisette", "Lissandir", "Livila", "Loni", "Lorindil", "Lorlian", "Lornie", "Lorviel", "Manawi", "Mara", "Marathel", "Milberel", "Milbewen", "Milwen", "Mira", "Miriel", "Modogail", "Muruduin", "Naelrahil", "Nalfara", "Narth", "Natesse", "Nibbles", "Nilwen", "Ninnethel", "Nisirel", "Nivethil", "Physa", "Rumidriel", "Safin", "Sahia", "Samiail", "Sheawen", "Sielin", "Silgel", "Silhaenil", "Telaen", "Temisa", "Thauna", "Thirtrel", "Thoronhel", "Topela", "Ulla", "Uurhiel", "Vanwe", "Waelegir", "Wylniel"}
+        }
       },
       orc = {
         m = {
-          first = {"Atulg", "Azuk", "Bagamul", "Baronk", "Bashag", "Bazgulub", "Bogakh", "Borug", "Both", "Bugdul", "Bugharz", "Bugrash", "Bugrol", "Bumbub", "Burul", "Chaplain", "Dul", "Dular", "Duluk", "Duma", "Dumbuk", "Dumburz", "Dur", "Durbul", "Durgash", "Durz", "Durzol", "Durzub", "Durzum", "Fore", "Garothmuk", "Garzonk", "Gashna", "Ghamborz", "Ghamonk", "Ghoragdush", "Ghorlorz", "Glush", "Gnaw", "Grat", "Guarg", "Gurak", "Khadba", "Khagra", "Koffutto", "Largakh", "Lorbumol", "Lorzub", "Lugdum", "Lugrub", "Lurog", "Mash", "Matuk", "Mauhul", "Moghakh", "Morbash", "Mug", "Mugdul", "Muk", "Murag", "Murkub", "Murzol", "Muzgonk", "Nag", "Nar", "Nash", "Ogrumbu", "Olfin", "Olumba", "Optio", "Orakh", "Rogdul", "Shakh", "Shamar", "Shamob", "Shargam", "Sharkub", "Shat", "Shazgob", "Shulong", "Shura", "Shurkul", "Shuzug", "Snaglak", "Snakha", "Snat", "Ugdumph", "Ughash", "Ulam", "Umug", "Uram", "Urim", "Urul", "Urzog", "Ushamph", "Ushat", "Yadba", "Yak", "Yam", "Yambagorn", "Yambul", "Yargol", "Yashnarz", "Yatur"},
-          last = {"Bologra", "Gilgar", "Ogrul", "Paw", "Tooth", "gor-Burish", "gor-Shulor", "gra-Gulfim", "gra-Luzgan", "gro-Agadbu", "gro-Aglakh", "gro-Atumph", "gro-Azorku", "gro-Badbu", "gro-Bagdub", "gro-Bagrat", "gro-Bagul", "gro-Bar", "gro-Bashnag", "gro-Batul", "gro-Bogamakh", "gro-Bogla", "gro-Boglar", "gro-Bogrol", "gro-Bolak", "gro-Borbog", "gro-Bug", "gro-Bugarn", "gro-Bulag", "gro-Bularz", "gro-Bulfim", "gro-Bulfish", "gro-Burol", "gro-Buzga", "gro-Dul", "gro-Dula", "gro-Dulob", "gro-Dumul", "gro-Dumulg", "gro-Durga", "gro-Durug", "gro-Dush", "gro-Ghash", "gro-Gholfim", "gro-Ghorak", "gro-Glorzuf", "gro-Gorzog", "gro-Grambak", "gro-Kashug", "gro-Khagdum", "gro-Kharbush", "gro-Khash", "gro-Khashnar", "gro-Khazor", "gro-Lag", "gro-Lagdub", "gro-Largum", "gro-Lazgarn", "gro-Logrob", "gro-Lumbuk", "gro-Lurkul", "gro-Magrish", "gro-Mar", "gro-Marob", "gro-Mashnar", "gro-Mogduk", "gro-Moghakh", "gro-Mulakh", "gro-Murgol", "gro-Muzgub", "gro-Muzgur", "gro-Ogar", "gro-Ogdum", "gro-Olor", "gro-Orbuma", "gro-Rugob", "gro-Rush", "gro-Rushub", "gro-Shadbuk", "gro-Shagdub", "gro-Shagdulg", "gro-Shagrak", "gro-Shagramph", "gro-Shak", "gro-Shamub", "gro-Sharga", "gro-Shatub", "gro-Shazog", "gro-Shugham", "gro-Shumba", "gro-Skandar", "gro-Snagdu", "gro-Ufthamph", "gro-Ular", "gro-Ulfimph", "gro-Ulfish", "gro-Urgak", "gro-Ushug", "gro-Ushul", "gro-Uzgurn", "gro-Uzuk", "gro-Yagarz", "gro-Yak", "gro-Yarzol"},
-          single = {"Dreggs", "Gakkenfeld", "Ra'Gruzgob", "Umbra"}
+          first = {"Aghoz", "Aghzank", "Agrob", "Agronak", "Ahakh", "Anbarnag", "Anrug", "Aratrog", "Azorku", "Baluk", "Barag", "Barathmuk", "Bashmad", "Bazug", "Benzul", "Bharnag", "Bogamul", "Bolg", "Boraz", "Borgath", "Borgrum", "Bork", "Borkul", "Bragash", "Bragraz", "Bugak", "Bugdul", "Burguk", "Carzog", "Derzub", "Dolg", "Dorash", "Dorog", "Dorokh", "Dugrul", "Durab", "Durnub", "Durnug", "Dushkul", "Ebakar", "Ferag", "Gadug", "Gakken", "Garash", "Gard", "Garg", "Garmok", "Garmug", "Garonag", "Garstal", "Garukh", "Garz", "Gashanarz", "Gazash", "Gazorgah", "Ghamonk", "Ghamu", "Ghamul", "Ghaturg", "Ghorub", "Glomork", "Golgrom", "Gomak", "Gormag", "Gortush", "Gorug", "Gorz", "Grak", "Gramph", "Grasharz", "Grath", "Grazgob", "Grizgob", "Groshar", "Grulug", "Grum", "Grunk", "Grush", "Gruznak", "Gudurn", "Gugragin", "Gular", "Gurd", "Gurz", "Gurzul", "Horgrum", "Hozgub", "Hurgun", "Jung", "Khadba", "Kharg", "Kharsh", "Khazor", "Khazuln", "Korog", "Krog", "Kugan", "Kurgan", "Kurzha", "Lagrog", "Ligrod", "Lish", "Loghorz", "Lorbash", "Lorbul", "Lugdulg", "Lurbozog", "Lurog", "Malpeg", "Marug", "Marzug", "Mashag", "Mashug", "Mazrol", "Mogduk", "Moghnat", "Mok", "Mugrub", "Mulah", "Mulur", "Murag", "Murborg", "Murgrud", "Murzush", "Mutilated", "Muzg", "Muzgonk", "Nash", "Nol", "Nyshu", "Obguz", "Obul", "Oglub", "Ogrub", "Ogrul", "Olfim", "Olfin", "Ollug", "Orgog", "Orhak", "Orkrat", "Orlukh", "Orolag", "Orzuk", "Ragamul", "Ragbul", "Ragok", "Ragosh", "Ragru", "Rathog", "Rogash", "Rogdul", "Rogmar", "Rokaug", "Sag", "Shadar", "Sharak", "Sharkub", "Sharod", "Shazgul", "Shundrag", "Shurgak", "Skulzak", "Slooma", "Tharag", "Tharkul", "Tinrak", "Tugrat", "Ugdul", "Uluk", "Urmok", "Urmuk", "Urzog", "Urzul", "Ush", "Varug", "Yadba", "Yaguz", "Yak", "Yam", "Yargol", "Yarnag", "Yarrag", "Yasumak", "Yozth", "Yurmuk", "Zurog"},
+          last = {"Bandit", "Lagdum", "Yaban", "gra-Dubdag", "gra-Kamaz", "gro-Agum", "gro-Aguz", "gro-Argal", "gro-Armuz", "gro-Arog", "gro-Atorag", "gro-Atulg", "gro-Azg", "gro-Bagat", "gro-Bagrat", "gro-Bagul", "gro-Bardog", "gro-Bash", "gro-Bashug", "gro-Bashzar", "gro-Boga", "gro-Boglar", "gro-Bolgo", "gro-Borbul", "gro-Borgum", "gro-Brokbub", "gro-Brusar", "gro-Bugrash", "gro-Bulg", "gro-Bulug", "gro-Bura", "gro-Burbak", "gro-Burku", "gro-Dak", "gro-Dhaluk", "gro-Domak", "gro-Dorga", "gro-Dragrub", "gro-Drethan", "gro-Drol", "gro-Drunzub", "gro-Drushkul", "gro-Drushl", "gro-Dugal", "gro-Dugum", "gro-Dulbog", "gro-Dumag", "gro-Dumbuk", "gro-Dumul", "gro-Durgag", "gro-Durin", "gro-Durmok", "gro-Durnabag", "gro-Dush", "gro-Gadurok", "gro-Gakkash", "gro-Garabuk", "gro-Garbul", "gro-Garrok", "gro-Gatog", "gro-Gayash", "gro-Gazol", "gro-Ghash", "gro-Ghashur", "gro-Gluk", "gro-Glunrum", "gro-Golfimbulz", "gro-Gorbol", "gro-Grash", "gro-Grohl", "gro-Grug", "gro-Grulam", "gro-Grulok", "gro-Grung", "gro-Guk", "gro-Gulfim", "gro-Gulfis", "gro-Gum", "gro-Guzgal", "gro-Hakat", "gro-Hartgrak", "gro-Hazor", "gro-Hersgrun", "gro-Hruz", "gro-Kadrun", "gro-Kaga", "gro-Kargam", "gro-Karrg", "gro-Kashak", "gro-Khagan", "gro-Kharza", "gro-Kharzug", "gro-Khash", "gro-Khatig", "gro-Korog", "gro-Largash", "gro-Largum", "gro-Lash", "gro-Lorg", "gro-Lugdum", "gro-Lumbuk", "gro-Madrag", "gro-Magal", "gro-Maglakh", "gro-Maraguk", "gro-Marazuk", "gro-Marg", "gro-Marnat", "gro-Martag", "gro-Mathog", "gro-Melukh", "gro-Meridius", "gro-Mogok", "gro-Morgub", "gro-Mugluk", "gro-Muk", "gro-Mulag", "gro-Mullug", "gro-Murug", "gro-Murzol", "gro-Muzar", "gro-Muzbog", "gro-Muzgalg", "gro-Muzgash", "gro-Nag", "gro-Nagat", "gro-Naggo", "gro-Nar", "gro-Nasdakh", "gro-Nashak", "gro-Nasim", "gro-Nimug", "gro-Nolob", "gro-Nugok", "gro-Nurguls", "gro-Nuzh", "gro-Obruglak", "gro-Ollog", "gro-Olurba", "gro-Onmug", "gro-Orgul", "gro-Orhak", "gro-Othmog", "gro-Rolgash", "gro-Shadbu", "gro-Shadbuk", "gro-Shag", "gro-Shagrot", "gro-Shak", "gro-Shalug", "gro-Sham", "gro-Sharbazug", "gro-Sharga", "gro-Shat", "gro-Shob", "gro-Shum", "gro-Shumma", "gro-Thuk", "gro-Torg", "gro-Uftheg", "gro-Ugrum", "gro-Ungbuk", "gro-Urag", "gro-Uruka", "gro-Ushar", "gro-Uthig", "gro-Uulnag", "gro-Uzuk", "gro-Vivec", "gro-Vosh", "gro-Winakh", "gro-Yadba", "gro-Yagak", "gro-Yagarz", "gro-Yalagrump", "gro-Yam", "gro-Yarul", "gro-Yozgash", "gro-Zugh", "gro-Zurgh"},
+          single = {"Agwort", "Budak", "Ferukh", "Grodagul", "Grugasha", "Lurgo", "Lurkus", "Magmash", "Muzgnok", "Olumg", "Scavenger", "Villug", "Vorguk"}
         },
         f = {
-          first = {"Agrob", "Badbog", "Bashuk", "Bogdub", "Bugdurash", "Bula", "Bulak", "Bulfim", "Bum", "Burub", "Burzob", "Dura", "Durgat", "Durz", "Gashnakh", "Ghob", "Glasha", "Glob", "Gluronk", "Gonk", "Grat", "Grazob", "Gulfim", "Kharzug", "Lagakh", "Lambug", "Lazgar", "Mogak", "Morn", "Murob", "Murzush", "Nargol", "Orbul", "Ragash", "Rolfish", "Rulfim", "Shadbak", "Shagar", "Shagdub", "Sharn", "Sharog", "Shelur", "Uloth", "Ulumpha", "Urzoth", "Urzul", "Ushug", "Yazgash"},
-          last = {"gra-Agum", "gra-Bamog", "gra-Bargamph", "gra-Bat", "gra-Boga", "gra-Bogharz", "gra-Bol", "gra-Borbul", "gra-Bulfim", "gra-Burbug", "gra-Dugul", "gra-Durog", "gra-Gashel", "gra-Gat", "gra-Ghasharzol", "gra-Gholob", "gra-Glurkub", "gra-Gurakh", "gra-Gurub", "gra-Kharz", "gra-Khatub", "gra-Loghash", "gra-Logob", "gra-Lorga", "gra-Lumob", "gra-Lurn", "gra-Magar", "gra-Mughol", "gra-Muk", "gra-Murug", "gra-Murz", "gra-Muzgob", "gra-Ogdub", "gra-Olurba", "gra-Rimph", "gra-Sharbag", "gra-Sharob", "gra-Sharolg", "gra-Shug", "gra-Shugarz", "gra-Shula", "gra-Shuzgub", "gra-Snagarz", "gra-Uftharz", "gra-Ugruma", "gra-Ulfish", "gra-Ushar", "gra-Yargul"},
-          single = {"Sloomalah"}
+          first = {"Alukh", "Arga", "Bashuk", "Batshubzub", "Bazag", "Bolugbeka", "Borgrara", "Bulak", "Burahk", "Burzoga", "Charna", "Dalga", "Droka", "Dugra", "Durga", "Gabol", "Garak", "Gharabug", "Ghurmag", "Glash", "Golga", "Gondubaga", "Gorbohaz", "Gorpa", "Gradrak", "Grala", "Grash", "Gratab", "Grogak", "Grumgha", "Gulza", "Gura", "Gurma", "Hagrat", "Helakh", "Itub", "Kharal", "Kharga", "Kragorna", "Kroma", "Laga", "Lakhazga", "Larzgug", "Lash", "Latag", "Lazgak", "List", "Logru", "Lunda", "Lurkh", "Megruk", "Mirsha", "Mogak", "Mogorba", "Murob", "Murzgol", "Murzush", "Narla", "Nogra", "Nul", "Opga", "Porga", "Rakega", "Roshaga", "Rulka", "Shabeg", "Shaga", "Shaila", "Shanna", "Sharmul", "Sharnoga", "Shavra", "Shelza", "Shen", "Shuk", "Thoga", "Torga", "Udai", "Uftheg", "Ugdul", "Ulaga", "Ulg", "Ulgo", "Ulka", "Urashgal", "Uratag", "Urkarn", "Urzoga", "Ushugoba", "Ushuta", "Usugh", "Utaga", "Utrukha", "Yaga", "Yagish", "Yazgash", "Zhug"},
+          last = {"gra-Aglomph", "gra-Agrop", "gra-Aragrash", "gra-Avrug", "gra-Azorku", "gra-Balgran", "gra-Balog", "gra-Bashamd", "gra-Bashzar", "gra-Boghuz", "gra-Bol", "gra-Bolg", "gra-Brok", "gra-Buk", "gra-Bumshand", "gra-Burish", "gra-Burkol", "gra-Burub", "gra-Desius", "gra-Dhaluk", "gra-Dogosh", "gra-Dratt", "gra-Durga", "gra-Gat", "gra-Gazab", "gra-Ghoth", "gra-Gorob", "gra-Grazgob", "gra-Gromul", "gra-Grug", "gra-Gulath", "gra-Gulfis", "gra-Gurakh", "gra-Gurash", "gra-Gurub", "gra-Horg", "gra-Ilnog", "gra-Kogr", "gra-Kurnra", "gra-Lagrob", "gra-Lamok", "gra-Largakh", "gra-Lash", "gra-Lashakh", "gra-Lhaz", "gra-Lokra", "gra-Lorga", "gra-Lorgo", "gra-Lorgob", "gra-Lortug", "gra-Lugdum", "gra-Lumbak", "gra-Magar", "gra-Maghuk", "gra-Magrish", "gra-Mal", "gra-Malazg", "gra-Marburz", "gra-Matra", "gra-Mizra", "gra-Mohl", "gra-Morg", "gra-Mugluk", "gra-Murda", "gra-Murz", "gra-Muztub", "gra-Naga", "gra-Ningul", "gra-Nogosh", "gra-Obor", "gra-Omphub", "gra-Orbuma", "gra-Osgul", "gra-Ratash", "gra-Shagdub", "gra-Shago", "gra-Shagrod", "gra-Shargakh", "gra-Shavra", "gra-Shelur", "gra-Shogar", "gra-Shugurz", "gra-Shula", "gra-Shulg", "gra-Shumma", "gra-Threg", "gra-Tul", "gra-Tuzk", "gra-Ubrak", "gra-Ushar", "gra-Ushul", "gra-Vatok", "gra-Warius", "gra-Yulat", "gra-Zugnor", "gro-Larok"},
+          single = {"Dzro-gul", "Mogabul", "Murna", "Nakhragob"}
+        }
+      },
+      ["high elf"] = {
+        m = {
+          first = {},
+          last = {"Corpse", "Eleanor", "Mano", "Ovidens", "Verelnim", "Victim"},
+          single = {"Acarynel", "Adrieldan", "Ahtimbar", "Akintal", "Alacarun", "Alcaro", "Alenial", "Ambartano", "Ancasarion", "Angair", "Anirwen", "Anythonco", "Arandail", "Armaranco", "Aronil", "Artalamel", "Athryil", "Benelion", "Calandon", "Caliassadil", "Celmen", "Chalamirco", "Curundil", "Cyrtillor", "Cyrtumir", "Danshar", "Destarmion", "Durimo", "Elenandil", "Elmonder", "Ergalinar", "Ertyerno", "Fadanawe", "Fagerihallis", "Falicano", "Falinerron", "Fandalamil", "Farandrano", "Faricel", "Firiquen", "Galdalior", "Gelaron", "Gindaman", "Glalindil", "Gorenmaar", "Hafinsil", "Heceril", "Hyaril", "Illinith", "Ilwen", "Imenthil", "Iridor", "Iriviodon", "Itermerel", "Ituselquar", "Kathellomar", "Kelainyl", "Kelbernil", "Kelkemmello", "Kelnasstolian", "Lannenrionvus", "Lindalnen", "Lissandra", "Lonil", "Maeracaine", "Meramircil", "Merlador", "Nelanil", "Nelawynn", "Nemendoril", "Nolidrando", "Ocrulun", "Ohmonir", "Olandro", "Olcerion", "Olnath", "Onnurdil", "Ontomaral", "Osananil", "Qannirin", "Quilmaro", "Radeco", "Raenor", "Rugalmil", "Rylyarimmir", "Salsiancilmion", "Silvenoth", "Sindaco", "Soramil", "Taleran", "Talision", "Taralkar", "Taranon", "Tarayanenquen", "Taurwynn", "Telinios", "Tilrianro", "Tureyvendil", "Tyeantar", "UIwaron", "Ultern", "Ultilo", "Undilaril", "Unralumar", "Uusantar", "Vilungil", "Vorunaryon", "Vulanil", "Yamocar"}
+        },
+        f = {
+          first = {"Clelia", "Dalave", "Drained", "Janandale's", "Qowenfaare", "Taarume's", "Warden"},
+          last = {"Corpse", "Eleanor", "Mano", "Ovidens", "Verelnim", "Victim"},
+          single = {"Adalerine", "Amatarya", "Ambarmetta", "Arivanya", "Calaciren", "Calmanvanya", "Celdora", "Cellitara", "Celtylinwe", "Cinlante", "Ciralirand", "Coronwe", "Cortaraine", "Cululenwen", "Culute", "Cyertil", "Diranya", "Elalenya", "Elaninde", "Eldale", "Eldaminwe", "Elencarya", "Elenline", "Elloondale", "Elumaire", "Endinalas", "Erisel", "Estirdar", "Estirya", "Estoril", "Ethalvora", "Famarinde", "Fauryona", "Felespyre", "Fenare", "Fistirne", "Galenpyre", "Garhildor", "Gwynern", "Hierafil", "Hyarnwe", "Ilumnawe", "Ilyunwe", "Imkrand", "Irenoore", "Lissaire", "Lorinala", "Lorumenwe", "Manasenya", "Micarya", "Miriaya", "Mirinde", "Muunya", "Narelinde", "Narusya", "Nelaine", "Niramindra", "Nirwane", "Olcarya", "Palodonwe", "Palosenya", "Pelmenwe", "Perelante", "Pyreiwe", "Qaidilwe", "Qorandilia", "Rirne", "Rulene", "Scavenger", "Siltalma", "Stirelin", "Suranwe", "Taaria", "Tarerume", "Telynawarie", "Umanya", "Uraanwen", "Vandierel", "Vayryne", "Vindarenya"}
         }
       },
       khajiit = {
         m = {
-          first = {},
-          last = {"Habasi"},
-          single = {"Baadargo", "Dro'Barri", "Dro'Qanar", "Dro'Sakhar", "Dro'Shavir", "Dro'Tasarr", "Dro'Zah", "Dro'Zaymar", "Dro'Zhirr", "Dro'zharim", "J'Dato", "J'Dhannar", "J'Jarsha", "J'Jazha", "J'Kara", "J'Raksa", "J'Rasha", "J'Saddha", "J'Zamha", "J'Zhirr", "Jo'Ren-Dar", "Jo'Thri-Dar", "Jobasha", "Joshur", "M'Shan", "Ma'Dara", "Ma'Jidarr", "Ma'Khar", "Ma'Zahn", "Qa'Dar", "Ra'Karim", "Ra'Kothre", "Ra'Mhirr", "Ra'Sava", "Ra'Virr", "Ra'Zahr", "Ra'Zhid", "Ri'Darsha", "Ri'Dumiwa", "Ri'Shajirr", "Ri'Vassa", "Ri'Zaadha", "S'Bakha", "S'Radirr", "S'Rava", "S'Raverr", "S'Renji", "S'Vandra", "Sholani", "Thengil", "Urjorad", "Wadarkhu"}
+          first = {"Tien"},
+          last = {"Ha'Zan", "Ineni", "Mirranzij"},
+          single = {"Abashnir", "Ahabhu", "Aillijar", "Ajahni", "Ardrashar", "Bashabasha", "Bassazahn", "Bazark", "Chadar-Dro", "Chedirr", "Dar'Desha", "Dar'Hejo", "Dar'Yeshro", "Datjorjab", "Datmir-Ri", "Dato-Dro", "Dhanjirr", "Dirradhdar", "Do'Kirr", "Do'Mashirr", "Do'Zhisi", "Draba", "Drabanar", "Dro'Dar", "Dro'Dato", "Dro'Jaaban", "Dro'Jana", "Dro'Jorr", "Dro'Khatsir", "Dro'Saba", "Dro'Zajirr", "Dro'Zhashu", "Dro-Shilkar", "Drojar", "Drovenal", "Drudzo", "Flirurah", "Ga'Marr", "Gajavr", "Gal'Gah", "Gro'Jag", "Haj'Ralah", "Hi'Vashir", "Ilveshirr", "J'Barrahn", "J'Dana", "J'Hanir", "J'Hasnir", "J'Kalarr", "J'Zahr", "J'Zoro", "Ja'Basska", "Ja'Daada", "Ja'Jabba", "Ja'Sahrad", "Ja'Zinsi", "Jabar", "Jarva", "Jhara-Jo", "Jhasa-Dar", "Jhavakhu", "Jheja-Ri", "Jherima-Do", "Ji'Mohirr", "Ji'Risdirr", "Ji'Zirr", "Jo'Agghu", "Jo'Kaar", "Jo'Kazh", "Jo'Mothra", "Jo'Taharji", "Jo-ranthra", "Jobada", "Jobirim", "Jodarr", "Jonarra", "K'Jazma", "K'Lam", "K'Laraaj", "Ka'Jada", "Ka'Minhir", "Ka'Ralaj", "Ka'Rizir", "Khariz", "Kijaar", "Kiseen", "Kobahirr", "Kr'Masi", "M'Ranja", "M'Tashra", "Ma'Dato", "Ma'Fadrash", "Ma'Jhad", "Ma'Ratha", "Ma'Sava", "Ma'Surr", "Ma'Vhar", "Mahhjat", "Marvirr", "Mashur", "Masshu", "Mauragghu", "Mihirr-Jo", "Misarha", "Mitsos", "Mjara", "Mr'Kasi", "Mul'Azitz", "Nishahi", "Nizo'Dar", "Onasha", "Pa'Mhirr", "Parjho", "Qa'Jarri", "Qa'Varrverr", "Qen-Verr", "R'Khipe", "R'Vana", "Ra'Aksa", "Ra'Gurejad", "Ra'Kil", "Ra'Lasak", "Ra'Mahrah", "Ra'Majiris", "Ra'Meale", "Ra'Mushirr", "Ra'Saz", "Ra'Zhirr", "Ra'Zihad", "Raferjirr", "Rajasi", "Rajjma", "Rak'Minharr", "Raksada", "Raksadarg", "Rarashah", "Razamar", "Ressirr", "Ri'Dato", "Ri'Jardha", "Ri'Vihirr", "Ri'Zadhur", "Ribanir-Ma", "Riddrs", "Rradirr", "S'Baad", "S'Baadar", "S'Bardugo", "S'Drassa", "S'Qitha", "S'Rajan", "S'Rashish", "S'Vaar", "S'Varr", "S'Vosh", "Sa'Griet", "Sa'Halta", "Saadraiq", "Sakhu", "Sakri-Jo", "Sashar", "Sasharadh", "Shada", "Shaj'Ra", "Shalivirr", "Shirrannir", "Sr'Rathr", "Sugar-Tooth", "Tejirr", "Thar-dar'Datta", "Tobazur", "Tsrazo", "Urraaj", "Vajba", "Varvaakhu", "Vi'Rocco", "Vika", "Virr", "Wadargo", "Za'Bar", "Zarjirr", "Zhajirr", "Zhashin-Do", "Zhirasha", "Zhirr", "Ziir", "Zinzarr"}
         },
         f = {
-          first = {"Sugar-Lips"},
-          last = {"Habasi"},
-          single = {"Abanji", "Adanja", "Addhiranirr", "Adharanji", "Affri", "Ahdahni", "Ahdni", "Ahdri", "Ahjara", "Ahnarra", "Ahnassi", "Ahndahra", "Ahnisa", "Ahzini", "Aina", "Ajira", "Anjari", "Arabhi", "Aravi", "Ashidasha", "Bahdahna", "Bahdrashi", "Baissa", "Bhusari", "Chirranirr", "Dahleena", "Dahnara", "Ekapi", "Harassa", "Idhassi", "Inerri", "Inorra", "Kaasha", "Khamuzi", "Khazura", "Khinjarsi", "Kiseena", "Kishni", "Kisimba", "Kisisa", "Nisaba", "Rabinna", "Shaba", "Shivani", "Shotherra", "Tsabhi", "Tsajadhi", "Tsalani", "Tsani", "Tsiya", "Tsrazami", "Ubaasi", "Udarra", "Unjara", "Vanjirra", "Zahraji"}
+          first = {"Brass-Claws", "Silver-Paws"},
+          last = {"Ha'Zan", "Ineni", "Mirranzij"},
+          single = {"Abadhaha", "Abashi", "Adanji", "Ahdarra", "Ahhazi", "Ahnaissa", "Ahniri", "Ahnjara", "Aibhi", "Ainssa", "Anjzhirra", "Anuzirra", "Asabah", "Atarfji", "Ayahni", "Baijaya", "Baisfa", "Baisti", "Balazala", "Bhafaja", "Bhairr-Na", "Bhiheja", "Cha'Hara", "Cha'Hirr", "Chadni", "Cheshissa", "Chishako", "Clabora", "Daaga", "Darra", "Darvashi", "Diniah", "Drabashti", "Drasha", "Habsanji", "Habsibi", "Hanniri", "Hapi", "Idhara", "Ihnirra", "Inazzir", "Ineni", "J'Zina", "Jabaniji", "Jakita", "Jamanha", "Janerra", "Javarra", "Jerra", "Jidirri", "K'Sharbhia", "Kaasvati", "Kenjirha", "Khaasra", "Khajari", "Kharami", "Khemura", "Kimala", "Kinishi", "Kiri", "Kirusha", "Kisava", "Kishapi", "Kishasari", "Lijarra", "M'Shara", "Ma'Amiki", "Ma'Zhirr", "Mahkan", "Manasabi", "Mashissiri", "Masurinja", "Maurrisha", "Miaribhi", "Misirra", "Mizani", "Moshira", "Mr'Masi", "Nabbanji", "Nabbari", "Nanko", "Natkharra", "Neeshar", "Niksija", "Niobana", "Nirmsasi", "Nirrassa", "Nirrinirri", "Nuhanapi", "Pirah", "Polanna", "Raasra", "Rael", "Rajarri", "Ranji", "Riinavi", "Rinassu", "Risbanji", "Rozarra", "S'Rabhi", "S'Vira", "Sabha", "Sabhira", "Samtarra", "Sazuzi", "Sehnarra", "Shabhi", "Shabhira", "Shaira", "Shala-ra", "Shanda", "Shasheej", "Shenjirra", "Sovanja", "Srajirr", "Syisha", "Tayaleeri", "Traaqiva", "Tsahsi", "Tsanji", "Tsasthavi", "Tsimata", "Ubajari", "Udanji", "Urrabi", "Uttrashi", "Vanraji", "Varvasya", "Zabshi", "Zahraji", "Zahrajma", "Zakrazaa", "Zayshirra", "Zhindiki", "Zhinjirra", "Zubhisi"}
         }
       },
-      ["wood elf"] = {
-        m = {
-          first = {"New-Shoes", "Smokey"},
-          last = {"Bragor", "Dorn'ke", "Morth"},
-          single = {"Agarond", "Allimir", "Alveleg", "Amring", "Anglalos", "Anruin", "Arannir", "Arathor", "Baradras", "Berengeval", "Bolrin", "Brallion", "Brithroth", "Brolmir", "Celegorn", "Clendil", "Cun", "Dangor", "Dirding", "Dondir", "Elegal", "Eloroth", "Endring", "Engaer", "Eradan", "Erradan", "Erval", "Faldan", "Fargoth", "Faulgor", "Fillin", "Findulain", "Foronir", "Gaeldol", "Galmir", "Galthragoth", "Gazalem", "Gerrilgor", "Glaum", "Glonagoth", "Godros", "Gorchalas", "Hingor", "Meldor", "Menelras", "Minedhel", "Minglos", "Monthadan", "Nalion", "Nedhelas", "Nedhelorn", "Pegasai", "Peragon", "Rithrannir", "Tarhiel", "Thoromlallor", "Thoronor", "Tuundir", "Ulwaen"}
-        },
-        f = {
-          first = {"Hyna"},
-          last = {"Bragor", "Dorn'ke", "Morth"},
-          single = {"Aerin", "Aglaril", "Arangaer", "Aranwen", "Ardhil", "Aredhel", "Bauril", "Baurin", "Berwen", "Borwen", "Celegil", "Cirwedh", "Cuunel", "Distel", "Dondreth", "Dothiel", "Dothruviel", "Eindel", "Elegnan", "Elphiron", "Emelin", "Eraldil", "Estinan", "Falion", "Fara", "Filbeneth", "Galbedir", "Galdiir", "Gelduin", "Gildan", "Giningil", "Glathel", "Iingail", "Indrel", "Irwaen", "Kirsty", "Liette", "Lorchel", "Menelin", "Milbereth", "Nael", "Natesse", "Nathien", "Nilioniel", "Nona", "Penglithil", "Radras", "Samia", "Thaeril"}
-        }
-      }
-    },
-    ["TR_Mainland.esm"] = {
       nord = {
         m = {
           first = {"Advarr", "Aljef", "Alvmund", "Balfhe", "Banjar", "Bjeld", "Borgas", "Byrnalf", "Dagmund", "Dissected", "Eolf", "Eormar", "Erjal", "Forjda", "Frabert", "Frodrygg", "Froki", "Gnaldr", "Greedy", "Hagar", "Haki", "Hakron", "Halfbret", "Hanmar", "Harald", "Harold", "Hauthulf", "Hjerl", "Hlorgir", "Hogrunn", "Hreilund", "Hrongal", "Hvaldur", "Hvithar", "Ilfrid", "Ingimarr", "Ingmund", "Irgvir", "Isal", "Itdall", "Jerulf", "Jolfgaer", "Jyrrlund", "Kalnir", "Kerlag", "Kettigrim", "Kolum", "Kolvaar", "Konn", "Korl", "Kuvir", "Llorn", "Odming", "Olfvur", "Radgarth", "Rald", "Rannveig", "Regin", "Regling", "Rifskald", "Sigi", "Sirbern", "Sjonskir", "Svarti", "Tharl", "Thonr", "Thorleif", "Thorvild", "Torbald", "Uffgir", "Ungrich", "Valrik", "Var", "Vroge", "Yldir", "Yngskar", "Ynmor", "Yrgjol", "Ysmund"},
@@ -989,18 +1037,6 @@ return {
           first = {"Agretha", "Angis", "Ardi", "Auja", "Brumjolfa", "Deoiridh", "Drunna", "Edjod", "Ensi", "Eyfin", "Eyge", "Fangi", "Firna", "Fjossa", "Froljir", "Grifa", "Havfreija", "Hedska", "Helsanni", "Helvikke", "Herma", "Hilfrid", "Hjortyn", "Hrida", "Hrota", "Iela", "Inge", "Ingirid", "Ioma", "Jarna", "Jorna", "Kalna", "Katka", "Kjolrun", "Krykka", "Leite", "Mette", "Mjoldine", "Olfynne", "Rilki", "Siflana", "Skalla", "Sofri", "Suseir", "Turunstrid", "Vakra", "Welfrid"},
           last = {"Amber-Throat", "Belly-Kicker", "Bird-Caller", "Bitter-Wind", "Black-Briar", "Black-Eyes", "Black-Hull", "Black-Tooth", "Bleak-Saw", "Blond-Dyed", "Bloody-Ankle", "Blueheart", "Blunt-Strike", "Brave-Dreamer", "Brave-Pot", "Cloud-Fletched", "Cloud-Striker", "Coin-Biter", "Cold-Dust", "Copper-Dawn", "Coral-Crowned", "Corpse", "Curled-Silver", "Dark-Worth", "Dry-Roarer", "Eagle-Eye", "Elk-Cleave", "Fair-Hair", "Far-Home", "Fire-Braid", "Fire-Eater", "Fire-Hand", "Fire-Toe", "Fire-Wave", "Firm-Hand", "Flaxen-Dance", "Flicker-Fist", "Foggy-Spawn", "Fox-Ear", "Free-Bear", "Gale-Blown", "Garnet-Cord", "Gold-Hound", "Great-Mane", "Green-Foot", "Green-Hull", "Green-Quill", "Grey-Knocker", "Grey-Wind", "Guar-Leg", "Half-Orc", "Half-Storm", "Harrow-Hand", "Hearth-Friend", "Hearth-heart", "Heavy-Breath", "Hofmund", "Ice-Jail", "Idle-Mind", "Ink-Spill", "Iron-Grip", "Iron-Skull", "Jelfson", "Keen-Eye", "Keen-Eyed", "Late-Arriver", "Light-Kissed", "Long-Face", "Long-Mane", "Long-Traveled", "Many-Wake", "Merry-Gallows", "Mist-Foot", "Moon-Beam", "Oaken-Cave", "Oath-Teller", "Orange-Gut", "Pale-Trick", "Red-Lung", "Rime-Flame", "River-Dipped", "Road-Breaker", "Rope-Rhyme", "Salt-Blood", "Salt-Mouth", "Sea-Weary", "Shield-Wright", "Shoal-Flare", "Silver-Tongue", "Sly-Wick", "Small-Handle", "Sour-Moor", "Spine-Crusher", "Split-Veil", "Stage-Hand", "Steady-Hand", "Steel-Eye", "Steel-Skin", "Steelfist", "Stone-Eye", "Stone-Hand", "Strong-Voice", "Swift-Oak", "Thrall-Bound", "Too-Sure", "Tree-Feller", "Troll-Tongue", "Two-Door", "Two-Knives", "Viper-Fang", "Wavebreaker", "Whalebane", "White-Bear", "White-Gale", "Wicked-Tongue", "Wicket-Keeper", "Wind-Whisker", "Wolfheart", "Wood-Eye", "Yellow-Mane", "Yfrac"},
           single = {"Alehire", "Anifa", "Brena", "Bruvilde", "Brynna", "Brysten", "Butilde", "Edel", "Elisa", "Elvilde", "Erfjol", "Eska", "Fafni", "Fjeda", "Fjokra", "Fritsig", "Fryfryd", "Gidfryd", "Greidla", "Grelgi", "Gudrunda", "Haema", "Haffrid", "Hansa", "Heafida", "Heddvi", "Helna", "Helsanda", "Helstrid", "Hilsa", "Hjoorla", "Hjorvana", "Hjotra", "Holveig", "Hrortrid", "Hulga", "Hulge", "Hull", "Ireth", "Isyr", "Jasche", "Jorgrid", "Josa", "Karsa", "Katjuna", "Kingred", "Kirste", "Letsi", "Letthilde", "Lisaa", "Lysvid", "Mettne", "Natasia", "Niksi", "Njelfa", "Nohja", "Nyla", "Olje", "Pela", "Petra", "Riksolda", "Shorveig", "Sjelva", "Skjorrika", "Skylda", "Sonfid", "Sotkja", "Thura", "Urvari", "Ute", "Valeti", "Wolsta", "Yoma", "Zeryl"}
-        }
-      },
-      breton = {
-        m = {
-          first = {"Achane", "Addert", "Adric", "Adwig", "Alomon", "Alvaren", "Alynward", "Amandin", "Andelard", "Antoine", "Arniel", "Arquebald", "Arthiele", "Astien", "Barel", "Barthel", "Bertran", "Bradon", "Breynard", "Caemon", "Ceordo", "Chatal", "Clovo", "Connor", "Corane", "Corbinian", "Corthe", "Crendal", "Crerier", "Cydne", "Dariot", "Darron", "Davide", "Delven", "Demaric", "Docien", "Doniphan", "Dunard", "Dyric", "Edon", "Eduard", "Edwin", "Edwinn", "Eliselle", "Emaroc", "Erech", "Ernand", "Ernandre", "Ernest", "Eseld", "Ewein", "Fenand", "Fenandre", "Feric", "Fernard", "Floyd", "Fonten", "Franparo", "Fugues", "Galder", "Garath", "Garrick", "Gaspar", "Gaston", "Geod", "Georges", "Geric", "Gerin", "Gervis", "Girton", "Goel", "Henri", "Herges", "Hier", "Hobert", "Hulbert", "Imeric", "Istirus", "Jathenard", "Jeande", "Jeatte", "Jeric", "Jermayn", "Jocas", "Jociel", "Joricas", "Joubart", "Julien", "Kevlin", "Lanian", "Larence", "Lariast", "Laures", "Laurice", "Lazare", "Lechlaud", "Lelles", "Leobert", "Leopold", "Liel", "Magnakar", "Mandel", "Maniel", "Marcel", "Marcille", "Marduk", "Marq", "Marten", "Marthand", "Maurice", "Mebestian", "Medemilian", "Meraud", "Merdon", "Merton", "Mirar", "Mutilated", "Neel", "Niran", "Noam", "Norlan", "Norrent", "Oirdo", "Olrede", "Orick", "Orille", "Ossic", "Pavel", "Pelwyn", "Perard", "Philaminus", "Phinis", "Piand", "Pien", "Piler", "Podric", "Polodie", "Reby", "Reynant", "Reynard", "Robere", "Rodelien", "Rogier", "Rubyn", "Sienne", "Stenoche", "Stevien", "Tarith", "Theraile", "Therric", "Thetraude", "Thibret", "Todde", "Torvic", "Usquebald", "Valentin", "Vanrick", "Varnand", "Vincebald", "Vogier", "Wedain", "Weilyn", "Willam", "Yves"},
-          last = {"Abelard", "Adevec", "Adorvien", "Agnacel", "Alabarde", "Alciente", "Aldard", "Alliette", "Ancois", "Apher", "Arcellio", "Arche", "Ardenier", "Arrymont", "Artaud", "Arthell", "Auberdine", "Aumilie", "Aurmine", "Bachand", "Balarc", "Balgan", "Bandit", "Bane", "Barnalie", "Barthe", "Barthel", "Batalle", "Bault", "Bauring", "Bechand", "Beleth", "Belfort", "Belladon", "Bellette", "Beluel", "Benaque", "Benele", "Beriel", "Black-Hand", "Bordier", "Borrec", "Bouchon", "Branred", "Bravaile", "Broles", "Bronnic", "Burlyn", "Campion", "Cantride", "Cardonese", "Carielle", "Carilie", "Carillien", "Carlais", "Carstien", "Cassel", "Catreau", "Cergelle", "Charien", "Chatillon", "Chaufort", "Cierraise", "Conrel", "Corovob", "Corpse", "Cosserilie", "Coutenan", "Damont", "Dantaine", "Daulisse", "Deauxnim", "Decarme", "Derielle", "Derroltane", "Deschamp", "Dillmoon", "Divelle", "Dubosc", "Duchamp", "Dufrese", "Duli", "Dumond", "Duront", "Effreine", "Embor", "Endranine", "Epanine", "Ephiene", "Ercelle", "Erien", "Erle", "Esmery", "Etrade", "Eusine", "Evrard", "Faleille", "Falois", "Fanander", "Fancelle", "Faugard", "Fauler", "Firesse", "Flam", "Floine", "Fontaine", "Frey", "Frinelle", "Galitte", "Galsic", "Gamache", "Garville", "Gastoit", "Gatal", "Geondere", "Geordaine", "Georick", "Geric", "Gilmannot", "Glennec", "Grivepien", "Guiscar", "Gulet", "Gymont", "Halomie", "Harquart", "Hasteley", "Hastien", "Hayne", "Hayretz", "Hedier", "Henoit", "Hesault", "Hutresien", "Janois", "Jarontus", "Jaselle", "Jemine", "Jeralfie", "Jerenise", "Jerine", "Jes", "Jodoine", "Jormand", "Jouarge", "Joulard", "Juspethe", "Kofken", "Laille", "Lamard", "Lamorac", "Lancarl", "Lateur", "Launard", "Lebaue", "Lecarvenne", "Lelard", "Lencolia", "Litain", "Locher", "Lothaire", "Luciane", "Luquere", "Lynier", "Mair", "Malamartle", "Malance", "Mannick", "Manse", "Marard", "Marceau", "Marcott", "Marence", "Marie", "Marnard", "Marose", "Masolaude", "Megale", "Mendor", "Meques", "Merian", "Messor", "Metiax", "Milien", "Mirandus", "Mirenne", "Moliere", "Mondette", "Moret", "Morette", "Morianne", "Morrick", "Munissien", "Murric", "Musette", "Nakal", "Namarce", "Nermin", "Odelec", "Ondain", "Orence", "Orthus", "Osperese", "Pajaud", "Paracel", "Pavelle", "Perenne", "Perrick", "Philin", "Phyroc", "Platier", "Ploussard", "Pocogina", "Predelac", "Radvienne", "Rane", "Rastin", "Rautrine", "Reillen", "Riatelle", "Rilard", "Risken", "Rissel", "Roitener", "Rorielle", "Rosard", "Rosehearth", "Rouillac", "Sagramore", "Saleau", "Salerne", "Samantine", "Satell", "Sauvage", "Sele", "Seledre", "Selvand", "Sereile", "Seyence", "Sitte", "Smitte", "Sochand", "Soutin", "Stedanne", "Stoine", "Stoinles", "Sylbenitte", "Sylberfain", "Tailas", "Talimet", "Talland", "Talover", "Tanier", "Tarl", "Tarrien", "Teagette", "Teles", "Tinelle", "Tivier", "Tremouille", "Tustin", "Usald", "Valtienne", "Vautere", "Vautri", "Velain", "Velle", "Vene", "Venonne", "Veranon", "Veris", "Vianette", "Vienne", "Vignolle", "Vilas", "Vilifiene", "Vinielle", "Vois", "Winvale", "Yeoro", "Yfrac", "Yssellon"},
-          single = {"Anselm", "Bleric", "Folcard", "Gitienne", "Henric", "Ibelard", "Ivolde", "Keldan", "Liam", "Mendifus", "Mervyn", "Metendiel", "Noribus", "Retan", "Saldre", "Sienne", "Theobald", "Winefred"}
-        },
-        f = {
-          first = {"Abrelle", "Adette", "Alis", "Aloise", "Amalie", "Amene", "Anice", "Annalina", "Ariah", "Aurilyn", "Blanche", "Brenne", "Bribanne", "Caramantine", "Carin", "Carine", "Cherese", "Cherleynne", "Claudine", "Culenne", "Daniene", "Darienne", "Darmiellie", "Decimia", "Delphine", "Dorlene", "Dors", "Drained", "Edwina", "Elia", "Elindale", "Ennia", "Ervilla", "Esolde", "Estelle", "Etanne", "Evelara", "Faselle", "Felyca", "Ferie", "Fladia", "Francessa", "Francine", "Frisette", "Garline", "Geloise", "Geniette", "Gertrine", "Gine", "Gisele", "Grenivie", "Helice", "Hemmette", "Hindas", "Hyacinthe", "Iloisa", "Irelle", "Jaiel", "Janevynne", "Janise", "Jeanette", "Jeanne", "Joaline", "Jocey", "Joslin", "Julienne", "Julise", "Lanie", "Lasele", "Leila", "Leile", "Lielle", "Lilou", "Lily", "Lina", "Lisabet", "Lucana", "Lucienne", "Lys", "Mabrilette", "Macilda", "Mainette", "Mala", "Mantia", "Margot", "Marie", "Marielle", "Mella", "Menarie", "Meredicea", "Mirabelle", "Mosephine", "Muriele", "Murletta", "Nilara", "Noebelle", "Nuria", "Olivie", "Ophelie", "Orelle", "Ostrala", "Parai", "Parnilla", "Perien", "Pilla", "Renie", "Rerienne", "Revane", "Reynalie", "Rianele", "Riari", "Rusanna", "Sabia", "Satiria", "Sielle", "Simone", "Tania", "Tiffaine", "Tirelle", "Undine", "Valia", "Vettorica", "Yasmine", "Ysadora", "Yssibelle", "Yuaile", "Zenurie"},
-          last = {"Abelard", "Adevec", "Adorvien", "Agnacel", "Alabarde", "Alciente", "Aldard", "Alliette", "Ancois", "Apher", "Arcellio", "Arche", "Ardenier", "Arrymont", "Artaud", "Arthell", "Auberdine", "Aumilie", "Aurmine", "Bachand", "Balarc", "Balgan", "Bandit", "Bane", "Barnalie", "Barthe", "Barthel", "Batalle", "Bault", "Bauring", "Bechand", "Beleth", "Belfort", "Belladon", "Bellette", "Beluel", "Benaque", "Benele", "Beriel", "Black-Hand", "Bordier", "Borrec", "Bouchon", "Branred", "Bravaile", "Broles", "Bronnic", "Burlyn", "Campion", "Cantride", "Cardonese", "Carielle", "Carilie", "Carillien", "Carlais", "Carstien", "Cassel", "Catreau", "Cergelle", "Charien", "Chatillon", "Chaufort", "Cierraise", "Conrel", "Corovob", "Corpse", "Cosserilie", "Coutenan", "Damont", "Dantaine", "Daulisse", "Deauxnim", "Decarme", "Derielle", "Derroltane", "Deschamp", "Dillmoon", "Divelle", "Dubosc", "Duchamp", "Dufrese", "Duli", "Dumond", "Duront", "Effreine", "Embor", "Endranine", "Epanine", "Ephiene", "Ercelle", "Erien", "Erle", "Esmery", "Etrade", "Eusine", "Evrard", "Faleille", "Falois", "Fanander", "Fancelle", "Faugard", "Fauler", "Firesse", "Flam", "Floine", "Fontaine", "Frey", "Frinelle", "Galitte", "Galsic", "Gamache", "Garville", "Gastoit", "Gatal", "Geondere", "Geordaine", "Georick", "Geric", "Gilmannot", "Glennec", "Grivepien", "Guiscar", "Gulet", "Gymont", "Halomie", "Harquart", "Hasteley", "Hastien", "Hayne", "Hayretz", "Hedier", "Henoit", "Hesault", "Hutresien", "Janois", "Jarontus", "Jaselle", "Jemine", "Jeralfie", "Jerenise", "Jerine", "Jes", "Jodoine", "Jormand", "Jouarge", "Joulard", "Juspethe", "Kofken", "Laille", "Lamard", "Lamorac", "Lancarl", "Lateur", "Launard", "Lebaue", "Lecarvenne", "Lelard", "Lencolia", "Litain", "Locher", "Lothaire", "Luciane", "Luquere", "Lynier", "Mair", "Malamartle", "Malance", "Mannick", "Manse", "Marard", "Marceau", "Marcott", "Marence", "Marie", "Marnard", "Marose", "Masolaude", "Megale", "Mendor", "Meques", "Merian", "Messor", "Metiax", "Milien", "Mirandus", "Mirenne", "Moliere", "Mondette", "Moret", "Morette", "Morianne", "Morrick", "Munissien", "Murric", "Musette", "Nakal", "Namarce", "Nermin", "Odelec", "Ondain", "Orence", "Orthus", "Osperese", "Pajaud", "Paracel", "Pavelle", "Perenne", "Perrick", "Philin", "Phyroc", "Platier", "Ploussard", "Pocogina", "Predelac", "Radvienne", "Rane", "Rastin", "Rautrine", "Reillen", "Riatelle", "Rilard", "Risken", "Rissel", "Roitener", "Rorielle", "Rosard", "Rosehearth", "Rouillac", "Sagramore", "Saleau", "Salerne", "Samantine", "Satell", "Sauvage", "Sele", "Seledre", "Selvand", "Sereile", "Seyence", "Sitte", "Smitte", "Sochand", "Soutin", "Stedanne", "Stoine", "Stoinles", "Sylbenitte", "Sylberfain", "Tailas", "Talimet", "Talland", "Talover", "Tanier", "Tarl", "Tarrien", "Teagette", "Teles", "Tinelle", "Tivier", "Tremouille", "Tustin", "Usald", "Valtienne", "Vautere", "Vautri", "Velain", "Velle", "Vene", "Venonne", "Veranon", "Veris", "Vianette", "Vienne", "Vignolle", "Vilas", "Vilifiene", "Vinielle", "Vois", "Winvale", "Yeoro", "Yfrac", "Yssellon"},
-          single = {"Arvena", "Barsille", "Becora", "Blerencia", "Caland", "Camilla", "Charie", "Delna", "Elande", "Elisie", "Evolitte", "Fasele", "Fasette", "Fielle", "Halesse", "Henina", "Julie", "Mabilette", "Marion", "Maryne", "Melie", "Ofelia", "Pedivur", "Syrinia"}
         }
       },
       redguard = {
@@ -1039,16 +1075,16 @@ return {
           single = {"Abeshnal", "Agarinnu", "Ahaatu", "Ahamu", "Alaburani", "Alagia", "Alayepi", "Alvayah", "Anara", "Ansu", "Armennu", "Asani", "Asudaha-Hun", "Avelo", "Baelamai", "Balisea", "Belet-Adammumuz", "Benumu", "Benundi", "Beru", "Breva", "Chaessu-Has", "Chebishe-Hun", "Chekalazul", "Dalave", "Dandrasa", "Danso", "Darelat", "Davona", "Diradea", "Diruabanam", "Disammu", "Dransa", "Drevala", "Drosulo", "Dunilkinu", "Duvlas", "Edotisu", "Eli-Aban", "Esarradashunbabi", "Etemmu", "Faruna", "Fedura", "Folvalie", "Folvoso", "Goranasamsi", "Habeshi", "Haizi", "Hansarat", "Hebelabibi", "Hiammasora", "Ilmeni", "Ilvaalmu", "Inara", "Jalammus-Jus", "Jalyna", "Jiladisi", "Kalara", "Kanbaeli", "Kanitipilesha", "Kashshaptu", "Kaupi", "Kausamsi", "Kindapli", "Kushshipummisu", "Linatra", "Llavane", "Maesamaesa", "Manenumsu", "Mar-Utu", "Matu-Zana", "Mendu", "Mimanu", "Mislamammu", "Nappaahtu", "Narvasa", "Nayalimmu", "Nefeve", "Nelara", "Nirait", "Nirara", "Nistammu-Mun", "Nunuda", "Nurai-Uku", "Otunudnea-Dur", "Ovazalah", "Pabbalainu", "Pahabamsu", "Panzhulimmuni", "Rathra", "Sassanibat", "Selura", "Shairan", "Shalipu", "Shanishimmi", "Shara-Ahhe", "Shibanammu", "Shililu", "Shipat", "Shirenbael", "Shulimusa", "Sulani", "Teloras", "Tilresi", "Trehaddi", "Tursoa", "Tusddut-Hun", "Tutabibi", "Ulmesi", "Urdipi-Hun", "Urili", "Urminamanu", "Urshapula", "Vatunna", "Vederupli", "Velmu", "Vrashammu", "Yan-Ahhe", "Yan-Mael", "Yannudereplu", "Yassannan", "Yennehasit", "Yeshimmu", "Yinirirai", "Yishini", "Yus-Zashten", "Zaramaelu", "Zenammi"}
         }
       },
-      ["high elf"] = {
+      breton = {
         m = {
-          first = {},
-          last = {"Corpse", "Eleanor", "Mano", "Ovidens", "Verelnim", "Victim"},
-          single = {"Acarynel", "Adrieldan", "Ahtimbar", "Akintal", "Alacarun", "Alcaro", "Alenial", "Ambartano", "Ancasarion", "Angair", "Anirwen", "Anythonco", "Arandail", "Armaranco", "Aronil", "Artalamel", "Athryil", "Benelion", "Calandon", "Caliassadil", "Celmen", "Chalamirco", "Curundil", "Cyrtillor", "Cyrtumir", "Danshar", "Destarmion", "Durimo", "Elenandil", "Elmonder", "Ergalinar", "Ertyerno", "Fadanawe", "Fagerihallis", "Falicano", "Falinerron", "Fandalamil", "Farandrano", "Faricel", "Firiquen", "Galdalior", "Gelaron", "Gindaman", "Glalindil", "Gorenmaar", "Hafinsil", "Heceril", "Hyaril", "Illinith", "Ilwen", "Imenthil", "Iridor", "Iriviodon", "Itermerel", "Ituselquar", "Kathellomar", "Kelainyl", "Kelbernil", "Kelkemmello", "Kelnasstolian", "Lannenrionvus", "Lindalnen", "Lissandra", "Lonil", "Maeracaine", "Meramircil", "Merlador", "Nelanil", "Nelawynn", "Nemendoril", "Nolidrando", "Ocrulun", "Ohmonir", "Olandro", "Olcerion", "Olnath", "Onnurdil", "Ontomaral", "Osananil", "Qannirin", "Quilmaro", "Radeco", "Raenor", "Rugalmil", "Rylyarimmir", "Salsiancilmion", "Silvenoth", "Sindaco", "Soramil", "Taleran", "Talision", "Taralkar", "Taranon", "Tarayanenquen", "Taurwynn", "Telinios", "Tilrianro", "Tureyvendil", "Tyeantar", "UIwaron", "Ultern", "Ultilo", "Undilaril", "Unralumar", "Uusantar", "Vilungil", "Vorunaryon", "Vulanil", "Yamocar"}
+          first = {"Achane", "Addert", "Adric", "Adwig", "Alomon", "Alvaren", "Alynward", "Amandin", "Andelard", "Antoine", "Arniel", "Arquebald", "Arthiele", "Astien", "Barel", "Barthel", "Bertran", "Bradon", "Breynard", "Caemon", "Ceordo", "Chatal", "Clovo", "Connor", "Corane", "Corbinian", "Corthe", "Crendal", "Crerier", "Cydne", "Dariot", "Darron", "Davide", "Delven", "Demaric", "Docien", "Doniphan", "Dunard", "Dyric", "Edon", "Eduard", "Edwin", "Edwinn", "Eliselle", "Emaroc", "Erech", "Ernand", "Ernandre", "Ernest", "Eseld", "Ewein", "Fenand", "Fenandre", "Feric", "Fernard", "Floyd", "Fonten", "Franparo", "Fugues", "Galder", "Garath", "Garrick", "Gaspar", "Gaston", "Geod", "Georges", "Geric", "Gerin", "Gervis", "Girton", "Goel", "Henri", "Herges", "Hier", "Hobert", "Hulbert", "Imeric", "Istirus", "Jathenard", "Jeande", "Jeatte", "Jeric", "Jermayn", "Jocas", "Jociel", "Joricas", "Joubart", "Julien", "Kevlin", "Lanian", "Larence", "Lariast", "Laures", "Laurice", "Lazare", "Lechlaud", "Lelles", "Leobert", "Leopold", "Liel", "Magnakar", "Mandel", "Maniel", "Marcel", "Marcille", "Marduk", "Marq", "Marten", "Marthand", "Maurice", "Mebestian", "Medemilian", "Meraud", "Merdon", "Merton", "Mirar", "Mutilated", "Neel", "Niran", "Noam", "Norlan", "Norrent", "Oirdo", "Olrede", "Orick", "Orille", "Ossic", "Pavel", "Pelwyn", "Perard", "Philaminus", "Phinis", "Piand", "Pien", "Piler", "Podric", "Polodie", "Reby", "Reynant", "Reynard", "Robere", "Rodelien", "Rogier", "Rubyn", "Sienne", "Stenoche", "Stevien", "Tarith", "Theraile", "Therric", "Thetraude", "Thibret", "Todde", "Torvic", "Usquebald", "Valentin", "Vanrick", "Varnand", "Vincebald", "Vogier", "Wedain", "Weilyn", "Willam", "Yves"},
+          last = {"Abelard", "Adevec", "Adorvien", "Agnacel", "Alabarde", "Alciente", "Aldard", "Alliette", "Ancois", "Apher", "Arcellio", "Arche", "Ardenier", "Arrymont", "Artaud", "Arthell", "Auberdine", "Aumilie", "Aurmine", "Bachand", "Balarc", "Balgan", "Bandit", "Bane", "Barnalie", "Barthe", "Barthel", "Batalle", "Bault", "Bauring", "Bechand", "Beleth", "Belfort", "Belladon", "Bellette", "Beluel", "Benaque", "Benele", "Beriel", "Black-Hand", "Bordier", "Borrec", "Bouchon", "Branred", "Bravaile", "Broles", "Bronnic", "Burlyn", "Campion", "Cantride", "Cardonese", "Carielle", "Carilie", "Carillien", "Carlais", "Carstien", "Cassel", "Catreau", "Cergelle", "Charien", "Chatillon", "Chaufort", "Cierraise", "Conrel", "Corovob", "Corpse", "Cosserilie", "Coutenan", "Damont", "Dantaine", "Daulisse", "Deauxnim", "Decarme", "Derielle", "Derroltane", "Deschamp", "Dillmoon", "Divelle", "Dubosc", "Duchamp", "Dufrese", "Duli", "Dumond", "Duront", "Effreine", "Embor", "Endranine", "Epanine", "Ephiene", "Ercelle", "Erien", "Erle", "Esmery", "Etrade", "Eusine", "Evrard", "Faleille", "Falois", "Fanander", "Fancelle", "Faugard", "Fauler", "Firesse", "Flam", "Floine", "Fontaine", "Frey", "Frinelle", "Galitte", "Galsic", "Gamache", "Garville", "Gastoit", "Gatal", "Geondere", "Geordaine", "Georick", "Geric", "Gilmannot", "Glennec", "Grivepien", "Guiscar", "Gulet", "Gymont", "Halomie", "Harquart", "Hasteley", "Hastien", "Hayne", "Hayretz", "Hedier", "Henoit", "Hesault", "Hutresien", "Janois", "Jarontus", "Jaselle", "Jemine", "Jeralfie", "Jerenise", "Jerine", "Jes", "Jodoine", "Jormand", "Jouarge", "Joulard", "Juspethe", "Kofken", "Laille", "Lamard", "Lamorac", "Lancarl", "Lateur", "Launard", "Lebaue", "Lecarvenne", "Lelard", "Lencolia", "Litain", "Locher", "Lothaire", "Luciane", "Luquere", "Lynier", "Mair", "Malamartle", "Malance", "Mannick", "Manse", "Marard", "Marceau", "Marcott", "Marence", "Marie", "Marnard", "Marose", "Masolaude", "Megale", "Mendor", "Meques", "Merian", "Messor", "Metiax", "Milien", "Mirandus", "Mirenne", "Moliere", "Mondette", "Moret", "Morette", "Morianne", "Morrick", "Munissien", "Murric", "Musette", "Nakal", "Namarce", "Nermin", "Odelec", "Ondain", "Orence", "Orthus", "Osperese", "Pajaud", "Paracel", "Pavelle", "Perenne", "Perrick", "Philin", "Phyroc", "Platier", "Ploussard", "Pocogina", "Predelac", "Radvienne", "Rane", "Rastin", "Rautrine", "Reillen", "Riatelle", "Rilard", "Risken", "Rissel", "Roitener", "Rorielle", "Rosard", "Rosehearth", "Rouillac", "Sagramore", "Saleau", "Salerne", "Samantine", "Satell", "Sauvage", "Sele", "Seledre", "Selvand", "Sereile", "Seyence", "Sitte", "Smitte", "Sochand", "Soutin", "Stedanne", "Stoine", "Stoinles", "Sylbenitte", "Sylberfain", "Tailas", "Talimet", "Talland", "Talover", "Tanier", "Tarl", "Tarrien", "Teagette", "Teles", "Tinelle", "Tivier", "Tremouille", "Tustin", "Usald", "Valtienne", "Vautere", "Vautri", "Velain", "Velle", "Vene", "Venonne", "Veranon", "Veris", "Vianette", "Vienne", "Vignolle", "Vilas", "Vilifiene", "Vinielle", "Vois", "Winvale", "Yeoro", "Yfrac", "Yssellon"},
+          single = {"Anselm", "Bleric", "Folcard", "Gitienne", "Henric", "Ibelard", "Ivolde", "Keldan", "Liam", "Mendifus", "Mervyn", "Metendiel", "Noribus", "Retan", "Saldre", "Sienne", "Theobald", "Winefred"}
         },
         f = {
-          first = {"Clelia", "Dalave", "Drained", "Janandale's", "Qowenfaare", "Taarume's", "Warden"},
-          last = {"Corpse", "Eleanor", "Mano", "Ovidens", "Verelnim", "Victim"},
-          single = {"Adalerine", "Amatarya", "Ambarmetta", "Arivanya", "Calaciren", "Calmanvanya", "Celdora", "Cellitara", "Celtylinwe", "Cinlante", "Ciralirand", "Coronwe", "Cortaraine", "Cululenwen", "Culute", "Cyertil", "Diranya", "Elalenya", "Elaninde", "Eldale", "Eldaminwe", "Elencarya", "Elenline", "Elloondale", "Elumaire", "Endinalas", "Erisel", "Estirdar", "Estirya", "Estoril", "Ethalvora", "Famarinde", "Fauryona", "Felespyre", "Fenare", "Fistirne", "Galenpyre", "Garhildor", "Gwynern", "Hierafil", "Hyarnwe", "Ilumnawe", "Ilyunwe", "Imkrand", "Irenoore", "Lissaire", "Lorinala", "Lorumenwe", "Manasenya", "Micarya", "Miriaya", "Mirinde", "Muunya", "Narelinde", "Narusya", "Nelaine", "Niramindra", "Nirwane", "Olcarya", "Palodonwe", "Palosenya", "Pelmenwe", "Perelante", "Pyreiwe", "Qaidilwe", "Qorandilia", "Rirne", "Rulene", "Scavenger", "Siltalma", "Stirelin", "Suranwe", "Taaria", "Tarerume", "Telynawarie", "Umanya", "Uraanwen", "Vandierel", "Vayryne", "Vindarenya"}
+          first = {"Abrelle", "Adette", "Alis", "Aloise", "Amalie", "Amene", "Anice", "Annalina", "Ariah", "Aurilyn", "Blanche", "Brenne", "Bribanne", "Caramantine", "Carin", "Carine", "Cherese", "Cherleynne", "Claudine", "Culenne", "Daniene", "Darienne", "Darmiellie", "Decimia", "Delphine", "Dorlene", "Dors", "Drained", "Edwina", "Elia", "Elindale", "Ennia", "Ervilla", "Esolde", "Estelle", "Etanne", "Evelara", "Faselle", "Felyca", "Ferie", "Fladia", "Francessa", "Francine", "Frisette", "Garline", "Geloise", "Geniette", "Gertrine", "Gine", "Gisele", "Grenivie", "Helice", "Hemmette", "Hindas", "Hyacinthe", "Iloisa", "Irelle", "Jaiel", "Janevynne", "Janise", "Jeanette", "Jeanne", "Joaline", "Jocey", "Joslin", "Julienne", "Julise", "Lanie", "Lasele", "Leila", "Leile", "Lielle", "Lilou", "Lily", "Lina", "Lisabet", "Lucana", "Lucienne", "Lys", "Mabrilette", "Macilda", "Mainette", "Mala", "Mantia", "Margot", "Marie", "Marielle", "Mella", "Menarie", "Meredicea", "Mirabelle", "Mosephine", "Muriele", "Murletta", "Nilara", "Noebelle", "Nuria", "Olivie", "Ophelie", "Orelle", "Ostrala", "Parai", "Parnilla", "Perien", "Pilla", "Renie", "Rerienne", "Revane", "Reynalie", "Rianele", "Riari", "Rusanna", "Sabia", "Satiria", "Sielle", "Simone", "Tania", "Tiffaine", "Tirelle", "Undine", "Valia", "Vettorica", "Yasmine", "Ysadora", "Yssibelle", "Yuaile", "Zenurie"},
+          last = {"Abelard", "Adevec", "Adorvien", "Agnacel", "Alabarde", "Alciente", "Aldard", "Alliette", "Ancois", "Apher", "Arcellio", "Arche", "Ardenier", "Arrymont", "Artaud", "Arthell", "Auberdine", "Aumilie", "Aurmine", "Bachand", "Balarc", "Balgan", "Bandit", "Bane", "Barnalie", "Barthe", "Barthel", "Batalle", "Bault", "Bauring", "Bechand", "Beleth", "Belfort", "Belladon", "Bellette", "Beluel", "Benaque", "Benele", "Beriel", "Black-Hand", "Bordier", "Borrec", "Bouchon", "Branred", "Bravaile", "Broles", "Bronnic", "Burlyn", "Campion", "Cantride", "Cardonese", "Carielle", "Carilie", "Carillien", "Carlais", "Carstien", "Cassel", "Catreau", "Cergelle", "Charien", "Chatillon", "Chaufort", "Cierraise", "Conrel", "Corovob", "Corpse", "Cosserilie", "Coutenan", "Damont", "Dantaine", "Daulisse", "Deauxnim", "Decarme", "Derielle", "Derroltane", "Deschamp", "Dillmoon", "Divelle", "Dubosc", "Duchamp", "Dufrese", "Duli", "Dumond", "Duront", "Effreine", "Embor", "Endranine", "Epanine", "Ephiene", "Ercelle", "Erien", "Erle", "Esmery", "Etrade", "Eusine", "Evrard", "Faleille", "Falois", "Fanander", "Fancelle", "Faugard", "Fauler", "Firesse", "Flam", "Floine", "Fontaine", "Frey", "Frinelle", "Galitte", "Galsic", "Gamache", "Garville", "Gastoit", "Gatal", "Geondere", "Geordaine", "Georick", "Geric", "Gilmannot", "Glennec", "Grivepien", "Guiscar", "Gulet", "Gymont", "Halomie", "Harquart", "Hasteley", "Hastien", "Hayne", "Hayretz", "Hedier", "Henoit", "Hesault", "Hutresien", "Janois", "Jarontus", "Jaselle", "Jemine", "Jeralfie", "Jerenise", "Jerine", "Jes", "Jodoine", "Jormand", "Jouarge", "Joulard", "Juspethe", "Kofken", "Laille", "Lamard", "Lamorac", "Lancarl", "Lateur", "Launard", "Lebaue", "Lecarvenne", "Lelard", "Lencolia", "Litain", "Locher", "Lothaire", "Luciane", "Luquere", "Lynier", "Mair", "Malamartle", "Malance", "Mannick", "Manse", "Marard", "Marceau", "Marcott", "Marence", "Marie", "Marnard", "Marose", "Masolaude", "Megale", "Mendor", "Meques", "Merian", "Messor", "Metiax", "Milien", "Mirandus", "Mirenne", "Moliere", "Mondette", "Moret", "Morette", "Morianne", "Morrick", "Munissien", "Murric", "Musette", "Nakal", "Namarce", "Nermin", "Odelec", "Ondain", "Orence", "Orthus", "Osperese", "Pajaud", "Paracel", "Pavelle", "Perenne", "Perrick", "Philin", "Phyroc", "Platier", "Ploussard", "Pocogina", "Predelac", "Radvienne", "Rane", "Rastin", "Rautrine", "Reillen", "Riatelle", "Rilard", "Risken", "Rissel", "Roitener", "Rorielle", "Rosard", "Rosehearth", "Rouillac", "Sagramore", "Saleau", "Salerne", "Samantine", "Satell", "Sauvage", "Sele", "Seledre", "Selvand", "Sereile", "Seyence", "Sitte", "Smitte", "Sochand", "Soutin", "Stedanne", "Stoine", "Stoinles", "Sylbenitte", "Sylberfain", "Tailas", "Talimet", "Talland", "Talover", "Tanier", "Tarl", "Tarrien", "Teagette", "Teles", "Tinelle", "Tivier", "Tremouille", "Tustin", "Usald", "Valtienne", "Vautere", "Vautri", "Velain", "Velle", "Vene", "Venonne", "Veranon", "Veris", "Vianette", "Vienne", "Vignolle", "Vilas", "Vilifiene", "Vinielle", "Vois", "Winvale", "Yeoro", "Yfrac", "Yssellon"},
+          single = {"Arvena", "Barsille", "Becora", "Blerencia", "Caland", "Camilla", "Charie", "Delna", "Elande", "Elisie", "Evolitte", "Fasele", "Fasette", "Fielle", "Halesse", "Henina", "Julie", "Mabilette", "Marion", "Maryne", "Melie", "Ofelia", "Pedivur", "Syrinia"}
         }
       },
       imperial = {
@@ -1062,42 +1098,6 @@ return {
           last = {"Abascus", "Abelius", "Aberus", "Acicius", "Adergulus", "Aeresius", "Aerethius", "Affinia", "Afrana", "Ajaxus", "Albattia", "Albin", "Albus", "Aldonus", "Aldor", "Alerix", "Algrus", "Amalius", "Ambustus", "Amnis", "Amphanox", "Anasius", "Ancyla", "Andacia", "Andamander", "Andecis", "Andelius", "Andronicus", "Angaurius", "Anser", "Antalanius", "Antellius", "Antoni", "Antonius", "Apher", "Aponian", "Arcafex", "Ardasia", "Aretino", "Aridesia", "Arius", "Arjus", "Arkonius", "Arluna", "Armix", "Arquitius", "Arria", "Artea", "Arthaler", "Artoria", "Artorius", "Aruncio", "Asellus", "Aspeus", "Atratinus", "Atris", "Atrius", "Attero", "Attius", "Auctoria", "Aurilus", "Aurivia", "Auruncula", "Ausonia", "Autrinix", "Avacian", "Avianius", "Avis", "Avixia", "Ayonis", "Bachand", "Balinius", "Barabela", "Baraci", "Barbula", "Barinius", "Barossa", "Bartus", "Bastis", "Bax", "Becca", "Belion", "Bennelus", "Berano", "Berno", "Bero", "Blasio", "Blavius", "Blonia", "Borgus", "Braccia", "Bradus", "Brahn", "Brandt", "Bresso", "Briricca", "Broder", "Bruiant", "Bursio", "Cacian", "Cadusia", "Caepo", "Calanius", "Calathes", "Calatus", "Calicca", "Callanius", "Callei", "Callidus", "Callius", "Callodus", "Callonus", "Callus", "Calvisus", "Calvus", "Camerinus", "Cantaber", "Carantinus", "Carcharius", "Caripus", "Carlinus", "Carnavian", "Caro", "Carundus", "Carus", "Casca", "Castorian", "Castorius", "Catiotus", "Catius", "Catorius", "Catraso", "Caudex", "Cedus", "Celata", "Celto", "Celucian", "Ceno", "Chora", "Chranis", "Cicero", "Cilius", "Cines", "Cinna", "Cipius", "Civeran", "Claeni", "Claenia", "Clagno", "Clatian", "Clavian", "Clodanian", "Cnisia", "Cnistula", "Cocceius", "Colennus", "Coloni", "Conciatius", "Conician", "Consilia", "Coralex", "Corius", "Cornelia", "Corruvian", "Corrux", "Corsus", "Coruncanius", "Cosellus", "Cradus", "Cranstho", "Crassian", "Criol", "Crito", "Crosus", "Crudanian", "Crunus", "Crurinus", "Cullian", "Cuptienus", "Currus", "Dabav", "Dacia", "Dacian", "Danantia", "Daranith", "Darconius", "Darothril", "Dartanis", "Datus", "Decius", "Decodorius", "Decolvus", "Dectus", "Delagia", "Delatus", "Delius", "Denian", "Denter", "Deolus", "Deselus", "Dibuntus", "Dim", "Dione", "Direnus", "Dolabella", "Dontor", "Dorarus", "Dorso", "Draconis", "Drapula", "Drusus", "Dugulus", "Duro", "Dythos", "Ellerian", "Emnor", "Erinian", "Esdrecus", "Estollius", "Eulorius", "Evicus", "Evorissia", "Exemplar", "Faleni", "Falius", "Famula", "Farragian", "Fascius", "Fastorus", "Faucius", "Fellux", "Fenoccio", "Fentus", "Ferola", "Festius", "Fidenas", "Fillipian", "Filmona", "Flagius", "Flareus", "Flavius", "Flavos", "Flavus", "Flesias", "Florius", "Flutius", "Folvius", "Francius", "Fulmen", "Fulvius", "Furotis", "Furotius", "Gabentius", "Gallenus", "Gallo", "Galnacius", "Galtrix", "Galulus", "Galvix", "Ganocrin", "Garaxus", "Gedanis", "Geldius", "Gelsus", "Gemullus", "Geta", "Ginzo", "Gioranus", "Golius", "Gracco", "Granacia", "Granius", "Grasia", "Grater", "Gravia", "Guard", "Guarnia", "Gurius", "Halex", "Halia", "Hantav", "Hare", "Harmitus", "Harquart", "Harsinia", "Hegeteria", "Hegetor", "Helbinius", "Hemania", "Herennius", "Hermalian", "Hertia", "Hestia", "Hosidius", "Hosidus", "Iannus", "Iascus", "Ilvina", "Imprimus", "Inclodios", "Indarus", "Ioclania", "Ionus", "Ipastalan", "Ishmar", "Ismal", "Issaeian", "Istrix", "Ivos", "Jacronix", "Jades", "Jandacia", "Jarontus", "Javettubia", "Jeral", "Jorus", "Jorval", "Jubina", "Jucanis", "Jucanus", "Julianian", "Jural", "Jureilius", "Kalto", "Kelaius", "Kostus", "Krex", "Krux", "Kvinchal", "Lacinius", "Ladonovius", "Laera", "Lannus", "Lata", "Laterius", "Lattia", "Leander", "Lencia", "Leonos", "Lerad", "Lerus", "Letia", "Libo", "Lirinus", "Livia", "Locutius", "Loratia", "Loria", "Lorrellus", "Loximus", "Luca", "Lucianus", "Lucilius", "Lucinius", "Luctor", "Ludovicus", "Lusinus", "Lusius", "Lutia", "Lys", "Macer", "Machias", "Macrinus", "Macrion", "Macro", "Maelius", "Magrodius", "Malcus", "Malirus", "Mamercino", "Mananaut", "Mansinius", "Marcius", "Mardus", "Maridus", "Marilien", "Marinus", "Maris", "Maro", "Marolus", "Matius", "Maximius", "Maximus", "Mede", "Melanus", "Mele", "Melitus", "Mellorus", "Melurus", "Mento", "Mentorus", "Mercura", "Meril", "Mero", "Merosiar", "Merrus", "Merx", "Messinia", "Mettilan", "Milacio"},
           single = {"Agnes", "Caldana", "Calita", "Calitia", "Clevia", "Fania", "Lisbeth", "Perena", "Sevedonia"}
         }
-      },
-      orc = {
-        m = {
-          first = {"Aghoz", "Aghzank", "Agrob", "Agronak", "Ahakh", "Anbarnag", "Anrug", "Aratrog", "Azorku", "Baluk", "Barag", "Barathmuk", "Bashmad", "Bazug", "Benzul", "Bharnag", "Bogamul", "Bolg", "Boraz", "Borgath", "Borgrum", "Bork", "Borkul", "Bragash", "Bragraz", "Bugak", "Bugdul", "Burguk", "Carzog", "Derzub", "Dolg", "Dorash", "Dorog", "Dorokh", "Dugrul", "Durab", "Durnub", "Durnug", "Dushkul", "Ebakar", "Ferag", "Gadug", "Gakken", "Garash", "Gard", "Garg", "Garmok", "Garmug", "Garonag", "Garstal", "Garukh", "Garz", "Gashanarz", "Gazash", "Gazorgah", "Ghamonk", "Ghamu", "Ghamul", "Ghaturg", "Ghorub", "Glomork", "Golgrom", "Gomak", "Gormag", "Gortush", "Gorug", "Gorz", "Grak", "Gramph", "Grasharz", "Grath", "Grazgob", "Grizgob", "Groshar", "Grulug", "Grum", "Grunk", "Grush", "Gruznak", "Gudurn", "Gugragin", "Gular", "Gurd", "Gurz", "Gurzul", "Horgrum", "Hozgub", "Hurgun", "Jung", "Khadba", "Kharg", "Kharsh", "Khazor", "Khazuln", "Korog", "Krog", "Kugan", "Kurgan", "Kurzha", "Lagrog", "Ligrod", "Lish", "Loghorz", "Lorbash", "Lorbul", "Lugdulg", "Lurbozog", "Lurog", "Malpeg", "Marug", "Marzug", "Mashag", "Mashug", "Mazrol", "Mogduk", "Moghnat", "Mok", "Mugrub", "Mulah", "Mulur", "Murag", "Murborg", "Murgrud", "Murzush", "Mutilated", "Muzg", "Muzgonk", "Nash", "Nol", "Nyshu", "Obguz", "Obul", "Oglub", "Ogrub", "Ogrul", "Olfim", "Olfin", "Ollug", "Orgog", "Orhak", "Orkrat", "Orlukh", "Orolag", "Orzuk", "Ragamul", "Ragbul", "Ragok", "Ragosh", "Ragru", "Rathog", "Rogash", "Rogdul", "Rogmar", "Rokaug", "Sag", "Shadar", "Sharak", "Sharkub", "Sharod", "Shazgul", "Shundrag", "Shurgak", "Skulzak", "Slooma", "Tharag", "Tharkul", "Tinrak", "Tugrat", "Ugdul", "Uluk", "Urmok", "Urmuk", "Urzog", "Urzul", "Ush", "Varug", "Yadba", "Yaguz", "Yak", "Yam", "Yargol", "Yarnag", "Yarrag", "Yasumak", "Yozth", "Yurmuk", "Zurog"},
-          last = {"Bandit", "Lagdum", "Yaban", "gra-Dubdag", "gra-Kamaz", "gro-Agum", "gro-Aguz", "gro-Argal", "gro-Armuz", "gro-Arog", "gro-Atorag", "gro-Atulg", "gro-Azg", "gro-Bagat", "gro-Bagrat", "gro-Bagul", "gro-Bardog", "gro-Bash", "gro-Bashug", "gro-Bashzar", "gro-Boga", "gro-Boglar", "gro-Bolgo", "gro-Borbul", "gro-Borgum", "gro-Brokbub", "gro-Brusar", "gro-Bugrash", "gro-Bulg", "gro-Bulug", "gro-Bura", "gro-Burbak", "gro-Burku", "gro-Dak", "gro-Dhaluk", "gro-Domak", "gro-Dorga", "gro-Dragrub", "gro-Drethan", "gro-Drol", "gro-Drunzub", "gro-Drushkul", "gro-Drushl", "gro-Dugal", "gro-Dugum", "gro-Dulbog", "gro-Dumag", "gro-Dumbuk", "gro-Dumul", "gro-Durgag", "gro-Durin", "gro-Durmok", "gro-Durnabag", "gro-Dush", "gro-Gadurok", "gro-Gakkash", "gro-Garabuk", "gro-Garbul", "gro-Garrok", "gro-Gatog", "gro-Gayash", "gro-Gazol", "gro-Ghash", "gro-Ghashur", "gro-Gluk", "gro-Glunrum", "gro-Golfimbulz", "gro-Gorbol", "gro-Grash", "gro-Grohl", "gro-Grug", "gro-Grulam", "gro-Grulok", "gro-Grung", "gro-Guk", "gro-Gulfim", "gro-Gulfis", "gro-Gum", "gro-Guzgal", "gro-Hakat", "gro-Hartgrak", "gro-Hazor", "gro-Hersgrun", "gro-Hruz", "gro-Kadrun", "gro-Kaga", "gro-Kargam", "gro-Karrg", "gro-Kashak", "gro-Khagan", "gro-Kharza", "gro-Kharzug", "gro-Khash", "gro-Khatig", "gro-Korog", "gro-Largash", "gro-Largum", "gro-Lash", "gro-Lorg", "gro-Lugdum", "gro-Lumbuk", "gro-Madrag", "gro-Magal", "gro-Maglakh", "gro-Maraguk", "gro-Marazuk", "gro-Marg", "gro-Marnat", "gro-Martag", "gro-Mathog", "gro-Melukh", "gro-Meridius", "gro-Mogok", "gro-Morgub", "gro-Mugluk", "gro-Muk", "gro-Mulag", "gro-Mullug", "gro-Murug", "gro-Murzol", "gro-Muzar", "gro-Muzbog", "gro-Muzgalg", "gro-Muzgash", "gro-Nag", "gro-Nagat", "gro-Naggo", "gro-Nar", "gro-Nasdakh", "gro-Nashak", "gro-Nasim", "gro-Nimug", "gro-Nolob", "gro-Nugok", "gro-Nurguls", "gro-Nuzh", "gro-Obruglak", "gro-Ollog", "gro-Olurba", "gro-Onmug", "gro-Orgul", "gro-Orhak", "gro-Othmog", "gro-Rolgash", "gro-Shadbu", "gro-Shadbuk", "gro-Shag", "gro-Shagrot", "gro-Shak", "gro-Shalug", "gro-Sham", "gro-Sharbazug", "gro-Sharga", "gro-Shat", "gro-Shob", "gro-Shum", "gro-Shumma", "gro-Thuk", "gro-Torg", "gro-Uftheg", "gro-Ugrum", "gro-Ungbuk", "gro-Urag", "gro-Uruka", "gro-Ushar", "gro-Uthig", "gro-Uulnag", "gro-Uzuk", "gro-Vivec", "gro-Vosh", "gro-Winakh", "gro-Yadba", "gro-Yagak", "gro-Yagarz", "gro-Yalagrump", "gro-Yam", "gro-Yarul", "gro-Yozgash", "gro-Zugh", "gro-Zurgh"},
-          single = {"Agwort", "Budak", "Ferukh", "Grodagul", "Grugasha", "Lurgo", "Lurkus", "Magmash", "Muzgnok", "Olumg", "Scavenger", "Villug", "Vorguk"}
-        },
-        f = {
-          first = {"Alukh", "Arga", "Bashuk", "Batshubzub", "Bazag", "Bolugbeka", "Borgrara", "Bulak", "Burahk", "Burzoga", "Charna", "Dalga", "Droka", "Dugra", "Durga", "Gabol", "Garak", "Gharabug", "Ghurmag", "Glash", "Golga", "Gondubaga", "Gorbohaz", "Gorpa", "Gradrak", "Grala", "Grash", "Gratab", "Grogak", "Grumgha", "Gulza", "Gura", "Gurma", "Hagrat", "Helakh", "Itub", "Kharal", "Kharga", "Kragorna", "Kroma", "Laga", "Lakhazga", "Larzgug", "Lash", "Latag", "Lazgak", "List", "Logru", "Lunda", "Lurkh", "Megruk", "Mirsha", "Mogak", "Mogorba", "Murob", "Murzgol", "Murzush", "Narla", "Nogra", "Nul", "Opga", "Porga", "Rakega", "Roshaga", "Rulka", "Shabeg", "Shaga", "Shaila", "Shanna", "Sharmul", "Sharnoga", "Shavra", "Shelza", "Shen", "Shuk", "Thoga", "Torga", "Udai", "Uftheg", "Ugdul", "Ulaga", "Ulg", "Ulgo", "Ulka", "Urashgal", "Uratag", "Urkarn", "Urzoga", "Ushugoba", "Ushuta", "Usugh", "Utaga", "Utrukha", "Yaga", "Yagish", "Yazgash", "Zhug"},
-          last = {"gra-Aglomph", "gra-Agrop", "gra-Aragrash", "gra-Avrug", "gra-Azorku", "gra-Balgran", "gra-Balog", "gra-Bashamd", "gra-Bashzar", "gra-Boghuz", "gra-Bol", "gra-Bolg", "gra-Brok", "gra-Buk", "gra-Bumshand", "gra-Burish", "gra-Burkol", "gra-Burub", "gra-Desius", "gra-Dhaluk", "gra-Dogosh", "gra-Dratt", "gra-Durga", "gra-Gat", "gra-Gazab", "gra-Ghoth", "gra-Gorob", "gra-Grazgob", "gra-Gromul", "gra-Grug", "gra-Gulath", "gra-Gulfis", "gra-Gurakh", "gra-Gurash", "gra-Gurub", "gra-Horg", "gra-Ilnog", "gra-Kogr", "gra-Kurnra", "gra-Lagrob", "gra-Lamok", "gra-Largakh", "gra-Lash", "gra-Lashakh", "gra-Lhaz", "gra-Lokra", "gra-Lorga", "gra-Lorgo", "gra-Lorgob", "gra-Lortug", "gra-Lugdum", "gra-Lumbak", "gra-Magar", "gra-Maghuk", "gra-Magrish", "gra-Mal", "gra-Malazg", "gra-Marburz", "gra-Matra", "gra-Mizra", "gra-Mohl", "gra-Morg", "gra-Mugluk", "gra-Murda", "gra-Murz", "gra-Muztub", "gra-Naga", "gra-Ningul", "gra-Nogosh", "gra-Obor", "gra-Omphub", "gra-Orbuma", "gra-Osgul", "gra-Ratash", "gra-Shagdub", "gra-Shago", "gra-Shagrod", "gra-Shargakh", "gra-Shavra", "gra-Shelur", "gra-Shogar", "gra-Shugurz", "gra-Shula", "gra-Shulg", "gra-Shumma", "gra-Threg", "gra-Tul", "gra-Tuzk", "gra-Ubrak", "gra-Ushar", "gra-Ushul", "gra-Vatok", "gra-Warius", "gra-Yulat", "gra-Zugnor", "gro-Larok"},
-          single = {"Dzro-gul", "Mogabul", "Murna", "Nakhragob"}
-        }
-      },
-      khajiit = {
-        m = {
-          first = {"Tien"},
-          last = {"Ha'Zan", "Ineni", "Mirranzij"},
-          single = {"Abashnir", "Ahabhu", "Aillijar", "Ajahni", "Ardrashar", "Bashabasha", "Bassazahn", "Bazark", "Chadar-Dro", "Chedirr", "Dar'Desha", "Dar'Hejo", "Dar'Yeshro", "Datjorjab", "Datmir-Ri", "Dato-Dro", "Dhanjirr", "Dirradhdar", "Do'Kirr", "Do'Mashirr", "Do'Zhisi", "Draba", "Drabanar", "Dro'Dar", "Dro'Dato", "Dro'Jaaban", "Dro'Jana", "Dro'Jorr", "Dro'Khatsir", "Dro'Saba", "Dro'Zajirr", "Dro'Zhashu", "Dro-Shilkar", "Drojar", "Drovenal", "Drudzo", "Flirurah", "Ga'Marr", "Gajavr", "Gal'Gah", "Gro'Jag", "Haj'Ralah", "Hi'Vashir", "Ilveshirr", "J'Barrahn", "J'Dana", "J'Hanir", "J'Hasnir", "J'Kalarr", "J'Zahr", "J'Zoro", "Ja'Basska", "Ja'Daada", "Ja'Jabba", "Ja'Sahrad", "Ja'Zinsi", "Jabar", "Jarva", "Jhara-Jo", "Jhasa-Dar", "Jhavakhu", "Jheja-Ri", "Jherima-Do", "Ji'Mohirr", "Ji'Risdirr", "Ji'Zirr", "Jo'Agghu", "Jo'Kaar", "Jo'Kazh", "Jo'Mothra", "Jo'Taharji", "Jo-ranthra", "Jobada", "Jobirim", "Jodarr", "Jonarra", "K'Jazma", "K'Lam", "K'Laraaj", "Ka'Jada", "Ka'Minhir", "Ka'Ralaj", "Ka'Rizir", "Khariz", "Kijaar", "Kiseen", "Kobahirr", "Kr'Masi", "M'Ranja", "M'Tashra", "Ma'Dato", "Ma'Fadrash", "Ma'Jhad", "Ma'Ratha", "Ma'Sava", "Ma'Surr", "Ma'Vhar", "Mahhjat", "Marvirr", "Mashur", "Masshu", "Mauragghu", "Mihirr-Jo", "Misarha", "Mitsos", "Mjara", "Mr'Kasi", "Mul'Azitz", "Nishahi", "Nizo'Dar", "Onasha", "Pa'Mhirr", "Parjho", "Qa'Jarri", "Qa'Varrverr", "Qen-Verr", "R'Khipe", "R'Vana", "Ra'Aksa", "Ra'Gurejad", "Ra'Kil", "Ra'Lasak", "Ra'Mahrah", "Ra'Majiris", "Ra'Meale", "Ra'Mushirr", "Ra'Saz", "Ra'Zhirr", "Ra'Zihad", "Raferjirr", "Rajasi", "Rajjma", "Rak'Minharr", "Raksada", "Raksadarg", "Rarashah", "Razamar", "Ressirr", "Ri'Dato", "Ri'Jardha", "Ri'Vihirr", "Ri'Zadhur", "Ribanir-Ma", "Riddrs", "Rradirr", "S'Baad", "S'Baadar", "S'Bardugo", "S'Drassa", "S'Qitha", "S'Rajan", "S'Rashish", "S'Vaar", "S'Varr", "S'Vosh", "Sa'Griet", "Sa'Halta", "Saadraiq", "Sakhu", "Sakri-Jo", "Sashar", "Sasharadh", "Shada", "Shaj'Ra", "Shalivirr", "Shirrannir", "Sr'Rathr", "Sugar-Tooth", "Tejirr", "Thar-dar'Datta", "Tobazur", "Tsrazo", "Urraaj", "Vajba", "Varvaakhu", "Vi'Rocco", "Vika", "Virr", "Wadargo", "Za'Bar", "Zarjirr", "Zhajirr", "Zhashin-Do", "Zhirasha", "Zhirr", "Ziir", "Zinzarr"}
-        },
-        f = {
-          first = {"Brass-Claws", "Silver-Paws"},
-          last = {"Ha'Zan", "Ineni", "Mirranzij"},
-          single = {"Abadhaha", "Abashi", "Adanji", "Ahdarra", "Ahhazi", "Ahnaissa", "Ahniri", "Ahnjara", "Aibhi", "Ainssa", "Anjzhirra", "Anuzirra", "Asabah", "Atarfji", "Ayahni", "Baijaya", "Baisfa", "Baisti", "Balazala", "Bhafaja", "Bhairr-Na", "Bhiheja", "Cha'Hara", "Cha'Hirr", "Chadni", "Cheshissa", "Chishako", "Clabora", "Daaga", "Darra", "Darvashi", "Diniah", "Drabashti", "Drasha", "Habsanji", "Habsibi", "Hanniri", "Hapi", "Idhara", "Ihnirra", "Inazzir", "Ineni", "J'Zina", "Jabaniji", "Jakita", "Jamanha", "Janerra", "Javarra", "Jerra", "Jidirri", "K'Sharbhia", "Kaasvati", "Kenjirha", "Khaasra", "Khajari", "Kharami", "Khemura", "Kimala", "Kinishi", "Kiri", "Kirusha", "Kisava", "Kishapi", "Kishasari", "Lijarra", "M'Shara", "Ma'Amiki", "Ma'Zhirr", "Mahkan", "Manasabi", "Mashissiri", "Masurinja", "Maurrisha", "Miaribhi", "Misirra", "Mizani", "Moshira", "Mr'Masi", "Nabbanji", "Nabbari", "Nanko", "Natkharra", "Neeshar", "Niksija", "Niobana", "Nirmsasi", "Nirrassa", "Nirrinirri", "Nuhanapi", "Pirah", "Polanna", "Raasra", "Rael", "Rajarri", "Ranji", "Riinavi", "Rinassu", "Risbanji", "Rozarra", "S'Rabhi", "S'Vira", "Sabha", "Sabhira", "Samtarra", "Sazuzi", "Sehnarra", "Shabhi", "Shabhira", "Shaira", "Shala-ra", "Shanda", "Shasheej", "Shenjirra", "Sovanja", "Srajirr", "Syisha", "Tayaleeri", "Traaqiva", "Tsahsi", "Tsanji", "Tsasthavi", "Tsimata", "Ubajari", "Udanji", "Urrabi", "Uttrashi", "Vanraji", "Varvasya", "Zabshi", "Zahraji", "Zahrajma", "Zakrazaa", "Zayshirra", "Zhindiki", "Zhinjirra", "Zubhisi"}
-        }
-      },
-      ["wood elf"] = {
-        m = {
-          first = {"Aesithal", "Edheldur", "Elberond's", "Orns", "Thromil"},
-          last = {"Aren", "Corpse", "Favani", "Man-Eater", "Rufus", "Telrehn", "Tyavylch"},
-          single = {"Aelgor", "Aengilain", "Agalorn", "Agarond", "Algeoth", "Amranor", "Anedhil", "Angryon", "Angunamo", "Angunas", "Arfil", "Argorth", "Arodreth", "Atlagoth", "Bangorn", "Bone-Eater", "Bothil", "Bragthor", "Broldor", "Brolron", "Buttons", "Caelvor", "Caeringil", "Celenas", "Celerin", "Cindugar", "Conjur", "Dacinial", "Daenrin", "Danring", "Dathidor", "Deboth", "Delegor", "Dengos", "Derawin", "Derlethir", "Dervegal", "Dondolin", "Duramor", "Elimiran", "Ellegrin", "Enaeroth", "Engor", "Eradrann", "Eraldil", "Eralgor", "Ergor", "Erimir", "Eurilon", "Faengorn", "Faidolon", "Falawing", "Faldil", "Faldorn", "Falengar", "Falgil", "Falibin", "Falkoth", "Falring", "Falvir", "Faulbros", "Feladir", "Fethrath", "Filiros", "Fillim", "Findubor", "Firgus", "Firsel", "Gaelrin", "Gaelwaen", "Gallor", "Galthin", "Gandris", "Garamond", "Gelegal", "Geleros", "Geradimir", "Gildan", "Gilimeg", "Gilver", "Girdal", "Glan", "Glaugorm", "Glyffed", "Gnomey", "Golnolog", "Gondoril", "Gorim", "Grimdil", "Grin", "Gwilos", "Gwiras", "Haladir", "Haladroth", "Hayhiel", "Helver", "Hindonir", "Iglian", "Ilbarden", "Irgnan", "Irvileg", "Irwen", "Kaligoth", "Korwaen", "Maelros", "Maeneroth", "Margoth", "Marroth", "Medheleg", "Melgor", "Menelin", "Merandil", "Merengor", "Merik", "Minkis", "Miranor", "Miremos", "Miroleth", "Mordenor", "Morofor", "Moroleg", "Mudlap", "Nalem", "Namreth", "Nedheleg", "Nergoth", "Nilgor", "Nimbelor", "Nirungaer", "Olroth", "Omarcil", "Onomodril", "Orblos", "Orchengar", "Parandil", "Pelaniel", "Pherengor", "Ramael", "Randion", "Rigluth", "Rinbor", "Risilath", "Rithran", "Robiel", "Saugoth", "Silmanor", "Soril", "Sylgaer", "Synlroth", "Tarimar", "Tharmadalion", "Thaudil", "Thorilor", "Thrangor", "Thranlin", "Thromondor", "Thuringon", "Tolgorm", "Tynachos", "Undgarin", "Ungaron", "Ungodon", "Uurathor", "Vagoth", "Valakin", "Verenduin", "Virildor", "Vironor", "Vohur"}
-        },
-        f = {
-          first = {"Balis", "Irniwen"},
-          last = {"Aren", "Corpse", "Favani", "Man-Eater", "Rufus", "Telrehn", "Tyavylch"},
-          single = {"Aglaen", "Aligae", "Allynwen", "Anmoleth", "Aranwen", "Ardala", "Arnathiel", "Arrell", "Avirnadel", "Barelen", "Bariel", "Baurel", "Belgil", "Belnien", "Beyawen", "Bolawen", "Boldarwen", "Caerinthel", "Calledil", "Cardelon", "Celeduin", "Celendi", "Cirifae", "Cirtiel", "Cuuwen", "Dafiel", "Disela", "Elbewen", "Elegel", "Elegil", "Elegras", "Elphiril", "Emireth", "Enissa", "Erechel", "Estina", "Faniriah", "Faralval", "Farangil", "Faurinval", "Faurwin", "Filden", "Filnarmil", "Filnewen", "Foralia", "Forochel", "Geldii", "Gildaraen", "Glenara", "Glorynwen", "Gorinia", "Gweiwen", "Ingel", "Iraen", "Irari", "Irwaen", "Jerwen", "Ladil", "Laera", "Lalandel", "Laralwen", "Lierdal", "Linriah", "Liriel", "Lisette", "Lissandir", "Livila", "Loni", "Lorindil", "Lorlian", "Lornie", "Lorviel", "Manawi", "Mara", "Marathel", "Milberel", "Milbewen", "Milwen", "Mira", "Miriel", "Modogail", "Muruduin", "Naelrahil", "Nalfara", "Narth", "Natesse", "Nibbles", "Nilwen", "Ninnethel", "Nisirel", "Nivethil", "Physa", "Rumidriel", "Safin", "Sahia", "Samiail", "Sheawen", "Sielin", "Silgel", "Silhaenil", "Telaen", "Temisa", "Thauna", "Thirtrel", "Thoronhel", "Topela", "Ulla", "Uurhiel", "Vanwe", "Waelegir", "Wylniel"}
-        }
       }
     },
     ["Tamriel_Data.esm"] = {
@@ -1105,13 +1105,6 @@ return {
         m = {
           first = {"TEST"},
           last = {"NPC"},
-          single = {}
-        }
-      },
-      breton = {
-        m = {
-          first = {"John"},
-          last = {"Conjuration"},
           single = {}
         }
       },
@@ -1127,6 +1120,13 @@ return {
           single = {}
         }
       },
+      breton = {
+        m = {
+          first = {"John"},
+          last = {"Conjuration"},
+          single = {}
+        }
+      },
       imperial = {
         m = {
           first = {"Ioannes"},
@@ -1136,23 +1136,54 @@ return {
       }
     },
     ["Tribunal.esm"] = {
+      ["wood elf"] = {
+        m = {
+          first = {},
+          last = {},
+          single = {"Denegor", "Gaenor", "High-Pockets", "Ungeleb"}
+        },
+        f = {
+          first = {},
+          last = {},
+          single = {"Anrel", "Belwen"}
+        }
+      },
+      orc = {
+        m = {
+          first = {"Bakh", "Yagak"},
+          last = {"gro-Gluk", "gro-Sham"},
+          single = {}
+        }
+      },
+      ["high elf"] = {
+        m = {
+          first = {},
+          last = {},
+          single = {"Armion", "Yarnar"}
+        },
+        f = {
+          first = {},
+          last = {},
+          single = {"Elanande", "Hession"}
+        }
+      },
+      khajiit = {
+        m = {
+          first = {},
+          last = {},
+          single = {"Dro'farahn", "Jodhur", "Ra'Tesh"}
+        },
+        f = {
+          first = {},
+          last = {},
+          single = {"Ahnia"}
+        }
+      },
       nord = {
         m = {
           first = {},
           last = {},
           single = {"Holmar", "Hulgarth", "Thrud"}
-        }
-      },
-      breton = {
-        m = {
-          first = {"Detritus", "Elbert", "Geon", "Myn", "Rerlas"},
-          last = {"Andre", "Auline", "Caria", "Farr", "Limax", "Mon", "Nermarc", "Rane", "Retene"},
-          single = {"Dilborn"}
-        },
-        f = {
-          first = {"Asciene", "Edre", "Jeanne", "Mitanne"},
-          last = {"Andre", "Auline", "Caria", "Farr", "Limax", "Mon", "Nermarc", "Rane", "Retene"},
-          single = {}
         }
       },
       redguard = {
@@ -1186,16 +1217,16 @@ return {
           single = {"Barenziah"}
         }
       },
-      ["high elf"] = {
+      breton = {
         m = {
-          first = {},
-          last = {},
-          single = {"Armion", "Yarnar"}
+          first = {"Detritus", "Elbert", "Geon", "Myn", "Rerlas"},
+          last = {"Andre", "Auline", "Caria", "Farr", "Limax", "Mon", "Nermarc", "Rane", "Retene"},
+          single = {"Dilborn"}
         },
         f = {
-          first = {},
-          last = {},
-          single = {"Elanande", "Hession"}
+          first = {"Asciene", "Edre", "Jeanne", "Mitanne"},
+          last = {"Andre", "Auline", "Caria", "Farr", "Limax", "Mon", "Nermarc", "Rane", "Retene"},
+          single = {}
         }
       },
       imperial = {
@@ -1209,134 +1240,46 @@ return {
           last = {"Delitian", "Faustus", "Flaccus", "Gratus", "Guard", "Horatius", "Maria", "Matius", "Mero", "Olcinius", "Sosia"},
           single = {}
         }
-      },
-      orc = {
-        m = {
-          first = {"Bakh", "Yagak"},
-          last = {"gro-Gluk", "gro-Sham"},
-          single = {}
-        }
-      },
-      khajiit = {
-        m = {
-          first = {},
-          last = {},
-          single = {"Dro'farahn", "Jodhur", "Ra'Tesh"}
-        },
-        f = {
-          first = {},
-          last = {},
-          single = {"Ahnia"}
-        }
-      },
-      ["wood elf"] = {
-        m = {
-          first = {},
-          last = {},
-          single = {"Denegor", "Gaenor", "High-Pockets", "Ungeleb"}
-        },
-        f = {
-          first = {},
-          last = {},
-          single = {"Anrel", "Belwen"}
-        }
       }
     }
   },
   morrowindRegions = {
     ["aanthirin region"] = true,
-    ["abecean sea region"] = true,
     ["alt orethan region"] = true,
     ["armun ashlands region"] = true,
-    ["arnesian jungle region"] = true,
-    ["ascadian bluffs region"] = true,
     ["ascadian isles region"] = true,
     ["ashlands region"] = true,
     ["azura's coast region"] = true,
     ["bitter coast region"] = true,
     ["boethiah's spine region"] = true,
     ["brodir grove region"] = true,
-    ["broken cape region"] = true,
-    ["clambering moor region"] = true,
-    ["colovian barrowlands region"] = true,
-    ["colovian highlands region"] = true,
-    ["creag coast region"] = true,
     ["dagon urul region"] = true,
-    ["dasek marsh region"] = true,
-    ["deshaan plains region"] = true,
-    ["dragonfields region"] = true,
-    ["drajkmyr marsh region"] = true,
-    ["druadach highlands region"] = true,
-    ["falkheim region"] = true,
     ["felsaad coast region"] = true,
     ["firemoth region"] = true,
-    ["gilded hills region"] = true,
-    ["gold coast region"] = true,
-    ["goldmoor region"] = true,
-    ["gorvigh mountains region"] = true,
     ["grazelands region"] = true,
-    ["grey meadows region"] = true,
-    ["helnim fields region"] = true,
-    ["hirsing forest region"] = true,
     ["hirstaang forest region"] = true,
-    ["hrimbald plateau region"] = true,
     ["isinfier plains region"] = true,
-    ["jerall mountains region"] = true,
-    ["julan-shar region"] = true,
-    ["kilkreath mountains region"] = true,
-    ["kragen moor region"] = true,
-    ["kreathi vale region"] = true,
-    ["kvetchi pass region"] = true,
     ["lan orethan region"] = true,
-    ["lorchwuir heath region"] = true,
-    ["malahk bazul region"] = true,
     ["mephalan vales region"] = true,
-    ["midkarth region"] = true,
     ["moesring mountains region"] = true,
     ["molag mar region"] = true,
     ["molag ruhn region"] = true,
     ["molagreahd region"] = true,
-    ["mournhold region"] = true,
-    ["mudflats region"] = true,
     ["nedothril region"] = true,
-    ["northshore region"] = true,
     ["old ebonheart region"] = true,
-    ["ostheldir region"] = true,
     ["othreleth woods region"] = true,
     ["padomaic ocean region"] = true,
-    ["reaver's shore region"] = true,
     ["red mountain region"] = true,
-    ["riddle-lands region"] = true,
-    ["rift valley region"] = true,
     ["roth roryn region"] = true,
     ["sacred lands region"] = true,
-    ["salt marsh region"] = true,
     ["sea of ghosts region"] = true,
-    ["sea of ghosts region n"] = true,
-    ["seitur region"] = true,
     sheogorad = true,
     ["shipal-shin region"] = true,
-    ["skaldring mountains region"] = true,
-    ["solitude forest region"] = true,
-    ["solitude forest region s"] = true,
-    ["southern gold coast region"] = true,
-    ["stirk isle region"] = true,
-    ["sundered hills region"] = true,
     ["sundered scar region"] = true,
     ["telvanni isles region"] = true,
-    ["temaris isle region"] = true,
     ["thirr valley region"] = true,
     ["thirsk region"] = true,
-    ["throat of the world region"] = true,
-    ["troll's teeth mountains region"] = true,
-    ["uld vraech region"] = true,
-    ["valstaag highlands region"] = true,
     ["velothi mountains region"] = true,
-    ["vorndgad forest region"] = true,
-    ["west gash region"] = true,
-    ["west weald region"] = true,
-    ["white plains region"] = true,
-    ["wuurthal dale region"] = true,
-    ["ysheim region"] = true
+    ["west gash region"] = true
   }
 }

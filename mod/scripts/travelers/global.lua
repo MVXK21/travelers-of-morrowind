@@ -43,12 +43,15 @@ local roster = require('scripts.travelers.generated.roster')
 local cfg = require('scripts.travelers.config')
 local log = require('scripts.travelers.log')
 
-local VERSION = '0.1.0'
+local VERSION = '0.1.1'
 local TRAVELER_SCRIPT = 'scripts/travelers/traveler.lua'
 local NIGHT_PATROL_SCRIPT = 'scripts/nightpatrol_guard.lua'
 -- scripts of other mods that take an NPC over; while one is attached, Travelers lets go
 local CONTROLLER_SCRIPTS = { 'scripts/living_morrowind/lm_follower.lua' }
 local IDENTITY = storage.globalSection('TravelersIdentity')
+-- Rebuilt from our own saved state on every load; never kept on disk between sessions,
+-- so a new game can't see the last one's travelers.
+pcall(function() IDENTITY:setLifeTime(storage.LIFE_TIME.Temporary) end)
 local async = require('openmw.async')
 
 -- ------------------------------------------------------------------ settings page
@@ -327,21 +330,32 @@ local function newRecord(arch)
     return nil
 end
 
-local function recordFor(arch)
+-- A record for one member of a group; `used` holds the group's records so far, so a
+-- group never has two identical people (a new record is made while the pool has room).
+local function recordFor(arch, used)
     local pool = S.pool[arch.id]
     if not pool then
         pool = {}
         S.pool[arch.id] = pool
     end
-    if #pool < cfg.poolSize then
+    local free = {}
+    for _, id in ipairs(pool) do
+        if not used[id] then free[#free + 1] = id end
+    end
+    if #pool < cfg.poolSize and (#free == 0 or math.random() < 0.5) then
         local id = newRecord(arch)
         if id then
             pool[#pool + 1] = id
+            used[id] = true
             return id
         end
     end
-    if #pool > 0 then return pool[math.random(#pool)] end
-    return nil
+    if #free > 0 then
+        local id = free[math.random(#free)]
+        used[id] = true
+        return id
+    end
+    return nil                                        -- pool exhausted for this group: smaller group
 end
 
 -- ------------------------------------------------------------------ routing
@@ -485,7 +499,7 @@ local function heapPop(h)
 end
 
 -- node id -> road distance to the player, within approachRange; cached for a few seconds
-local field = { time = -100, at = nil, dist = nil, edge = nil }
+local field = { time = -100, at = nil, dist = nil, edge = nil, idx = nil }
 local function playerField()
     local p = player()
     if not p or not p.cell or not p.cell.isExterior then return nil end
@@ -493,10 +507,10 @@ local function playerField()
     if field.dist and now - field.time < 5 and field.at and dist2d(field.at, p.position) < 800 then
         return field.dist
     end
-    field.time, field.at, field.dist, field.edge = now, p.position, nil, nil
+    field.time, field.at, field.dist, field.edge, field.idx = now, p.position, nil, nil, nil
     local e, i = roads.nearestPoint(p.position.x, p.position.y, 4000)
     if not e then return nil end
-    field.edge = e
+    field.edge, field.idx = e, i
     local edge = roads.edge(e)
     local dist, h = {}, {}
     local function relax(n, d)
@@ -598,6 +612,12 @@ local function extendRoute(nav, n)
     return out
 end
 
+-- Waypoints handed out per request: fewer while heading for the player, so the route
+-- keeps up with where they are now.
+local function routeLength(nav)
+    return (nav and nav.approach) and cfg.routeAheadApproach or cfg.routeAhead
+end
+
 local function navAt(edgeId, pointIdx, forward)
     local e = roads.edge(edgeId)
     if forward then
@@ -610,6 +630,9 @@ end
 local function towardPlayer(edgeId, pointIdx)
     local dist = playerField()
     local e = roads.edge(edgeId)
+    if dist and field.edge == edgeId and field.idx then
+        return field.idx > pointIdx                   -- same road as the player: walk toward their point
+    end
     if dist and (dist[e.a] or dist[e.b]) then
         local viaA = (dist[e.a] or math.huge) + along(e.pts, 1, pointIdx)
         local viaB = (dist[e.b] or math.huge) + along(e.pts, pointIdx, #e.pts)
@@ -718,16 +741,17 @@ local function spawnGroup(cand, snapped)
     local arrives = math.random() < cfg.arriveChance
     local nav = navAt(cand.edge, cand.idx, forward)
     nav.approach = approach
-    local route = extendRoute(nav, cfg.routeAhead)
+    local route = extendRoute(nav, routeLength(nav))
     local heading = route[1] and (route[1] - snapped) or util.vector3(1, 0, 0)
     local yaw = math.atan2(heading.x, heading.y)
     local back = util.vector3(-math.sin(yaw), -math.cos(yaw), 0)
 
     local group = S.nextGroup
     S.nextGroup = group + 1
+    local usedRecords = {}
     local leaderObj
     for i = 1, size do
-        local recId = recordFor(arch)
+        local recId = recordFor(arch, usedRecords)
         if not recId then break end
         local obj = world.createObject(recId)
         local at = snapped + back * (cfg.followGap * (i - 1))
@@ -768,26 +792,58 @@ local function controlled(obj)
 end
 
 -- The rest of a group walks on when one of them is taken over: a new leader if needed.
+-- One leader per group: when the leader dies, disappears or is taken over, the first
+-- remaining member leads (on the old leader's way, if it was nearby) and the rest follow
+-- it. Returns the group's (new or existing) leader.
 local function regroup(groupId)
-    local members = {}
+    local members, oldNav = {}, nil
     for _, t in pairs(S.travelers) do
         if t.group == groupId and not t.held and t.obj:isValid() and not types.Actor.isDead(t.obj) then
             members[#members + 1] = t
+        elseif t.group == groupId and t.leader and t.nav then
+            oldNav = t.nav                            -- the dead leader's way on
+            t.leader, t.nav = false, nil
         end
     end
-    if #members == 0 then return end
+    if #members == 0 then return nil end
     local lead
     for _, t in ipairs(members) do if t.leader then lead = t end end
-    if lead then return end                          -- the leader is still with them
+    if lead then return lead end                     -- the leader is still with them
     lead = members[1]
-    lead.leader, lead.nav = true, navNear(lead.obj.position)
+    local nav = nil
+    if oldNav then
+        -- carry on the old leader's way: nearest point of its road, same direction
+        local e = roads.edge(oldNav.edge)
+        local best, bi = 2500 * 2500, nil
+        for i, p in ipairs(e.pts) do
+            local d = (p[1] - lead.obj.position.x) ^ 2 + (p[2] - lead.obj.position.y) ^ 2
+            if d < best then best, bi = d, i end
+        end
+        if bi then
+            nav = navAt(oldNav.edge, bi, oldNav.fromNode == e.a)
+            nav.approach = oldNav.approach
+        end
+    end
+    lead.leader, lead.nav = true, nav or navNear(lead.obj.position)
     lead.obj:sendEvent('Travelers_Init', { role = 'leader',
-        route = lead.nav and extendRoute(lead.nav, cfg.routeAhead) or {} })
+        route = lead.nav and extendRoute(lead.nav, routeLength(lead.nav)) or {} })
     for i = 2, #members do
         members[i].leader, members[i].nav = false, nil
         members[i].obj:sendEvent('Travelers_Init', { role = 'follower', leader = lead.obj })
     end
     log.debug('group', groupId, 'regrouped under', lead.who and lead.who.name or lead.obj.recordId)
+    return lead
+end
+
+-- A follower lost its leader (dead, removed): one new leader for the whole group.
+local function onLeaderLost(data)
+    local obj = data.actor
+    local t = obj and S.travelers[obj.id]
+    if not t or t.held then return end
+    local lead = regroup(t.group)
+    if lead and lead ~= t and not t.leader then
+        obj:sendEvent('Travelers_Init', { role = 'follower', leader = lead.obj })
+    end
 end
 
 local function handOff(t)
@@ -837,7 +893,7 @@ local function arrivals(p)
     end
     local ids, positions = {}, {}
     for id, t in pairs(S.travelers) do
-        if t.indoors and not t.held and t.obj:isValid() then
+        if t.indoors and not t.held and t.obj:isValid() and not types.Actor.isDead(t.obj) then
             ids[#ids + 1] = id
             positions[#positions + 1] = t.obj.position
         end
@@ -953,7 +1009,7 @@ local function onNeedRoute(data)
             log.debug(t.who and t.who.name or obj.recordId, 'met the player, travelling on')
         end
     end
-    obj:sendEvent('Travelers_Route', { route = extendRoute(t.nav, cfg.routeAhead) })
+    obj:sendEvent('Travelers_Route', { route = extendRoute(t.nav, routeLength(t.nav)) })
 end
 
 local function onGiveUp(data)
@@ -966,7 +1022,7 @@ local function onGiveUp(data)
         -- in view: don't vanish, take a fresh spot on the graph instead
         t.nav = navNear(obj.position)
         if t.nav then
-            obj:sendEvent('Travelers_Route', { route = extendRoute(t.nav, cfg.routeAhead), reset = true })
+            obj:sendEvent('Travelers_Route', { route = extendRoute(t.nav, routeLength(t.nav)), reset = true })
             return
         end
     end
@@ -1010,11 +1066,14 @@ return {
         Travelers_GiveUp = onGiveUp,
         Travelers_ForceRoll = function() tryRoll(true) end,
         Travelers_Hello = onHello,
+        Travelers_LeaderLost = onLeaderLost,
         Travelers_Hidden = function(data)
             if data.token ~= hiddenToken then return end
             for _, id in ipairs(data.ids or {}) do
                 local t = S.travelers[id]
-                if t and t.indoors and not t.held then despawn(t, 'arrived, went indoors') end
+                if t and t.indoors and not t.held and t.obj:isValid() and not types.Actor.isDead(t.obj) then
+                    despawn(t, 'arrived, went indoors')
+                end
             end
         end,
     },

@@ -66,11 +66,21 @@ local function onCheckSpawn(data)
     core.sendGlobalEvent('Travelers_SpawnPoint', { token = data.token, index = nil, force = data.force })
 end
 
--- Which of the given travelers the player can't see (for arriving groups going indoors).
+-- Which of the given travelers can go indoors unseen: out of sight and not close by, so
+-- nobody vanishes right behind the player (turning around would show the gap).
+local function goneUnseen(pos)
+    local d = (pos - camera.getPosition()):length()
+    if d < cfg.vanishMinDist then return false end
+    local ok, why = hidden(pos)
+    if not ok then return false end
+    if why == 'behind' and d < cfg.vanishBehindDist then return false end
+    return true
+end
+
 local function onCheckHidden(data)
     local out = {}
     for i, pos in ipairs(data.positions) do
-        if hidden(pos) then out[#out + 1] = data.ids[i] end
+        if goneUnseen(pos) then out[#out + 1] = data.ids[i] end
     end
     if #out > 0 then
         core.sendGlobalEvent('Travelers_Hidden', { token = data.token, ids = out })

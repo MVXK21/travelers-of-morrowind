@@ -30,11 +30,14 @@ return {
     arriveChance = 0.4,           -- [setting] share of groups bound for the first town they walk into
     arriveAfter = 15,             -- seconds inside a town before an arriving group goes indoors
                                   -- (removed once the player can't see them)
+    vanishMinDist = 1500,         -- never removed out of sight closer than this to the player...
+    vanishBehindDist = 3000,      -- ...or than this when only "behind the camera" hides them
 
     -- walking
     momentum = 2,                 -- how strongly travelers keep their heading at junctions
                                   -- (0 = random turns; higher = straighter through towns)
     routeAhead = 12,              -- waypoints handed to a traveler at a time
+    routeAheadApproach = 4,       -- ...while heading for the player (route follows the player)
     arriveDist = 160,             -- waypoint counts as reached within this distance
     stuckTime = 6,                -- seconds without progress before skipping a waypoint
     stuckDist = 40,
