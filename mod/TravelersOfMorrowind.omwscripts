@@ -1,0 +1,3 @@
+GLOBAL: scripts/travelers/global.lua
+PLAYER: scripts/travelers/player.lua
+CUSTOM: scripts/travelers/traveler.lua

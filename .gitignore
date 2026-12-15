@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+output/
+release/
+custom-data/
+lm-patch/mod/
+tools/roadgen/paths.local.json
+# Mod Organizer 2 files in the dev install (the mod folder is linked into MO2)
+mod/meta.ini
+mod/*.omwscripts.esp
+# local test notes
+TESTING.md
