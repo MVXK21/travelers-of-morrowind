@@ -1,84 +1,95 @@
-[center][size=6][b]Travelers of Morrowind[/b][/size]
-[size=3][i]People on the roads: Legion patrols, House guards, pilgrims, traders, guild members and Ashlanders walk between the towns of Morrowind.[/i][/size]
-[size=2]OpenMW 0.51 · Lua only · vanilla and Tamriel Rebuilt[/size][/center]
+Travelers of Morrowind
+For over two decades, the roads of Morrowind have been almost completely empty. Hostile creatures, sure, but literally no people. Today, that changes. Finally, as you walk the roads of Morrowind, you will come across a variety of traveling npcs. They walk the actual roads, walk through towns, and blend in seamlessly.
 
-[size=4][b]What it does[/b][/size]
-Morrowind's wilderness roads are empty: you can walk from Balmora to Caldera and meet nobody but cliff racers. [b]Travelers of Morrowind puts people on them.[/b] They aren't unique characters on scripted journeys. They set out somewhere on the roads around you, pass you by, walk through towns or end their trip at one, and disappear once you've moved on, so the roads feel travelled without filling up.
+People are finally walking the roads: Legion patrols, House guards, pilgrims, traders, guild members and Ashlanders walk between the towns of Morrowind.
+OpenMW 0.51 · Lua only · vanilla and Tamriel Rebuilt
 
-[size=4][b]Who you meet[/b][/size]
+
+WHAT IT DOES
+
+Morrowind's wilderness roads are empty: you can walk from Balmora to Caldera and meet nobody but cliff racers. Travelers of Morrowind puts people on them. They aren't unique characters on scripted journeys. They set out somewhere on the roads around you, pass you by, walk through towns or end their trip at one, and disappear once you've moved on, so the roads feel travelled without filling up.
+
+
+WHO YOU MEET
+
 Thirteen kinds of travelers, depending on where you are:
-[list]
-[*][b]Imperial Legion[/b] soldiers and archers, everywhere.
-[*][b]Hlaalu guards[/b] around the Ascadian Isles, the Bitter Coast and the Hlaalu mainland; [b]Redoran guards[/b] in the West Gash and the Ashlands; [b]Telvanni guards[/b] on Azura's Coast and in the Telvanni lands.
-[*][b]Ordinators[/b] and [b]Buoyant Armigers[/b], more often near Temple ground.
-[*][b]Pilgrims[/b], [b]travelers[/b] and [b]traders[/b] (you can trade with them).
-[*][b]Mages Guild[/b], [b]Fighters Guild[/b] and [b]Imperial Cult[/b] members.
-[*][b]Ashlanders[/b] in the Ashlands, the Grazelands and Molag Amur.
-[/list]
+- Imperial Legion soldiers and archers, everywhere.
+- Hlaalu guards around the Ascadian Isles, the Bitter Coast and the Hlaalu mainland; Redoran guards in the West Gash and the Ashlands; Telvanni guards on Azura's Coast and in the Telvanni lands.
+- Ordinators and Buoyant Armigers, more often near Temple ground.
+- Pilgrims, travelers and traders (you can trade with them).
+- Mages Guild, Fighters Guild and Imperial Cult members.
+- Ashlanders in the Ashlands, the Grazelands and Molag Amur.
+
 They walk alone or in twos and threes. Each one has their own race, sex, face and hair, so two pilgrims never look alike, and their equipment, faction and dialogue come from the kind of NPC they are.
 
-[size=4][b]How they travel[/b][/size]
-[list]
-[*][b]Real roads.[/b] The mod ships a map of every road in Morrowind and Tamriel Rebuilt, traced from the game's own road textures. Travelers walk it from junction to junction, keep roughly straight on, cross bridges and fords, and turn back at dead ends.
-[*][b]Out of sight.[/b] Travelers set out on roads 3500 to 6500 units from you, at a spot you can't see: behind a hill, behind you, or far down the road. Nobody pops into view.
-[*][b]Your way.[/b] About three in four groups head toward you along the roads, so you actually cross paths. The rest go their own way, and some you'll only see in the distance.
-[*][b]Through towns.[/b] Travelers never appear inside a town, but they walk through: they find a way across the streets and leave by another road. About 40% of groups are bound for the first town they reach, and go indoors there once you can't see them.
-[*][b]Day and night.[/b] Fewer people are on the roads at night.
-[*][b]Ordinary NPCs.[/b] Talk to them, trade with them, watch them fight off cliff racers. Their aggression is capped at that of ordinary townsfolk, so none of them attack you or your companions unprovoked.
-[/list]
 
-[size=4][b]Living Morrowind[/b][/size]
-Travelers work with [url=https://www.nexusmods.com/morrowind/mods/61045]Living Morrowind[/url] as they are: talk to them, recruit them, arrange to meet them somewhere. Travelers you recruit stay with you for as long as you like, and walk back onto the roads when you let them go.
-The optional [b]Living Morrowind patch[/b] (under Optional Files) makes every traveler their own person there: a personal name from the setting's own names, their own memory, and the knowledge that they're on the road. Others only see "Pilgrim" until they introduce themselves.
+HOW THEY TRAVEL
 
-[size=4][b]Plays well with others[/b][/size]
-[list]
-[*][url=https://www.nexusmods.com/morrowind/mods/58553][b](OpenMW) Night Patrol[/b][/url]: traveling guards don't escort you to shelter at night.
-[*][url=https://www.nexusmods.com/morrowind/mods/61259][b]Npcs in Motion[/b][/url]: leaves travelers alone.
-[*][url=https://www.nexusmods.com/morrowind/mods/58635][b](OpenMW) Lua NPC Schedule[/b][/url]: works in towns, Travelers works on the roads.
-[*]Mods that add NPCs, creatures or encounters along roads work alongside it.
-[/list]
+- Real roads. The mod ships a map of every road in Morrowind and Tamriel Rebuilt, traced from the game's own road textures. Travelers walk it from junction to junction, keep roughly straight on, cross bridges and fords, and turn back at dead ends.
+- Out of sight. Travelers set out on roads 3500 to 6500 units from you, at a spot you can't see: behind a hill, behind you, or far down the road. Nobody pops into view.
+- Your way. About three in four groups head toward you along the roads, so you actually cross paths. The rest go their own way, and some you'll only see in the distance.
+- Through towns. Travelers never appear inside a town, but they walk through: they find a way across the streets and leave by another road. About 40% of groups are bound for the first town they reach, and go indoors there once you can't see them.
+- Day and night. Fewer people are on the roads at night.
+- Ordinary NPCs. Talk to them, trade with them, watch them fight off cliff racers. Their aggression is capped at that of ordinary townsfolk, so none of them attack you or your companions unprovoked.
 
-[size=4][b]Requirements[/b][/size]
-[list]
-[*]OpenMW 0.51 or newer.
-[*]Navigation meshes, which OpenMW builds by default. Running the navmesh tool from the launcher helps travelers start walking sooner in new areas.
-[*]Optional: Tamriel Rebuilt. With it, travelers also walk the mainland's roads, and Tamriel Data's heads and names are added to the mix.
-[/list]
 
-[size=4][b]Installation[/b][/size]
-[list]
-[*][b]Mod Organizer 2:[/b] install as a normal mod and enable [i]TravelersOfMorrowind.omwscripts[/i] in the plugin list. With the OpenMW Player plugin it appears as [i]TravelersOfMorrowind.omwscripts.esp[/i].
-[*][b]Manual:[/b] add the mod's folder as a data directory in the OpenMW launcher and enable [i]TravelersOfMorrowind.omwscripts[/i] under Content Files.
-[/list]
+LIVING MORROWIND
+
+
+
+
+PLAYS WELL WITH OTHERS
+
+- (OpenMW) Night Patrol (https://www.nexusmods.com/morrowind/mods/58553): traveling guards don't escort you to shelter at night.
+- Npcs in Motion (https://www.nexusmods.com/morrowind/mods/61259): leaves travelers alone.
+- (OpenMW) Lua NPC Schedule (https://www.nexusmods.com/morrowind/mods/58635): works in towns, Travelers works on the roads.
+- (OpenMW) Living Morrowind  (https://www.nexusmods.com/morrowind/mods/61045) Travelers work with Living Morrowind as they are: talk to them, recruit them, arrange to meet them somewhere. Travelers you recruit stay with you for as long as you like, and walk back onto the roads when you let them go. The optional Living Morrowind patch (under Optional Files) makes every traveler their own person there: a personal name from the setting's own names, their own memory, and the knowledge that they're on the road. Others only see "Pilgrim" until they introduce themselves.
+- Mods that add NPCs, creatures or encounters along roads work alongside it.
+
+
+REQUIREMENTS
+
+- OpenMW 0.51 or newer.
+- Navigation meshes, which OpenMW builds by default. Running the navmesh tool from the launcher helps travelers start walking sooner in new areas.
+- Optional: Tamriel Rebuilt. With it, travelers also walk the mainland's roads, and Tamriel Data's heads and names are added to the mix.
+
+
+INSTALLATION
+
+- Mod Organizer 2: install as a normal mod and enable TravelersOfMorrowind.omwscripts in the plugin list. With the OpenMW Player plugin it appears as TravelersOfMorrowind.omwscripts.esp.
+- Manual: add the mod's folder as a data directory in the OpenMW launcher and enable TravelersOfMorrowind.omwscripts under Content Files.
+
 Load order doesn't matter. Safe to add to an existing game.
 
-[b]Living Morrowind patch:[/b] install it after Living Morrowind (above it in MO2's left pane), then copy [i]addons/travelers_addon.py[/i] from the patch into Living Morrowind's own [i]addons[/i] folder and restart Living Morrowind's companion program. Built for Living Morrowind 1.3.0.
+Living Morrowind patch: install it after Living Morrowind (above it in MO2's left pane), then copy addons/travelers_addon.py from the patch into Living Morrowind's own addons folder and restart Living Morrowind's companion program. Built for Living Morrowind 1.3.0.
 
-[size=4][b]Settings[/b][/size]
-In a loaded game: [i]Options > Scripts > Travelers of Morrowind[/i].
-[list]
-[*]Travelers on the roads (on/off).
-[*]Spawn chance (default 45% every 20 seconds outdoors), most groups at once (4), most travelers at once (7).
-[*]Night traffic (default 25% of the daytime chance).
-[*]Groups heading your way (default 75%) and groups ending their trip in town (default 40%).
-[*]Debug logging, which also enables Ctrl+Shift+T to send out a group at once.
-[/list]
 
-[size=4][b]Good to know[/b][/size]
-[list]
-[*]Your save doesn't grow with play time: travelers are made from a small pool of generated NPC records per save (about a hundred), and spawned travelers are removed again.
-[*]Roads built from meshes rather than road textures aren't on the map; short gaps such as bridges are joined. A few towns whose streets are plain dirt (Seyda Neen) have no road leading in, so travelers pass them by. Solstheim has few road textures, so travelers are rare there.
-[*]Skyrim: Home of the Nords and Project Cyrodiil aren't populated yet.
-[*][b]Uninstalling:[/b] turn off [i]Travelers on the roads[/i], go somewhere else until nobody's around, save, then remove the mod.
-[*]Using lots of land or NPC mods? The generators on GitHub rebuild the road map and roster from your own load order.
-[/list]
+SETTINGS
 
-[size=4][b]Source and bug reports[/b][/size]
-Source code, generators and release history: [url=https://github.com/MVXK21/travelers-of-morrowind]GitHub[/url]. For bug reports, turn on Debug logging, reproduce the issue, and post the lines starting with [i][Travelers][/i] from openmw.log.
+In a loaded game: Options > Scripts > Travelers of Morrowind.
+- Travelers on the roads (on/off).
+- Spawn chance (default 45% every 20 seconds outdoors), most groups at once (4), most travelers at once (7).
+- Night traffic (default 25% of the daytime chance).
+- Groups heading your way (default 75%) and groups ending their trip in town (default 40%).
+- Debug logging, which also enables Ctrl+Shift+T to send out a group at once.
 
-[size=4][b]Credits[/b][/size]
-[list]
-[*]Road detection from my [url=https://www.nexusmods.com/morrowind/mods/60973]NGLA Map and Tracking Overhaul[/url].
-[*]The Tamriel Rebuilt team: the mainland road map, Tamriel Data's heads and hair, and TR's names are generated from their files (they're only used when TR is installed).
-[/list]
+
+GOOD TO KNOW
+
+- Your save doesn't grow with play time: travelers are made from a small pool of generated NPC records per save (about a hundred), and spawned travelers are removed again.
+- Roads built from meshes rather than road textures aren't on the map; short gaps such as bridges are joined. A few towns whose streets are plain dirt (Seyda Neen) have no road leading in, so travelers pass them by. Solstheim has few road textures, so travelers are rare there.
+- Skyrim: Home of the Nords and Project Cyrodiil aren't populated yet.
+- Uninstalling: turn off "Travelers on the roads", go somewhere else until nobody's around, save, then remove the mod.
+- Using lots of land or NPC mods? The generators on GitHub rebuild the road map and roster from your own load order.
+
+
+SOURCE AND BUG REPORTS
+
+Source code, generators and release history: https://github.com/MVXK21/travelers-of-morrowind
+For bug reports, turn on Debug logging, reproduce the issue, and post the lines starting with [Travelers] from openmw.log.
+
+
+CREDITS
+
+- Road detection from my NGLA Map and Tracking Overhaul (https://www.nexusmods.com/morrowind/mods/60973).
+- The Tamriel Rebuilt team: the mainland road map, Tamriel Data's heads and hair, and TR's names are generated from their files (they're only used when TR is installed).
