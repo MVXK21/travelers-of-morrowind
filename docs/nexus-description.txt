@@ -33,17 +33,12 @@ HOW THEY TRAVEL
 - Ordinary NPCs. Talk to them, trade with them, watch them fight off cliff racers. Their aggression is capped at that of ordinary townsfolk, so none of them attack you or your companions unprovoked.
 
 
-LIVING MORROWIND
-
-
-
-
 PLAYS WELL WITH OTHERS
 
 - (OpenMW) Night Patrol (https://www.nexusmods.com/morrowind/mods/58553): traveling guards don't escort you to shelter at night.
 - Npcs in Motion (https://www.nexusmods.com/morrowind/mods/61259): leaves travelers alone.
 - (OpenMW) Lua NPC Schedule (https://www.nexusmods.com/morrowind/mods/58635): works in towns, Travelers works on the roads.
-- (OpenMW) Living Morrowind  (https://www.nexusmods.com/morrowind/mods/61045) Travelers work with Living Morrowind as they are: talk to them, recruit them, arrange to meet them somewhere. Travelers you recruit stay with you for as long as you like, and walk back onto the roads when you let them go. The optional Living Morrowind patch (under Optional Files) makes every traveler their own person there: a personal name from the setting's own names, their own memory, and the knowledge that they're on the road. Others only see "Pilgrim" until they introduce themselves.
+- (OpenMW) Living Morrowind (https://www.nexusmods.com/morrowind/mods/61045): Travelers work with Living Morrowind as they are: talk to them, recruit them, arrange to meet them somewhere. Travelers you recruit stay with you for as long as you like, and walk back onto the roads when you let them go. The optional Living Morrowind patch (under Optional Files) makes every traveler their own person there: a personal name from the setting's own names, their own memory, and the knowledge that they're on the road. Others only see "Pilgrim" until they introduce themselves.
 - Mods that add NPCs, creatures or encounters along roads work alongside it.
 
 
