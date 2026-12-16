@@ -9,7 +9,7 @@ The wilderness roads of Morrowind are empty: you can walk from Balmora to Calder
 ## Download
 
 - [GitHub releases](https://github.com/MVXK21/travelers-of-morrowind/releases)
-- Nexus Mods (same files)
+- [Nexus Mods](https://www.nexusmods.com/morrowind/mods/61298) (same files)
 
 ## What it does
 
