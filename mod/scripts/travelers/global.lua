@@ -43,7 +43,7 @@ local roster = require('scripts.travelers.generated.roster')
 local cfg = require('scripts.travelers.config')
 local log = require('scripts.travelers.log')
 
-local VERSION = '0.1.1'
+local VERSION = '0.1.2'
 local TRAVELER_SCRIPT = 'scripts/travelers/traveler.lua'
 local NIGHT_PATROL_SCRIPT = 'scripts/nightpatrol_guard.lua'
 -- scripts of other mods that take an NPC over; while one is attached, Travelers lets go
@@ -179,6 +179,13 @@ end
 -- ------------------------------------------------------------------ helpers
 
 local function player() return world.players[1] end
+
+-- Group numbers: one counter for spawns, releases and adoptions, so they never collide.
+local function newGroupId()
+    local g = S.nextGroup
+    S.nextGroup = g + 1
+    return g
+end
 
 local function weightedKey(map)
     local total = 0
@@ -534,14 +541,17 @@ local function playerField()
     return dist
 end
 
--- Approaching: the way on whose far end is closest to the player along the roads; nil if
--- none is known or every way on leads further away (walked past the player).
+-- Approaching: the way on whose far end is closest to the player along the roads.
+-- Returns the edge, or nil and why the approach ends: 'out of range' (no road distance
+-- known here: the player is off the roads or too far along them) or 'walked past' (every
+-- way on leads further away).
 local function approachEdge(nav, node)
     local dist = playerField()
-    if not dist or not dist[node] then return nil end
+    if not dist or not dist[node] then return nil, 'out of range' end
     for _, id in ipairs(roads.node(node).edges) do
         if id == field.edge and id ~= nav.edge then
             nav.approach = false                      -- the player's own road: walk it, past them
+            log.debug('group', nav.group or '?', "reached the player's road, walking it past them")
             return id
         end
     end
@@ -556,7 +566,7 @@ local function approachEdge(nav, node)
         end
     end
     if best and bestCost <= dist[node] + 1 then return best end
-    return nil
+    return nil, 'walked past'
 end
 
 -- nav = { edge, fromNode, idx, plan, planIdx, approach }: walking edge from fromNode; idx =
@@ -564,12 +574,13 @@ end
 -- to take when crossing a town; approach = heading for the player.
 local function nextEdgeAt(nav, node)
     if nav.approach then
-        local id = approachEdge(nav, node)
+        local id, why = approachEdge(nav, node)
         if id then
             nav.plan, nav.planIdx = nil, nil
             return id
         end
         nav.approach = false                          -- met or passed: travel on as usual
+        log.debug('group', nav.group or '?', 'stops heading for the player:', why)
     end
     if nav.plan then
         local id = nav.plan[nav.planIdx]
@@ -739,15 +750,14 @@ local function spawnGroup(cand, snapped)
     local forward
     if approach then forward = towardPlayer(cand.edge, cand.idx) else forward = math.random() < 0.5 end
     local arrives = math.random() < cfg.arriveChance
+    local group = newGroupId()
     local nav = navAt(cand.edge, cand.idx, forward)
-    nav.approach = approach
+    nav.approach, nav.group = approach, group
     local route = extendRoute(nav, routeLength(nav))
     local heading = route[1] and (route[1] - snapped) or util.vector3(1, 0, 0)
     local yaw = math.atan2(heading.x, heading.y)
     local back = util.vector3(-math.sin(yaw), -math.cos(yaw), 0)
 
-    local group = S.nextGroup
-    S.nextGroup = group + 1
     local usedRecords = {}
     local leaderObj
     for i = 1, size do
@@ -779,7 +789,8 @@ local function despawn(t, why)
     S.travelers[t.obj.id] = nil
     unpublish(t.obj.id)
     if t.obj:isValid() then
-        log.debug('despawn', t.obj.recordId, t.arch, 'group', t.group, '(' .. why .. ')')
+        log.debug('despawn', t.obj.recordId, t.arch, 'group', t.group, '(' .. why .. ';',
+            t.closest and ('closest to the player: %.0f)'):format(t.closest) or 'never measured)')
         t.obj:remove()
     end
 end
@@ -825,6 +836,7 @@ local function regroup(groupId)
         end
     end
     lead.leader, lead.nav = true, nav or navNear(lead.obj.position)
+    if lead.nav then lead.nav.group = groupId end
     lead.obj:sendEvent('Travelers_Init', { role = 'leader',
         route = lead.nav and extendRoute(lead.nav, routeLength(lead.nav)) or {} })
     for i = 2, #members do
@@ -860,8 +872,7 @@ local function handOff(t)
     elseif not by and t.held then
         t.held = false
         if types.Actor.isDead(obj) then return end
-        S.nextGroup = S.nextGroup + 1
-        t.group, t.leader, t.nav = S.nextGroup, true, nil
+        t.group, t.leader, t.nav = newGroupId(), true, nil
         obj:sendEvent('Travelers_Release', {})
         log.debug(t.who and t.who.name or obj.recordId, 'released, back on the roads')
     end
@@ -916,12 +927,27 @@ local function maintain(full)
         else
             handOff(t)
             if full and obj:hasScript(NIGHT_PATROL_SCRIPT) then obj:removeScript(NIGHT_PATROL_SCRIPT) end
-            if full and outdoors and not t.held then
+            if full and outdoors and not t.held and S.travelers[id] then
                 local d = obj.cell and obj.cell.isExterior and dist2d(obj.position, p.position) or math.huge
+                if d < (t.closest or math.huge) then t.closest = d end
                 if types.Actor.isDead(obj) then
                     if d > cfg.corpseDist then despawn(t, 'corpse far away') end
                 elseif d > cfg.despawnDist then
                     despawn(t, ('%.0f units away'):format(d))
+                    if t.leader then
+                        -- the rest of the group leaves too, unless they're near the player
+                        for _, m in pairs(S.travelers) do
+                            if m.group == t.group and not m.held and m.obj:isValid()
+                                    and not types.Actor.isDead(m.obj) then
+                                local md = m.obj.cell and m.obj.cell.isExterior
+                                    and dist2d(m.obj.position, p.position) or math.huge
+                                if md < (m.closest or math.huge) then m.closest = md end
+                                if md > cfg.spawnMin then
+                                    despawn(m, ('with their leader, %.0f units away'):format(md))
+                                end
+                            end
+                        end
+                    end
                 end
             end
         end
@@ -974,8 +1000,7 @@ local function onHello(data)
                 title = rec and rec.name or 'Traveler', archetype = 'traveler', region = '', companions = 0 }
         who.name = who.name or who.title
     end
-    S.nextGroup = S.nextGroup + 1
-    local t = { obj = obj, arch = who.archetype or 'traveler', group = S.nextGroup, leader = true, nav = nil, who = who }
+    local t = { obj = obj, arch = who.archetype or 'traveler', group = newGroupId(), leader = true, nav = nil, who = who }
     S.travelers[obj.id] = t
     publish(t)
     log.info('adopted untracked traveler', who.name, obj.recordId)
@@ -1002,6 +1027,7 @@ local function onNeedRoute(data)
             return
         end
     end
+    t.nav.group = t.group
     if t.nav.approach then
         local p = player()
         if p and dist2d(obj.position, p.position) < cfg.meetDist then
