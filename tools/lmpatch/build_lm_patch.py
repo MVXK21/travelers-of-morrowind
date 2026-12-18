@@ -27,6 +27,8 @@ SRC = PROJECT / "lm-patch" / "src"
 LOCAL = PROJECT / "tools" / "roadgen" / "paths.local.json"   # {"living_morrowind": "..."}, machine-specific
 DEFAULT_LM = json.loads(LOCAL.read_text()).get("living_morrowind") if LOCAL.exists() else None
 
+PATCH_VERSION = "0.1.3"    # the patch's own version: it follows Living Morrowind, not the main mod
+
 REQ = "local travBridge = require('scripts.living_morrowind.travelers_bridge')"
 
 # file -> list of (description, old, new) or (description, regex, new, "re")
@@ -134,7 +136,7 @@ def main() -> int:
     (out / "addons").mkdir(exist_ok=True)
     shutil.copy2(SRC / "addons" / "travelers_addon.py", out / "addons" / "travelers_addon.py")
     (out / "meta.ini").write_text(
-        "[General]\ngameName=Morrowind\nmodid=0\nversion=0.1.0\ncategory=\n"
+        f"[General]\ngameName=Morrowind\nmodid=0\nversion={PATCH_VERSION}\ncategory=\n"
         f"notes=\"Travelers of Morrowind patch for {lm.name}. Overrides five Living Morrowind scripts; "
         "must win over Living Morrowind. Built by tools\\\\lmpatch\\\\build_lm_patch.py.\"\n", encoding="utf-8")
 

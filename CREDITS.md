@@ -6,7 +6,7 @@ The road network is found with NGLA's map generator: its texture-name road test,
 
 ## Living Morrowind (MVXK21)
 https://www.nexusmods.com/morrowind/mods/61045. Same author as this mod.
-The Living Morrowind patch contains five of Living Morrowind's scripts with small edits (marked in each file's header), built from Living Morrowind 1.3.0 by `tools/lmpatch/build_lm_patch.py`.
+The Living Morrowind patch contains five of Living Morrowind's scripts with small edits (marked in each file's header), built from Living Morrowind 1.3.1 by `tools/lmpatch/build_lm_patch.py`.
 
 ## Tamriel Rebuilt and Tamriel Data (Tamriel Rebuilt team)
 https://www.tamriel-rebuilt.org/

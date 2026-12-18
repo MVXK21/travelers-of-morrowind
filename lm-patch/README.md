@@ -1,6 +1,6 @@
 # Travelers of Morrowind - Living Morrowind Patch
 
-Optional patch for [Living Morrowind](https://www.nexusmods.com/morrowind/mods/61045) 1.3.0. Requires Travelers of Morrowind.
+Optional patch for [Living Morrowind](https://www.nexusmods.com/morrowind/mods/61045) 1.3.1. Requires Travelers of Morrowind.
 
 Without the patch, Living Morrowind already works with travelers: you can talk to them, recruit them and arrange meetings. But travelers of one kind share their game records, so Living Morrowind sees every pilgrim as the same "Pilgrim", with one shared memory.
 
@@ -19,6 +19,8 @@ Travelers you recruit or arrange to meet are left alone by Travelers of Morrowin
 
 ## What it changes
 
-Five of Living Morrowind's scripts (`openmw_main.lua`, `sent_serialize.lua`, `sent_dialogue_chat.lua`, `sent_followers.lua`, `sent_meetups.lua`), each with a few small edits that ask `travelers_bridge.lua` for a traveler's key and name, and fall back to Living Morrowind's own behaviour for everyone else. The patch is built for **Living Morrowind 1.3.0**; with another version, use the patch made for it.
+Five of Living Morrowind's scripts (`openmw_main.lua`, `sent_serialize.lua`, `sent_dialogue_chat.lua`, `sent_followers.lua`, `sent_meetups.lua`), each with a few small edits that ask `travelers_bridge.lua` for a traveler's key and name, and fall back to Living Morrowind's own behaviour for everyone else. The patch is built for **Living Morrowind 1.3.1**; with another version, use the patch made for it.
+
+With Living Morrowind 1.3.1, use patch 0.1.3 or newer: older patches replace `sent_serialize.lua` with the 1.3.0 version and bring back the bug that made Living Morrowind treat every NPC, and the player, as male.
 
 To uninstall, remove the patch and delete `travelers_addon.py` from Living Morrowind's `addons` folder.
