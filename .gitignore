@@ -11,3 +11,4 @@ mod/meta.ini
 mod/*.omwscripts.esp
 # local test notes
 TESTING.md
+cyrodiil/mod/

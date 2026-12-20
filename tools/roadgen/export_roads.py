@@ -458,6 +458,40 @@ def debug_png(path: Path, world, nodes, edges, px: int = 16):
 
 # ------------------------------------------------------------------ main
 
+# Editions: what "release" content is, where the data goes, and (cell_files) which files'
+# exterior cells the roads are limited to, by region, leaving out skip_regions.
+EDITIONS = {
+    "morrowind": dict(content=RELEASE_CONTENT, package="travelers", cell_files=None, skip_regions=set(),
+                      road_re=None),
+    "cyrodiil": dict(content=["Morrowind.esm", "Tribunal.esm", "Bloodmoon.esm", "Tamriel_Data.esm", "Cyr_Main.ESM"],
+                     package="travelers_cyrodiil", cell_files={"cyr_main.esm"},
+                     skip_regions={"ascadian isles region"},
+                     # Project Cyrodiil's Imperial highway texture is pc_imp_highway_dry_*
+                     road_re=re.compile(r"road|beatenpath|cobble|highway", re.I)),
+}
+
+
+def limit_land(world, paths, edition):
+    """The land records of the edition's own regions (all of them without cell_files)."""
+    if not edition["cell_files"]:
+        return world.land
+    import esm
+    regions = set()
+    for p in paths:
+        if p.name.lower() in edition["cell_files"]:
+            for rec in esm.iter_records(p, {"CELL"}):
+                cell = esm.parse_cell(rec)
+                if not cell.interior and cell.region:
+                    regions.add(cell.region)
+    regions -= edition["skip_regions"]
+    print(f"Regions: {', '.join(sorted(regions))}")
+
+    def inside(g):
+        c = world.cells.get(("ext", g[0], g[1]))
+        return c is not None and c.region in regions
+    return {g: l for g, l in world.land.items() if inside(g)}
+
+
 def main() -> int:
     loc = _local_paths()
     ap = argparse.ArgumentParser(description="Export the road network for Travelers of Morrowind.")
@@ -467,7 +501,10 @@ def main() -> int:
                     help="mod folder; writes scripts/travelers/generated/roads.lua inside it")
     ap.add_argument("--debug-png", default=str(HERE.parent.parent / "output" / "roads_debug.png"))
     ap.add_argument("--content", help='"release" or a comma-separated list of content files')
+    ap.add_argument("--edition", choices=sorted(EDITIONS), default="morrowind",
+                    help="which Travelers mod the data is for")
     args = ap.parse_args()
+    edition = EDITIONS[args.edition]
     if not args.cfg or not args.ngla:
         ap.error("--cfg and --ngla are required (or set them in paths.local.json)")
 
@@ -481,7 +518,7 @@ def main() -> int:
     cfg = Path(args.cfg)
     dirs, names = ngla_generate.read_cfg(cfg)
     if args.content:
-        wanted = RELEASE_CONTENT if args.content == "release" else [c.strip() for c in args.content.split(",")]
+        wanted = edition["content"] if args.content == "release" else [c.strip() for c in args.content.split(",")]
         low = {w.lower() for w in wanted}
         names = [n for n in names if n.lower() in low]
         if len(names) != len(low):
@@ -495,10 +532,12 @@ def main() -> int:
     world = extract.load_world(paths, log=quiet)
     print(f"Loaded {len(world.cells)} cells, {len(world.land)} land records ({time.time() - t0:.0f}s)")
 
-    mask, min_x, max_y, road_tex = road_mask(world, landtex.ROAD_TEXTURE)
+    all_land = world.land
+    world.land = limit_land(world, paths, edition)
+    mask, min_x, max_y, road_tex = road_mask(world, edition["road_re"] or landtex.ROAD_TEXTURE)
     print(f"Road textures in use: {len(road_tex)}; road squares: {int(mask.sum())}")
     polylines = render._road_paths(mask)
-    heights = Heights(world.land)
+    heights = Heights(all_land)
     nodes, edges, st = build_graph(polylines, min_x, max_y, heights, world)
     deg = _degrees(edges)
     print(f"Cleanup: {st['raw_edges']} traced edges, {st['spurs']} stubs pruned, "
@@ -507,7 +546,7 @@ def main() -> int:
           f"{sum(1 for v in deg.values() if v == 1)} dead ends, "
           f"{sum(1 for v in deg.values() if v >= 3)} junctions")
 
-    out = Path(args.out) / "scripts" / "travelers" / "generated" / "roads.lua"
+    out = Path(args.out) / "scripts" / edition["package"] / "generated" / "roads.lua"
     meta = {"generated": time.strftime("%Y-%m-%d %H:%M"), "content_count": len(paths), "content": args.content or "load order",
             "road_textures": road_tex}
     info = write_lua(out, nodes, edges, heights, world, meta)
