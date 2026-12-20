@@ -65,7 +65,7 @@ Travelers taken over by another mod (Living Morrowind's followers and meetings) 
 
 - Travelers are made from a pool of up to eight generated NPC records per kind per save (about a hundred in all), which are reused; spawned travelers themselves are removed again. Your save doesn't grow with play time.
 - Roads made of meshes rather than road textures (bridges, Vivec's walkways) aren't on the map; short gaps are bridged. A few towns whose streets are plain dirt textures (Seyda Neen) have no road into them, so travelers pass them by. Solstheim has very few road textures, so travelers are rare there.
-- Skyrim: Home of the Nords and Project Cyrodiil aren't populated yet.
+- Skyrim: Home of the Nords isn't populated yet. For Project Cyrodiil there is a separate mod, **Travelers of Cyrodiil**: see [cyrodiil/README.md](cyrodiil/README.md).
 - **Uninstalling:** turn off *Travelers on the roads*, walk somewhere else until nobody's around, save, then remove the mod. Travelers still in the world when the mod is removed stay where they are.
 
 ## For modders
@@ -90,8 +90,9 @@ Add the output folder as a data directory after the mod. `--content release` reb
 - `mod/`: the mod (`scripts/travelers/`, `l10n/`, `TravelersOfMorrowind.omwscripts`).
 - `mod/scripts/travelers/generated/`: the road graph and roster data.
 - `lm-patch/`: the Living Morrowind patch: sources, and its build script in `tools/lmpatch/`.
-- `tools/roadgen/`, `tools/rostergen/`: the data generators. `tools/package.py`: builds both release zips.
-- `docs/nexus-description.txt`: the Nexus page.
+- `cyrodiil/`: Travelers of Cyrodiil, built from these scripts by `tools/build_cyrodiil.py` (`src/` holds its generated data and settings text).
+- `tools/roadgen/`, `tools/rostergen/`: the data generators. `tools/package.py`: builds the release zips.
+- `docs/nexus-description.txt`, `docs/nexus-description-cyrodiil.txt`: the Nexus pages.
 
 ## Bug reports
 

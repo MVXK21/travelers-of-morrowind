@@ -1,0 +1,99 @@
+Travelers of Cyrodiil
+The roads of the Abecean Shores now have people on them. As you walk Project Cyrodiil's Gold Coast, the Gilded Hills, Dasek Marsh and Stirk, you'll meet guards, Legion soldiers, sailors, farmers, traders, pilgrims and guild members, all of them made from Project Cyrodiil's own people.
+
+The companion of Travelers of Morrowind (https://www.nexusmods.com/morrowind/mods/61298), with the same rules, for Project Cyrodiil.
+OpenMW 0.51 · Lua only · needs Project Cyrodiil
+
+
+WHAT IT DOES
+
+Travelers of Cyrodiil puts people on Project Cyrodiil's roads. They aren't unique characters on scripted journeys. They set out somewhere on the roads around you, pass you by, walk through towns or end their trip at one, and disappear once you've moved on, so the roads feel travelled without filling up.
+
+
+WHO YOU MEET
+
+Thirteen kinds of travelers, depending on where you are:
+- Anvil guards on the Gold Coast (and around Stirk and Dasek Marsh), Sutch guards in the Gilded Hills.
+- Imperial Legion soldiers and archers, everywhere.
+- Imperial Navy marines and sailors, mostly around Stirk and the coast.
+- Travelers, traders (you can trade with them) and pilgrims.
+- Farmers in the Gold Coast and the Gilded Hills.
+- Abecean Trading Company agents along the coast.
+- Imperial Cult priests, Mages Guild and Fighters Guild members.
+
+They walk alone or in twos and threes.
+
+
+ONLY PROJECT CYRODIIL'S PEOPLE
+
+- Every traveler is copied from an NPC placed by Project Cyrodiil, so their outfits, faction and dialogue are PC's own.
+- Each one gets their own race, sex, face and hair, drawn only from the heads and hair Project Cyrodiil's NPCs wear. Races turn up about as often as they do in PC: mostly Imperials, then Redguards, Bosmer, Bretons and the rest, including the odd Khajiit and Imga.
+- Their names come from PC's NPCs too.
+- NPCs carrying keys, notes or quest items are never used, and neither are guards whose script makes them hostile in a quest.
+
+
+HOW THEY TRAVEL
+
+- Real roads. The mod ships a map of Project Cyrodiil's roads and highway, traced from its own road textures. Travelers walk it from junction to junction, keep roughly straight on, and turn back at dead ends.
+- Out of sight. Travelers set out on roads 3500 to 6500 units from you, at a spot you can't see: behind a hill, behind you, or far down the road. Nobody pops into view.
+- Your way. About three in four groups head toward you along the roads, so you actually cross paths. The rest go their own way.
+- Through towns. Travelers never appear inside a town, but they walk through. About 40% of groups are bound for the first town they reach, and go indoors there once you can't see them.
+- Day and night. Fewer people are on the roads at night.
+- Ordinary NPCs. Talk to them, trade with them. Their aggression is capped at that of ordinary townsfolk, so none of them attack you or your companions unprovoked.
+
+
+WITH TRAVELERS OF MORROWIND
+
+The two mods are independent: install either or both. Each keeps to its own land, with its own settings page.
+
+
+PLAYS WELL WITH OTHERS
+
+- (OpenMW) Living Morrowind (https://www.nexusmods.com/morrowind/mods/61045): talk to travelers, recruit them, arrange to meet them. The Living Morrowind patch from Travelers of Morrowind's Optional Files covers these travelers too, giving each one a personal name and their own memory.
+- Npcs in Motion (https://www.nexusmods.com/morrowind/mods/61259): leaves travelers alone.
+- (OpenMW) Night Patrol (https://www.nexusmods.com/morrowind/mods/58553): traveling guards don't escort you to shelter at night.
+
+
+REQUIREMENTS
+
+- OpenMW 0.51 or newer.
+- Project Cyrodiil (Abecean Shores) with Tamriel Data.
+- Navigation meshes, which OpenMW builds by default.
+
+
+INSTALLATION
+
+- Mod Organizer 2: install as a normal mod and enable TravelersOfCyrodiil.omwscripts in the plugin list. With the OpenMW Player plugin it appears as TravelersOfCyrodiil.omwscripts.esp.
+- Manual: add the mod's folder as a data directory in the OpenMW launcher and enable TravelersOfCyrodiil.omwscripts under Content Files.
+
+Load order doesn't matter. Safe to add to an existing game.
+
+
+SETTINGS
+
+In a loaded game: Options > Scripts > Travelers of Cyrodiil.
+- Travelers on the roads (on/off).
+- Spawn chance (default 45% every 20 seconds outdoors), most groups at once (4), most travelers at once (7).
+- Night traffic (default 25% of the daytime chance).
+- Groups heading your way (default 75%) and groups ending their trip in town (default 40%).
+- Debug logging, which also enables Ctrl+Shift+T to send out a group at once.
+
+
+GOOD TO KNOW
+
+- Project Cyrodiil's roads come in several pieces that don't all join up, so travelers turn back at dead ends more often than in Morrowind. They're most common on the Gold Coast roads around Anvil and Brina Cross.
+- If you run past travelers coming up behind you, they may never catch up. Stand at a junction or walk for a while to meet more of them.
+- Your save doesn't grow with play time: travelers are made from a small pool of generated NPC records per save, and spawned travelers are removed again.
+- Uninstalling: turn off "Travelers on the roads", go somewhere else until nobody's around, save, then remove the mod.
+
+
+SOURCE AND BUG REPORTS
+
+Source code and generators: https://github.com/MVXK21/travelers-of-morrowind (in the cyrodiil folder)
+For bug reports, turn on Debug logging, reproduce the issue, and post the lines starting with [Travelers Cyrodiil] from openmw.log.
+
+
+CREDITS
+
+- Project Tamriel: the road map, the NPCs travelers are made from, their heads, hair and names all come from Project Cyrodiil and Tamriel Data (https://www.project-tamriel.com/).
+- Road detection from my NGLA Map and Tracking Overhaul (https://www.nexusmods.com/morrowind/mods/60973).
