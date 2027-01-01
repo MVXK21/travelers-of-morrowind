@@ -1,8 +1,8 @@
 """Travelers of Morrowind addon for the Living Morrowind daemon.
 
 Travelers are generated NPCs walking the roads. Their npc_id is a Travelers key
-("trav_..."), their name a personal name the game itself doesn't show (the game shows
-their role, e.g. "Pilgrim"). This addon tells the model who they are.
+("trav_..."), which stays with the person when the player meets them again. This addon
+tells the model who they are: name, calling, where they're walking and with whom.
 
 Install: copy into Living Morrowind's addons folder (the daemon loads every addons/*.py).
 """
@@ -32,12 +32,13 @@ def travelers_identity(world_id, npc_id, npc_name, prompt, sys_prompt_lines):
     target = _target(world_id, npc_id) or {}
     info = target.get("traveler") or {}
     role = info.get("role") or "traveler"
+    if info.get("archetype") == "ashlander":
+        role = "Ashlander"      # Travelers sends the name of the NPC they were made from
     region = info.get("region")
     companions = int(info.get("companions") or 0)
 
     lines = ["### Traveler",
-             f"- Your name is {npc_name}. Others see only your role, '{role}', until you introduce yourself; "
-             "give your name when it is natural to.",
+             f"- Your name is {npc_name}. Your calling is '{role}'.",
              "- You are on the road between settlements, travelling on your own business, not a resident "
              "of any town nearby. Invent a plausible reason for your journey that fits your role, and keep "
              "to it once said."]

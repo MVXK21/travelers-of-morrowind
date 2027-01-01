@@ -27,7 +27,7 @@ SRC = PROJECT / "lm-patch" / "src"
 LOCAL = PROJECT / "tools" / "roadgen" / "paths.local.json"   # {"living_morrowind": "..."}, machine-specific
 DEFAULT_LM = json.loads(LOCAL.read_text()).get("living_morrowind") if LOCAL.exists() else None
 
-PATCH_VERSION = "0.1.3"    # the patch's own version: it follows Living Morrowind, not the main mod
+PATCH_VERSION = "0.1.5"    # the patch's own version: it follows Living Morrowind, not the main mod
 
 REQ = "local travBridge = require('scripts.living_morrowind.travelers_bridge')"
 

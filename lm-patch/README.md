@@ -1,13 +1,13 @@
 # Travelers of Morrowind - Living Morrowind Patch
 
-Optional patch for [Living Morrowind](https://www.nexusmods.com/morrowind/mods/61045) 1.3.1. Requires Travelers of Morrowind.
+Optional patch for [Living Morrowind](https://www.nexusmods.com/morrowind/mods/61045) 1.4.0. Requires Travelers of Morrowind.
 
-Without the patch, Living Morrowind already works with travelers: you can talk to them, recruit them and arrange meetings. But travelers of one kind share their game records, so Living Morrowind sees every pilgrim as the same "Pilgrim", with one shared memory.
+Without the patch, Living Morrowind already works with travelers: you can talk to them, recruit them and arrange meetings. The patch makes sure it knows them as travelers.
 
 With the patch:
 
-- **Every traveler is their own person** to Living Morrowind: a personal name from the setting's own names for their race and sex, and their own memory and personality, kept for as long as you know them.
-- **They know who they are.** They introduce themselves by name when it fits (others only see their role, "Pilgrim" or "Traveler", until then), say they're on the road between settlements with a reason that fits their role, and know which region they're walking through and whether they set out with companions.
+- **Every traveler is their own person** to Living Morrowind, with their own memory and personality. With Travelers of Morrowind 0.1.3 or newer (or Travelers of Cyrodiil 0.1.1), someone you meet again on the road later remembers you.
+- **They know who they are.** They know their name and calling, say they're on the road between settlements with a reason that fits their role, and know which region they're walking through and whether they set out with companions.
 - Follower and meeting messages use their name.
 
 Travelers you recruit or arrange to meet are left alone by Travelers of Morrowind for as long as Living Morrowind has them, and walk back onto the roads when you let them go.
@@ -19,8 +19,8 @@ Travelers you recruit or arrange to meet are left alone by Travelers of Morrowin
 
 ## What it changes
 
-Five of Living Morrowind's scripts (`openmw_main.lua`, `sent_serialize.lua`, `sent_dialogue_chat.lua`, `sent_followers.lua`, `sent_meetups.lua`), each with a few small edits that ask `travelers_bridge.lua` for a traveler's key and name, and fall back to Living Morrowind's own behaviour for everyone else. The patch is built for **Living Morrowind 1.3.1**; with another version, use the patch made for it.
+Five of Living Morrowind's scripts (`openmw_main.lua`, `sent_serialize.lua`, `sent_dialogue_chat.lua`, `sent_followers.lua`, `sent_meetups.lua`), each with a few small edits that ask `travelers_bridge.lua` for a traveler's key and name, and fall back to Living Morrowind's own behaviour for everyone else. The patch is built for **Living Morrowind 1.4.0**; with another version, use the patch made for it.
 
-With Living Morrowind 1.3.1, use patch 0.1.3 or newer: older patches replace `sent_serialize.lua` with the 1.3.0 version and bring back the bug that made Living Morrowind treat every NPC, and the player, as male.
+With Living Morrowind 1.4.0, use patch 0.1.5 or newer: older patches bring back scripts from before 1.4.0, which switches off the new disposition changes and parts of the Cyrodiil support. With Living Morrowind 1.3.1, stay on patch 0.1.3.
 
 To uninstall, remove the patch and delete `travelers_addon.py` from Living Morrowind's `addons` folder.

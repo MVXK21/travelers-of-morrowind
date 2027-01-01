@@ -1,0 +1,36 @@
+LIVING MORROWIND PATCH 0.1.5: NEXUS UPDATE NOTES
+================================================
+
+File to upload:  release/Travelers of Morrowind - Living Morrowind Patch 0.1.5.zip
+Mod page:        https://www.nexusmods.com/morrowind/mods/61298
+
+
+1. FILE (Optional files, as an update of the old patch file)
+------------------------------------------------------------
+
+Name:     Travelers of Morrowind - Living Morrowind Patch
+Version:  0.1.5
+Description:
+For Living Morrowind 1.4.0. Gives every traveler their own memory and identity in Living Morrowind. Install it after Living Morrowind, then copy addons/travelers_addon.py into Living Morrowind's own addons folder and restart its companion program.
+
+
+2. CHANGELOG (paste; the main mod's version stays as it is)
+-----------------------------------------------------------
+
+- Living Morrowind patch 0.1.5: updated for Living Morrowind 1.4.0, so chat can change disposition and the Cyrodiil support works. If you use Living Morrowind 1.4.0, you need this version; with 1.3.1, keep patch 0.1.3.
+- Ashlander travelers no longer get a stray personal name as their calling.
+
+
+3. DESCRIPTION (one line to change)
+-----------------------------------
+
+At the end of the installation part about the Living Morrowind patch, change the version in
+"Built for Living Morrowind 1.3.x." to:  Built for Living Morrowind 1.4.0.
+
+
+4. UPDATING (for players)
+-------------------------
+
+1. Update Living Morrowind to 1.4.0 first.
+2. Install the new patch over the old one (in MO2: Replace).
+3. Copy addons/travelers_addon.py into Living Morrowind's own addons folder again, and restart its companion program and the game.
